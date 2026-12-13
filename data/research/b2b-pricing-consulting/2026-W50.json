@@ -1,0 +1,57 @@
+{
+  "niche": "B2B pricing consulting",
+  "niche_slug": "b2b-pricing-consulting",
+  "week": "2026-W50",
+  "generated_at": "2026-12-12T17:42:28.861Z",
+  "queries": [
+    "how to raise prices agency",
+    "raise rates without losing clients",
+    "agency pricing hourly vs fixed",
+    "stop giving discounts to clients",
+    "how to price consulting services",
+    "fully booked but not profitable agency"
+  ],
+  "window": {
+    "days": 7,
+    "min": 3
+  },
+  "quota_used": 619,
+  "outliers": [
+    {
+      "url": "https://www.youtube.com/shorts/zSUE3caNc_k",
+      "title": "Si subo el precio a mis clientes, se me van. ¿Cómo lo hago?",
+      "description": "Subir cuotas sin perder a los buenos: tres oleadas.\nVerde primero. Amarilla si los verdes dicen que sí. Roja al final.\n#asesorias #despachos #preciosasesoria",
+      "channel": "Tomás Sala | Captación e IA para asesorías",
+      "published": "2026-12-07T13:00:33Z",
+      "seconds": 92,
+      "views": 1253,
+      "channel_median": 57,
+      "channel_sample": 36,
+      "multiple": 22,
+      "comments": [],
+      "hook_formula": "The Objection",
+      "classified_by": "judgement",
+      "relevant": true,
+      "relevance_note": "Same fear as this firm's clients (raise prices -> clients leave), for a B2B service audience (accounting firms). Talking head, filmable alone. Spanish: only the form is borrowed.",
+      "structure": "Client objection quoted as the title/question (0-3 s) -> \"keep the good clients\" promise -> method in 3 ordered steps (who first, who next, who last) -> close. ~92 s; trim to 30-45 s."
+    },
+    {
+      "url": "https://www.youtube.com/shorts/KCSGiv22MUY",
+      "title": "How to price your consulting services when you're starting out #pricingstrategy #pricingyourservices",
+      "description": "How to price your consulting services when you're starting out\n\nThe client in this reel was running his consulting practice alongside a full-time job. His work was good. What was missing was clarity on three things, and they're the same three I check with most experts.\n\nWho exactly is it for? \"Working professionals\" or \"anyone who wants to grow\" is too wide. Pick the person whose problem you solve best and who can afford to pay for it.\n\nWhat are you actually offering? One clear offer with one cl",
+      "channel": " Tanya Mehra - The Coach",
+      "published": "2026-12-08T15:30:10Z",
+      "seconds": 38,
+      "views": 1142,
+      "channel_median": 323,
+      "channel_sample": 27,
+      "multiple": 3.5,
+      "comments": [],
+      "hook_formula": "Someone Else's Result",
+      "classified_by": "judgement",
+      "relevant": false,
+      "relevance_note": "Aimed at consultants starting out; this firm's clients are established 10-80 person firms.",
+      "structure": "Client story setup -> the 3 things that were missing -> advice. 38 s."
+    }
+  ]
+}

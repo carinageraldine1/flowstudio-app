@@ -1,0 +1,4217 @@
+{
+  "profile": "test",
+  "history": [
+    {
+      "id": "test-2026-12-12-mxkl7xx4-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkl7xx4-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkl7xx4-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkl7xxa-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkl7xxa-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkl7xxa-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkl8cgh-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkl8cgh-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkl8cgh-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkl8cgm-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkl8cgm-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkl8cgm-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkmlua1-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkmlua1-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkmlua1-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkmlua3-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkmlua3-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkmlua3-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpci49-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpci49-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpci49-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpci4b-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpci4b-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpci4b-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpdwjj-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpdwjj-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpdwjj-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpdwjl-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpdwjl-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpdwjl-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpodre-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpodre-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpodre-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpodri-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpodri-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpodri-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpoujn-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpoujn-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpoujn-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpoujq-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpoujq-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkpoujq-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkppgw2-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkppgw2-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkppgw2-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkppgw5-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkppgw5-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkppgw5-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkptw47-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkptw47-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkptw47-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkptw4a-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkptw4a-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkptw4a-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkqcoug-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkqcoug-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkqcoug-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkqcoum-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkqcoum-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkqcoum-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrg878-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrg878-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrg878-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrg87c-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrg87c-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrg87c-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrj1c5-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrj1c5-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrj1c5-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrj1c9-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrj1c9-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrj1c9-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrtvrt-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrtvrt-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrtvrt-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrtvrx-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrtvrx-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrtvrx-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrvcls-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrvcls-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrvcls-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrvclw-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrvclw-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrvclw-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrwv91-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrwv92-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrwv92-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrwv96-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrwv96-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxkrwv96-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxks0o5n-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxks0o5n-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxks0o5n-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxks0o5r-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxks0o5r-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-12-mxks0o5r-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla89qw-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla89qw-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla89qw-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla89r2-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla89r2-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla89r2-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8ezq-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8ezq-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8ezq-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8ezu-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8ezu-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8ezu-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8gxe-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8gxe-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8gxe-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8gxi-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8gxi-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8gxi-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8pln-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8pln-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8pln-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8plr-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8plr-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8plr-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8uu3-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8uu3-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8uu3-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8uu6-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8uu6-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8uu6-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8wrp-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8wrp-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8wrp-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8wrt-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8wrt-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla8wrt-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla9738-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla9738-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla9738-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla973f-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla973f-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla973f-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla9mxg-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla9mxg-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla9mxg-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla9mxl-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla9mxl-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxla9mxl-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaa36w-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaa36w-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaa36w-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaa370-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaa370-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaa370-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaaivw-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaaivw-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaaivw-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaaiw0-1",
+      "title": "If this sounds like you, watch this",
+      "angle": "what I would do",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "If no time to train, this is for you.",
+      "hook_on_screen": "NO TIME TO TRAIN",
+      "key_points": [
+        "Why it happens",
+        "What you would do first",
+        "How to know it's working"
+      ],
+      "origin": "What bothers your clients before they find you: \"no time to train\"",
+      "score": 6,
+      "score_reason": "It names a problem your client recognises in one line.",
+      "placeholders": [],
+      "cta": "Book a free call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaaiw0-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: i help busy founders get fit in 20 minutes a day",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a free call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "test-2026-12-13-mxlaaiw0-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a free call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-13",
+      "status": "proposed"
+    }
+  ]
+}

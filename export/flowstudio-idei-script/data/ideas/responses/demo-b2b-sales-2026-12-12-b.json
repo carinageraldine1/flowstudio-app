@@ -1,0 +1,64 @@
+{
+  "profile": "demo-b2b-sales",
+  "date": "2026-12-12",
+  "ideas": [
+    {
+      "id": "demo-b2b-sales-2026-12-12-4",
+      "source": "quiz",
+      "title": "Too small for a sales consultant? That's exactly when it's cheapest",
+      "angle": "objection",
+      "hook_formula": "The Objection",
+      "hook_spoken": "\"We're too small to afford a sales consultant.\" I hear it every week.",
+      "hook_on_screen": "Too small for this?",
+      "key_points": ["What it costs to keep selling everything yourself: deals lost after the first call", "Why fixing follow-up at 12 people is easier than at 50", "What to do first if you really can't hire help yet"],
+      "cta": "Book a call",
+      "origin": "What makes people hesitate before working with you: \"We're too small to afford a sales consultant.\"",
+      "score": 8,
+      "score_reason": "It says out loud the exact doubt small founders have, so the ones thinking it stay to hear your answer.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null
+    },
+    {
+      "id": "demo-b2b-sales-2026-12-12-5",
+      "source": "quiz",
+      "title": "You don't need a sales team to sell B2B",
+      "angle": "myth",
+      "hook_formula": "Contrarian Flip",
+      "hook_spoken": "You don't need a sales team. You need a pipeline you can see.",
+      "hook_on_screen": "No sales team needed",
+      "key_points": ["Why the team comes after the process, not before", "What one founder can run alone: every lead written down, every follow-up dated", "The sign you've outgrown doing it yourself"],
+      "cta": "Book a call",
+      "origin": "The belief in your field you say is wrong: \"You need a big team to sell B2B.\"",
+      "score": 7,
+      "score_reason": "It contradicts something your audience assumes and uses your own phrase, but the payoff needs the second sentence to land.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null
+    },
+    {
+      "id": "demo-b2b-sales-2026-12-12-6",
+      "source": "outlier",
+      "title": "Stop pitching your company on the first call",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop telling prospects about your company on the first call.",
+      "hook_on_screen": "Stop pitching on call one",
+      "key_points": ["Founders who sell alone fill the first call with their own story", "Ask about how they buy and who else decides instead", "End the call with a dated next step, so the follow-up actually happens"],
+      "cta": "Book a call",
+      "origin": "Short format that beat its channel 10x this week (discovery-call mistake), filled with your clients' pain: deals lost after the first call.",
+      "score": 8,
+      "score_reason": "Same short 'stop doing this' form that just outperformed in your niche, aimed at a habit every founder-seller recognises.",
+      "placeholders": [],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Small channel (median 117 views over 25 Shorts); 4 higher-multiple results skipped as off-topic film-clip breakdowns."
+    }
+  ]
+}

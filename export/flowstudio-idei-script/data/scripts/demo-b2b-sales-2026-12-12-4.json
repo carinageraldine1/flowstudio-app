@@ -1,0 +1,210 @@
+{
+  "idea_id": "demo-b2b-sales-2026-12-12-4",
+  "profile": "demo-b2b-sales",
+  "language": "en",
+  "target_seconds": 30,
+  "boxes": {
+    "who": "Founders of IT service companies with 10-50 people who still sell everything themselves",
+    "pain": "Deals die because nobody follows up after the first call",
+    "others_get_wrong": "Only 5 clients at a time, staying until the first salesperson closes a deal",
+    "why_you": null,
+    "what_you_do": "Sales process setup, first sales hire, founder sales coaching",
+    "feeling": null,
+    "action": "Book a call",
+    "more_pain": "Every month of founder-only selling is more deals lost after good first calls",
+    "proof": "A 12-person company went 6 months without a new client; the founder did every call alone (founder's story, no name)"
+  },
+  "hooks": [
+    {
+      "formula": "The Superlative",
+      "spoken": "At 12, fixing your sales costs the least.",
+      "on_screen": "12 = cheapest fix",
+      "score": 81.4
+    },
+    {
+      "formula": "Cost Confession",
+      "spoken": "You lose a deal after every good first call.",
+      "on_screen": "Lost after call 1",
+      "score": 52.2
+    },
+    {
+      "formula": "The Objection",
+      "spoken": "\"We're too small to afford a sales consultant.\" I hear it every week.",
+      "on_screen": "Too small for this?",
+      "score": 31.4
+    }
+  ],
+  "chosen_hook": 0,
+  "ab_test": {
+    "hook_a": 0,
+    "hook_b": 1,
+    "learn_if_a": "A small-company audience reacts to \"when is it cheapest\" (timing/cost framing).",
+    "learn_if_b": "They react more to naming the loss they already feel (pain framing).",
+    "hold_constant": [
+      "cover",
+      "everything after the hook",
+      "caption",
+      "length",
+      "posting time"
+    ],
+    "decide_by": "3-second retention after ~1,000 views each"
+  },
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0,
+      "end": 2.9,
+      "spoken": "At 12, fixing your sales costs the least.",
+      "on_screen": "AT 12 = CHEAPEST FIX",
+      "emphasis": "CHEAPEST",
+      "shot": "Close-up, already holding up 10+2 fingers at frame 0"
+    },
+    {
+      "section": "hook",
+      "start": 2.9,
+      "end": 4.7,
+      "spoken": "Not at 50. At 12.",
+      "on_screen": "Not at 50",
+      "emphasis": "50",
+      "shot": "Shake head, then nod"
+    },
+    {
+      "section": "stake",
+      "start": 4.7,
+      "end": 7.3,
+      "spoken": "You think you're too small for help.",
+      "on_screen": null,
+      "emphasis": null,
+      "shot": "Wide, skeptical tone"
+    },
+    {
+      "section": "stake",
+      "start": 7.3,
+      "end": 8.7,
+      "spoken": "But you already pay.",
+      "on_screen": "You already pay",
+      "emphasis": "pay",
+      "shot": "Push-in cut"
+    },
+    {
+      "section": "stake",
+      "start": 8.7,
+      "end": 11.6,
+      "spoken": "In deals that die after the first call.",
+      "on_screen": "Deals lost after call 1",
+      "emphasis": "lost",
+      "shot": "Card, founder points to it"
+    },
+    {
+      "section": "body",
+      "start": 11.6,
+      "end": 13.5,
+      "spoken": "One company I worked with.",
+      "on_screen": "A real company",
+      "emphasis": null,
+      "shot": "Side angle"
+    },
+    {
+      "section": "body",
+      "start": 13.4,
+      "end": 15.6,
+      "spoken": "6 months without a new contract.",
+      "on_screen": "6 months, 0 contracts",
+      "emphasis": "0",
+      "shot": "Card big over face, pause"
+    },
+    {
+      "section": "body",
+      "start": 15.6,
+      "end": 18.6,
+      "spoken": "12 people. The founder ran every call alone.",
+      "on_screen": "Founder did every call",
+      "emphasis": "every",
+      "shot": "Back to front"
+    },
+    {
+      "section": "body",
+      "start": 18.6,
+      "end": 21.1,
+      "spoken": "At 12, one follow-up rule fixes that.",
+      "on_screen": "At 12: one rule",
+      "emphasis": "one",
+      "shot": "One finger up"
+    },
+    {
+      "section": "body",
+      "start": 21.1,
+      "end": 23.6,
+      "spoken": "At 50, you're fixing five people's habits.",
+      "on_screen": "At 50: five habits",
+      "emphasis": "five",
+      "shot": "Five fingers up"
+    },
+    {
+      "section": "cta",
+      "start": 23.6,
+      "end": 27.3,
+      "spoken": "Want us to look at your pipeline? Book a call.",
+      "on_screen": "Book a call",
+      "emphasis": "call",
+      "shot": "Point at camera, card mid-frame"
+    },
+    {
+      "section": "loop",
+      "start": 27.3,
+      "end": 29.8,
+      "spoken": "Because 12 people is the cheap moment.",
+      "on_screen": null,
+      "emphasis": null,
+      "shot": "Same frame as hook for clean loop"
+    }
+  ],
+  "estimated_seconds": 29.82,
+  "cta_reason": "Want us to look at your pipeline?",
+  "cta": "Book a call",
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "A: front close-up",
+      "frame": "Founder chest-up, phone at eye level",
+      "covers_beats": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "A: front wide",
+      "frame": "Same spot, step back from phone",
+      "covers_beats": [
+        3
+      ],
+      "essential": true
+    },
+    {
+      "n": 3,
+      "setup": "B: side angle",
+      "frame": "Phone moved 45 degrees left",
+      "covers_beats": [
+        6,
+        7
+      ],
+      "essential": false
+    }
+  ],
+  "placeholders": [],
+  "teleprompter": "At 12, fixing your sales costs the least.\nNot at 50. At 12.\nYou think you're too small for help.\nBut you already pay.\nIn deals that die after the first call.\nOne company I worked with.\n6 months without a new contract.\n12 people. The founder ran every call alone.\nAt 12, one follow-up rule fixes that.\nAt 50, you're fixing five people's habits.\nWant us to look at your pipeline? Book a call.\nBecause 12 people is the cheap moment.",
+  "checks": {
+    "hook_score": 81.4,
+    "beat_flags": [],
+    "human_score": 54.2
+  }
+}

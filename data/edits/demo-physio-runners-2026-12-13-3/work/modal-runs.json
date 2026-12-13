@@ -1,0 +1,253 @@
+[
+  {
+    "stage": "prep",
+    "seconds": 50.6,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "python generator/tools/face_track.py /repo/data/edits/demo-physio-runners-2026-12-13-3/input/footage/Teleprompter-2026-13-12_06-21-15.mov --crop-expr > /repo/data/edits/demo-physio-runners-2026-12-13-3/work/crop-0.txt",
+        "code": 0,
+        "seconds": 16.4
+      },
+      {
+        "cmd": "ffmpeg -y -i /repo/data/edits/demo-physio-runners-2026-12-13-3/input/footage/Teleprompter-2026-13-12_06-21-15.mov -vf \"scale=-2:1920,crop=1080:1920:'trunc((if(lt(t\\,1.00)\\,0.0+(0.0)*(t-0.00)/1.00\\,if(lt(t\\,2.00)\\,0.0+(1.1)*(t-1.00)/1.00\\,if(lt(t\\,3.00)\\,1.1+(0.0)*(t-2.00)/1.00\\,if(lt(t\\,4.00)\\,1.1+(0.0)*(t-3.00)/1.00\\,if(lt(t\\,5.00)\\,1.1+(0.0)*(t-4.00)/1.00\\,if(lt(t\\,6.00)\\,1.1+(0.0)*(t-5.00)/1.00\\,if(lt(t\\,7.00)\\,1.1+(0.0)*(t-6.00)/1.00\\,if(lt(t\\,8.00)\\,1.1+(0.0)*(t-7.00)/1.00\\,if(lt(t\\,9.00)\\,1.1+(0.0)*(t-8.00)/1.00\\,if(lt(t\\,10.00)\\,1.1+(0.0)*(t-9.00)/1.00\\,if(lt(t\\,11.00)\\,1.1+(0.0)*(t-10.00)/1.00\\,if(lt(t\\,12.00)\\,1.1+(0.0)*(t-11.00)/1.00\\,if(lt(t\\,13.00)\\,1.1+(0.0)*(t-12.00)/1.00\\,if(lt(t\\,14.00)\\,1.1+(0.0)*(t-13.00)/1.00\\,if(lt(t\\,15.00)\\,1.1+(0.0)*(t-14.00)/1.00\\,if(lt(t\\,16.00)\\,1.1+(0.0)*(t-15.00)/1.00\\,if(lt(t\\,17.00)\\,1.1+(0.0)*(t-16.00)/1.00\\,if(lt(t\\,18.00)\\,1.1+(0.0)*(t-17.00)/1.00\\,if(lt(t\\,19.00)\\,1.1+(0.0)*(t-18.00)/1.00\\,if(lt(t\\,20.00)\\,1.1+(0.0)*(t-19.00)/1.00\\,if(lt(t\\,21.00)\\,1.1+(0.0)*(t-20.00)/1.00\\,if(lt(t\\,22.00)\\,1.1+(0.0)*(t-21.00)/1.00\\,if(lt(t\\,23.00)\\,1.1+(0.0)*(t-22.00)/1.00\\,if(lt(t\\,24.00)\\,1.1+(0.0)*(t-23.00)/1.00\\,if(lt(t\\,25.00)\\,1.1+(0.0)*(t-24.00)/1.00\\,if(lt(t\\,26.00)\\,1.1+(0.0)*(t-25.00)/1.00\\,if(lt(t\\,27.00)\\,1.1+(0.0)*(t-26.00)/1.00\\,if(lt(t\\,28.00)\\,1.1+(0.0)*(t-27.00)/1.00\\,if(lt(t\\,29.00)\\,1.1+(0.0)*(t-28.00)/1.00\\,1.1))))))))))))))))))))))))))))))/2)*2':0,fps=30,format=yuv420p\" -c:v libx264 -preset veryfast -crf 18 -g 30 -keyint_min 30 -sc_threshold 0 -c:a aac -ar 48000 -ac 2 -b:a 192k -movflags +faststart /repo/data/edits/demo-physio-runners-2026-12-13-3/work/take-0.mp4",
+        "code": 0,
+        "seconds": 4.3
+      },
+      {
+        "cmd": "ffmpeg -y -i /repo/data/edits/demo-physio-runners-2026-12-13-3/input/footage/Teleprompter-2026-13-12_06-21-15.mov -vf \"scale=-2:1080,fps=30,format=yuv420p\" -c:v libx264 -preset veryfast -crf 20 -g 30 -keyint_min 30 -sc_threshold 0 -c:a aac -ar 48000 -ac 2 -b:a 192k -movflags +faststart /repo/data/edits/demo-physio-runners-2026-12-13-3/work/wide-0.mp4",
+        "code": 0,
+        "seconds": 2.4
+      },
+      {
+        "cmd": "python generator/tools/face_track.py data/edits/demo-physio-runners-2026-12-13-3/work/talking-head-wide.mp4 --out data/edits/demo-physio-runners-2026-12-13-3/work/face-wide.json",
+        "code": 0,
+        "seconds": 5.9
+      },
+      {
+        "cmd": "python generator/tools/face_track.py data/edits/demo-physio-runners-2026-12-13-3/work/talking-head.mp4 --out data/edits/demo-physio-runners-2026-12-13-3/work/face.json",
+        "code": 0,
+        "seconds": 8.6
+      },
+      {
+        "cmd": "python generator/tools/transcribe.py data/edits/demo-physio-runners-2026-12-13-3/work/talking-head.mp4 --language en --prompt-file data/scripts/demo-physio-runners-2026-12-13-3.json --out data/edits/demo-physio-runners-2026-12-13-3/work/transcript.json",
+        "code": 0,
+        "seconds": 11.5
+      },
+      {
+        "cmd": "python generator/tools/cutlist.py --script data/scripts/demo-physio-runners-2026-12-13-3.json --transcript data/edits/demo-physio-runners-2026-12-13-3/work/transcript.json --audio data/edits/demo-physio-runners-2026-12-13-3/work/talking-head.mp4 --fps 30 --min-score 0.7 --out data/edits/demo-physio-runners-2026-12-13-3/work/cutlist.json --report",
+        "code": 0,
+        "seconds": 0.3
+      },
+      {
+        "cmd": "node motion-library/catalog.mjs --props",
+        "code": 0,
+        "seconds": 0.1
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 73.1,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 0,
+        "seconds": 20.9
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 32.6
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-physio-runners-2026-12-13-3 --language en",
+        "code": 0,
+        "seconds": 16.4
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 66.1,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 0,
+        "seconds": 16.5
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 34.5
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-physio-runners-2026-12-13-3 --language en",
+        "code": 0,
+        "seconds": 12.3
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 95.9,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 0,
+        "seconds": 26.1
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 41.9
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-physio-runners-2026-12-13-3 --language en",
+        "code": 0,
+        "seconds": 24.0
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 84.0,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 1,
+        "seconds": 22.6
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 41.0
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-physio-runners-2026-12-13-3 --language en",
+        "code": 0,
+        "seconds": 17.2
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 60.6,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 0,
+        "seconds": 16.9
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 26.9
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-physio-runners-2026-12-13-3 --language en",
+        "code": 0,
+        "seconds": 13.8
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 77.4,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 0,
+        "seconds": 17.5
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 40.0
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-physio-runners-2026-12-13-3 --language en",
+        "code": 0,
+        "seconds": 16.8
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-physio-runners-2026-12-13-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "slug": "demo-physio-runners",
+  "language": "en",
+  "website": null,
+  "business": {
+    "one_liner": "I'm a physiotherapist who helps amateur runners get back to running after knee, shin and Achilles pain.",
+    "difference": "I watch you run on a treadmill in the first session, so the plan fixes how you run, not only where it hurts.",
+    "services": [
+      "running injury assessment",
+      "gait analysis on the treadmill",
+      "return-to-run plans",
+      "strength plans for runners"
+    ]
+  },
+  "client": {
+    "ideal": "Amateur runners aged 30-50 training for their first half or full marathon.",
+    "pain": "The same knee or shin pain comes back every time they add distance, and rest alone hasn't fixed it."
+  },
+  "question_bank": [
+    {
+      "text": "Should I keep running through the pain or stop completely?",
+      "kind": "question",
+      "source": "quiz Q7",
+      "used": 0
+    },
+    {
+      "text": "Will new shoes fix my knee pain?",
+      "kind": "question",
+      "source": "quiz Q7",
+      "used": 1
+    },
+    {
+      "text": "I'll just rest for two weeks, it always goes away.",
+      "kind": "objection",
+      "source": "quiz Q8",
+      "used": 0
+    }
+  ],
+  "myths": [
+    "Stretching more is the fix for most running pain."
+  ],
+  "mistakes": [
+    "Adding distance and speed in the same week before a race."
+  ],
+  "stories": [
+    "A runner rested 6 weeks for shin pain, ran 5 km on her first day back, and the pain was there by km 3. Her strength was the problem, not her shins."
+  ],
+  "provable_claims": [
+    "Physiotherapist since 2016.",
+    "I run marathons myself (6 finished)."
+  ],
+  "voice": {
+    "tone": "Friendly & warm",
+    "phrases": [
+      "load, not rest",
+      "let's watch you run",
+      "run the race, not the rehab"
+    ]
+  },
+  "cta": "Book an assessment",
+  "never_say": [
+    "client names",
+    "prices",
+    "diagnosis for a specific person",
+    "guaranteed recovery times",
+    "named competitors"
+  ],
+  "niche": {
+    "label": "Physio for runners",
+    "slug": "physio-runners",
+    "queries": [
+      "runners knee pain",
+      "shin splints running",
+      "return to running after injury",
+      "physio for runners",
+      "achilles pain running"
+    ]
+  },
+  "preferences": {
+    "liked_angles": [],
+    "skipped_angles": [],
+    "style_notes": []
+  }
+}

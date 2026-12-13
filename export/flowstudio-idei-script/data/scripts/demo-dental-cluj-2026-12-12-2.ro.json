@@ -1,0 +1,210 @@
+{
+  "idea_id": "demo-dental-cluj-2026-12-12-2",
+  "profile": "demo-dental-cluj",
+  "language": "ro",
+  "target_seconds": 25,
+  "brief": {
+    "objective": "Get clients",
+    "length_range": "20-30",
+    "angle": null,
+    "domain": "stomatologie (cabinet dentar)"
+  },
+  "boxes": {
+    "who": "Adulți din Cluj care n-au mai fost la dentist de ani de zile, din frică sau rușine",
+    "pain": "Frica de dentist, de la o experiență urâtă",
+    "more_pain": null,
+    "others_get_wrong": "Prima vizită e doar o discuție de 30 de minute, fără instrumente",
+    "why_you": null,
+    "proof": "Pacientul care a lipsit 11 ani acum vine singur la control la 6 luni (povestea clinicii, Q11, fără nume)",
+    "what_you_do": "Igienizare profesională (pasul 2 din poveste)",
+    "feeling": "Vine singur la control, fără frică",
+    "action": "Message me"
+  },
+  "hooks": [
+    {
+      "formula": "Someone Else's Result",
+      "spoken": "11 ani n-a mai intrat la dentist. Poate ești ca el.",
+      "on_screen": "11 ani fără dentist",
+      "score": 50.6
+    },
+    {
+      "formula": "Mid-Sentence Start",
+      "spoken": "...și după 11 ani, a venit doar să vorbim.",
+      "on_screen": "După 11 ani: doar vorbim",
+      "score": 47.6
+    },
+    {
+      "formula": "Contrarian Flip",
+      "spoken": "Prima lui vizită după 11 ani? N-am făcut nimic.",
+      "on_screen": "Prima vizită: nimic făcut",
+      "score": 44
+    }
+  ],
+  "chosen_hook": 0,
+  "ab_test": {
+    "hook_a": 0,
+    "hook_b": 1,
+    "learn_if_a": "Un număr mare și clar („11 ani”) plus „poate ești ca el” îi oprește pe cei care amână.",
+    "learn_if_b": "Intrarea direct în mijlocul poveștii (curiozitatea) ține mai bine decât numărul pus în față.",
+    "hold_constant": [
+      "coperta",
+      "tot ce vine după hook",
+      "descrierea",
+      "lungimea",
+      "ora postării"
+    ],
+    "decide_by": "Retenția la 3 secunde, după ~1.000 de vizualizări fiecare (nu like-urile)"
+  },
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0,
+      "end": 2.55,
+      "spoken": "11 ani n-a mai intrat la dentist.",
+      "on_screen": "11 ani fără dentist",
+      "shot": "Close-up frontal, intră în cadru spre cameră, deja ridicând 2 degete + gest „11” (mișcare din frame 0)",
+      "emphasis": "11"
+    },
+    {
+      "section": "hook",
+      "start": 2.55,
+      "end": 4,
+      "spoken": "Poate ești ca el.",
+      "on_screen": "Tu de câți ani?",
+      "shot": "Punch-in, arată spre cameră",
+      "emphasis": "Tu"
+    },
+    {
+      "section": "stake",
+      "start": 4,
+      "end": 7.64,
+      "spoken": "Îi era frică de la o extracție urâtă, din copilărie.",
+      "on_screen": "Frică din copilărie",
+      "shot": "Cadru larg, așezat pe taburet lângă scaunul dentar gol, ton mai încet",
+      "emphasis": "Frică"
+    },
+    {
+      "section": "body",
+      "start": 7.64,
+      "end": 10.55,
+      "spoken": "Prima dată, 30 de minute. Doar am vorbit.",
+      "on_screen": "Vizita 1: doar vorbit",
+      "shot": "Cadru larg, arată spre cele două scaune: el și pacientul, față în față",
+      "emphasis": "vorbit"
+    },
+    {
+      "section": "body",
+      "start": 10.55,
+      "end": 12.73,
+      "spoken": "A doua oară, o igienizare. Atât.",
+      "on_screen": "Vizita 2: igienizare",
+      "shot": "Close-up pe mâini: pune pe tavă doar periuța și instrumentele de igienizare",
+      "emphasis": "igienizare"
+    },
+    {
+      "section": "payoff",
+      "start": 12.73,
+      "end": 15.64,
+      "spoken": "Acum vine singur la control, la 6 luni.",
+      "on_screen": "Acum: control la 6 luni",
+      "shot": "Recepție: monitorul cu calendarul de programări (nume blurate), arată un control peste 6 luni",
+      "emphasis": "6"
+    },
+    {
+      "section": "payoff",
+      "start": 15.64,
+      "end": 18.19,
+      "spoken": "Așa începe orice prima vizită la noi.",
+      "on_screen": "Prima vizită = discuție",
+      "shot": "Mers prin recepție spre cameră",
+      "emphasis": "discuție"
+    },
+    {
+      "section": "cta",
+      "start": 18.18,
+      "end": 20.73,
+      "spoken": "Dacă amâni și tu, scrie-mi în mesaj.",
+      "on_screen": "Scrie-mi în mesaj",
+      "shot": "Ține telefonul spre cameră cu ecranul de mesaje Instagram (nume blurate)",
+      "emphasis": "mesaj"
+    },
+    {
+      "section": "loop",
+      "start": 20.73,
+      "end": 22.91,
+      "spoken": "11 ani sau 2? Întâi vorbim.",
+      "on_screen": "Întâi vorbim",
+      "shot": "Înapoi la close-up frontal din cabinet, zâmbet, același gest „11”",
+      "emphasis": "vorbim"
+    }
+  ],
+  "estimated_seconds": 22.91,
+  "cta": "Dacă amâni și tu, scrie-mi în mesaj.",
+  "cta_reason": "La noi prima vizită e doar o discuție: în mesaj îți spun cum decurge, fără să te angajezi la nimic.",
+  "placeholders": [],
+  "teleprompter": "11 ani n-a mai intrat la dentist.\nPoate ești ca el.\nÎi era frică de la o extracție urâtă, din copilărie.\nPrima dată, 30 de minute. Doar am vorbit.\nA doua oară, o igienizare. Atât.\nAcum vine singur la control, la 6 luni.\nAșa începe orice prima vizită la noi.\nDacă amâni și tu, scrie-mi în mesaj.\n11 ani sau 2? Întâi vorbim.",
+  "checks": {
+    "hook_score": 50.6,
+    "beat_flags": [],
+    "human_score": 52.8
+  },
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "A: cabinet, close-up frontal",
+      "frame": "De la piept în sus, telefon pe trepied la nivelul ochilor, scaunul dentar în spate",
+      "covers_beats": [
+        1,
+        2,
+        9
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "A: cabinet, cadru larg",
+      "frame": "Telefonul mai departe; taburetul și scaunul dentar gol în cadru",
+      "covers_beats": [
+        3,
+        4
+      ],
+      "essential": true
+    },
+    {
+      "n": 3,
+      "setup": "A: cabinet, close-up pe mâini",
+      "frame": "Tava de instrumente de sus, doar mâinile",
+      "covers_beats": [
+        5
+      ],
+      "essential": false
+    },
+    {
+      "n": 4,
+      "setup": "B: recepție, monitor",
+      "frame": "Ecranul cu calendarul de programări, nume blurate",
+      "covers_beats": [
+        6
+      ],
+      "essential": false
+    },
+    {
+      "n": 5,
+      "setup": "B: recepție, mers",
+      "frame": "Telefon pe trepied la capătul holului, recepție goală, fără pacienți",
+      "covers_beats": [
+        7
+      ],
+      "essential": true
+    },
+    {
+      "n": 6,
+      "setup": "B: recepție, ecran telefon",
+      "frame": "Ecranul cu mesaje Instagram spre cameră, nume și poze blurate",
+      "covers_beats": [
+        8
+      ],
+      "essential": true
+    }
+  ]
+}

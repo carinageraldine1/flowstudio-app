@@ -1,0 +1,164 @@
+{
+  "idea_id": "idea-1",
+  "profile": "test",
+  "language": "en",
+  "target_seconds": 25,
+  "brief": {
+    "objective": "Get clients",
+    "length_range": "20-30",
+    "angle": null,
+    "domain": "Professional Services"
+  },
+  "hooks": [
+    {
+      "formula": "contrarian",
+      "spoken": "You don't need an hour at the gym.",
+      "on_screen": "20 min is enough",
+      "score": 48.6
+    },
+    {
+      "formula": "If This, Then Watch",
+      "spoken": "If no time to train, watch this.",
+      "on_screen": "SOUND FAMILIAR?",
+      "score": 44.4
+    },
+    {
+      "formula": "Nobody Tells You",
+      "spoken": "busy founders: nobody tells you this part.",
+      "on_screen": "NOBODY SAYS THIS",
+      "score": 52.2
+    }
+  ],
+  "chosen_hook": 2,
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0,
+      "end": 2.6,
+      "spoken": "busy founders: nobody tells you this part.",
+      "on_screen": "NOBODY SAYS THIS",
+      "shot": "Front, close-up, already mid-gesture at frame 0",
+      "emphasis": "NOBODY"
+    },
+    {
+      "section": "stake",
+      "start": 2.6,
+      "end": 4,
+      "spoken": "no time to train.",
+      "on_screen": "SOUND FAMILIAR?",
+      "shot": "Same setup, slight push-in",
+      "emphasis": "SOUND"
+    },
+    {
+      "section": "body",
+      "start": 4,
+      "end": 4.7,
+      "spoken": "{short sessions}",
+      "on_screen": "SHORT SESSIONS",
+      "shot": "Side angle, waist up",
+      "emphasis": "SHORT"
+    },
+    {
+      "section": "body",
+      "start": 4.7,
+      "end": 5.1,
+      "spoken": "{consistency}",
+      "on_screen": "CONSISTENCY",
+      "shot": "Cut-in close-up of hands while explaining",
+      "emphasis": "CONSISTENCY"
+    },
+    {
+      "section": "cta",
+      "start": 5.1,
+      "end": 10.2,
+      "spoken": "If this sounds like your company, a short call shows you where to start.",
+      "on_screen": null,
+      "shot": "Back to front, relaxed, point down to the caption",
+      "emphasis": null
+    },
+    {
+      "section": "cta",
+      "start": 10.2,
+      "end": 11.6,
+      "spoken": "Book a free call.",
+      "on_screen": "BOOK A FREE CALL",
+      "shot": "Back to front, relaxed, point down to the caption",
+      "emphasis": "BOOK"
+    }
+  ],
+  "estimated_seconds": 11.6,
+  "cta": "Book a free call",
+  "placeholders": [
+    "{short sessions}",
+    "{consistency}"
+  ],
+  "teleprompter": "busy founders: nobody tells you this part.\nno time to train.\n{short sessions}\n{consistency}\nIf this sounds like your company, a short call shows you where to start.\nBook a free call.",
+  "checks": {
+    "hook_score": 52.2,
+    "beat_flags": [
+      "Beat 5: 5.1s on one beat",
+      "Lines in {braces} are yours to say in your own words (no LLM connected yet).",
+      "Spoken length 11.6 s is outside 20-30 s once filled in: adjust the {placeholders}."
+    ],
+    "human_score": null
+  },
+  "boxes": {
+    "who": "busy founders",
+    "pain": "no time to train",
+    "more_pain": null,
+    "others_get_wrong": null,
+    "why_you": null,
+    "proof": null,
+    "what_you_do": "I help busy founders get fit in 20 minutes a day",
+    "feeling": null,
+    "action": "Book a free call"
+  },
+  "cta_reason": "If this sounds like your company, a short call shows you where to start.",
+  "ab_test": {
+    "hook_a": 2,
+    "hook_b": 0,
+    "learn_if_a": "Leading with \"Nobody Tells You\" stops your viewers better.",
+    "learn_if_b": "Leading with \"contrarian\" stops your viewers better.",
+    "hold_constant": [
+      "cover",
+      "length",
+      "caption",
+      "posting time",
+      "everything after the hook"
+    ],
+    "decide_by": "3-second retention after roughly 1,000 views each, not likes"
+  },
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "Front, eye level, window light",
+      "frame": "Close-up, phone at eye level",
+      "covers_beats": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "Side angle, same spot",
+      "frame": "Waist up, 45 degrees",
+      "covers_beats": [
+        3,
+        4
+      ],
+      "essential": true
+    },
+    {
+      "n": 3,
+      "setup": "Detail",
+      "frame": "Hands, screen or object close-up",
+      "covers_beats": [
+        4
+      ],
+      "essential": false
+    }
+  ]
+}

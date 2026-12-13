@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sourcetms-free": {
+      "type": "http",
+      "url": "https://vault.sourcetms.com/mcp/free"
+    }
+  }
+}

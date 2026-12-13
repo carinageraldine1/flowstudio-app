@@ -1,0 +1,968 @@
+{
+ "source": "https://www.youtube.com/shorts/bH9jjQL9DB0",
+ "length_s": 35.9,
+ "cuts": 12,
+ "average_shot_s": 2.76,
+ "median_shot_s": 2.33,
+ "cuts_per_second": 0.33,
+ "words_per_second": 4.38,
+ "first_3s_said": "You can now give ChatGBT a job and just walk away. OpenAI just rolled",
+ "cut_times": [
+  2.33,
+  4.03,
+  5.43,
+  7.67,
+  8.6,
+  11.1,
+  13.97,
+  15.53,
+  24.3,
+  26.9,
+  30.3,
+  34.23
+ ],
+ "words": [
+  {
+   "text": "You",
+   "start": 0.0,
+   "end": 0.08,
+   "p": 0.838
+  },
+  {
+   "text": "can",
+   "start": 0.08,
+   "end": 0.16,
+   "p": 0.984
+  },
+  {
+   "text": "now",
+   "start": 0.16,
+   "end": 0.28,
+   "p": 0.976
+  },
+  {
+   "text": "give",
+   "start": 0.28,
+   "end": 0.44,
+   "p": 0.985
+  },
+  {
+   "text": "ChatGBT",
+   "start": 0.44,
+   "end": 0.94,
+   "p": 0.604
+  },
+  {
+   "text": "a",
+   "start": 0.94,
+   "end": 1.06,
+   "p": 0.993
+  },
+  {
+   "text": "job",
+   "start": 1.06,
+   "end": 1.28,
+   "p": 0.998
+  },
+  {
+   "text": "and",
+   "start": 1.28,
+   "end": 1.48,
+   "p": 0.879
+  },
+  {
+   "text": "just",
+   "start": 1.48,
+   "end": 1.68,
+   "p": 0.885
+  },
+  {
+   "text": "walk",
+   "start": 1.68,
+   "end": 1.86,
+   "p": 0.994
+  },
+  {
+   "text": "away.",
+   "start": 1.86,
+   "end": 2.18,
+   "p": 0.998
+  },
+  {
+   "text": "OpenAI",
+   "start": 2.3,
+   "end": 2.62,
+   "p": 0.932
+  },
+  {
+   "text": "just",
+   "start": 2.62,
+   "end": 2.84,
+   "p": 0.964
+  },
+  {
+   "text": "rolled",
+   "start": 2.84,
+   "end": 3.04,
+   "p": 0.933
+  },
+  {
+   "text": "out",
+   "start": 3.04,
+   "end": 3.2,
+   "p": 0.988
+  },
+  {
+   "text": "these",
+   "start": 3.2,
+   "end": 3.36,
+   "p": 0.976
+  },
+  {
+   "text": "things",
+   "start": 3.36,
+   "end": 3.6,
+   "p": 0.987
+  },
+  {
+   "text": "called",
+   "start": 3.6,
+   "end": 3.88,
+   "p": 0.974
+  },
+  {
+   "text": "dots",
+   "start": 3.88,
+   "end": 4.22,
+   "p": 0.29
+  },
+  {
+   "text": "and",
+   "start": 4.22,
+   "end": 4.5,
+   "p": 0.357
+  },
+  {
+   "text": "here's",
+   "start": 4.5,
+   "end": 4.74,
+   "p": 0.987
+  },
+  {
+   "text": "how",
+   "start": 4.74,
+   "end": 4.88,
+   "p": 0.998
+  },
+  {
+   "text": "they",
+   "start": 4.88,
+   "end": 4.96,
+   "p": 0.991
+  },
+  {
+   "text": "work.",
+   "start": 4.96,
+   "end": 5.2,
+   "p": 0.997
+  },
+  {
+   "text": "A",
+   "start": 5.4,
+   "end": 5.46,
+   "p": 0.921
+  },
+  {
+   "text": "dot's",
+   "start": 5.46,
+   "end": 5.72,
+   "p": 0.72
+  },
+  {
+   "text": "basically",
+   "start": 5.72,
+   "end": 6.08,
+   "p": 0.985
+  },
+  {
+   "text": "an",
+   "start": 6.08,
+   "end": 6.28,
+   "p": 0.993
+  },
+  {
+   "text": "agent",
+   "start": 6.28,
+   "end": 6.48,
+   "p": 0.945
+  },
+  {
+   "text": "that",
+   "start": 6.48,
+   "end": 6.7,
+   "p": 0.994
+  },
+  {
+   "text": "never",
+   "start": 6.7,
+   "end": 6.92,
+   "p": 0.998
+  },
+  {
+   "text": "logs",
+   "start": 6.92,
+   "end": 7.16,
+   "p": 0.978
+  },
+  {
+   "text": "off.",
+   "start": 7.16,
+   "end": 7.48,
+   "p": 0.993
+  },
+  {
+   "text": "It",
+   "start": 7.66,
+   "end": 7.68,
+   "p": 0.991
+  },
+  {
+   "text": "lives",
+   "start": 7.68,
+   "end": 7.86,
+   "p": 0.994
+  },
+  {
+   "text": "in",
+   "start": 7.86,
+   "end": 8.0,
+   "p": 0.997
+  },
+  {
+   "text": "ChatGBT,",
+   "start": 8.0,
+   "end": 8.66,
+   "p": 0.974
+  },
+  {
+   "text": "powered",
+   "start": 8.86,
+   "end": 9.06,
+   "p": 0.991
+  },
+  {
+   "text": "by",
+   "start": 9.06,
+   "end": 9.22,
+   "p": 0.998
+  },
+  {
+   "text": "OpenAI's",
+   "start": 9.22,
+   "end": 9.8,
+   "p": 0.958
+  },
+  {
+   "text": "family",
+   "start": 9.8,
+   "end": 10.1,
+   "p": 0.981
+  },
+  {
+   "text": "of",
+   "start": 10.1,
+   "end": 10.28,
+   "p": 0.569
+  },
+  {
+   "text": "frontier",
+   "start": 10.28,
+   "end": 10.44,
+   "p": 0.673
+  },
+  {
+   "text": "models",
+   "start": 10.44,
+   "end": 10.88,
+   "p": 0.998
+  },
+  {
+   "text": "and",
+   "start": 10.88,
+   "end": 11.24,
+   "p": 0.487
+  },
+  {
+   "text": "it's",
+   "start": 11.24,
+   "end": 11.48,
+   "p": 0.952
+  },
+  {
+   "text": "got",
+   "start": 11.48,
+   "end": 11.6,
+   "p": 0.996
+  },
+  {
+   "text": "its",
+   "start": 11.6,
+   "end": 11.74,
+   "p": 0.802
+  },
+  {
+   "text": "own",
+   "start": 11.74,
+   "end": 11.86,
+   "p": 0.998
+  },
+  {
+   "text": "cloud",
+   "start": 11.86,
+   "end": 12.12,
+   "p": 0.962
+  },
+  {
+   "text": "computer.",
+   "start": 12.12,
+   "end": 12.7,
+   "p": 0.991
+  },
+  {
+   "text": "Yeah,",
+   "start": 12.84,
+   "end": 12.96,
+   "p": 0.961
+  },
+  {
+   "text": "its",
+   "start": 13.12,
+   "end": 13.22,
+   "p": 0.56
+  },
+  {
+   "text": "own",
+   "start": 13.22,
+   "end": 13.38,
+   "p": 0.997
+  },
+  {
+   "text": "computer.",
+   "start": 13.38,
+   "end": 13.8,
+   "p": 0.999
+  },
+  {
+   "text": "You",
+   "start": 13.96,
+   "end": 14.02,
+   "p": 0.986
+  },
+  {
+   "text": "don't",
+   "start": 14.02,
+   "end": 14.14,
+   "p": 0.998
+  },
+  {
+   "text": "babysit",
+   "start": 14.14,
+   "end": 14.7,
+   "p": 0.963
+  },
+  {
+   "text": "it",
+   "start": 14.7,
+   "end": 14.82,
+   "p": 0.993
+  },
+  {
+   "text": "with",
+   "start": 14.82,
+   "end": 14.96,
+   "p": 0.997
+  },
+  {
+   "text": "prompts,",
+   "start": 14.96,
+   "end": 15.24,
+   "p": 0.975
+  },
+  {
+   "text": "you",
+   "start": 15.46,
+   "end": 15.56,
+   "p": 0.985
+  },
+  {
+   "text": "just",
+   "start": 15.56,
+   "end": 15.7,
+   "p": 0.992
+  },
+  {
+   "text": "hand",
+   "start": 15.7,
+   "end": 15.94,
+   "p": 0.938
+  },
+  {
+   "text": "it",
+   "start": 15.94,
+   "end": 16.04,
+   "p": 0.99
+  },
+  {
+   "text": "something",
+   "start": 16.04,
+   "end": 16.24,
+   "p": 0.909
+  },
+  {
+   "text": "and",
+   "start": 16.24,
+   "end": 16.54,
+   "p": 0.994
+  },
+  {
+   "text": "let",
+   "start": 16.54,
+   "end": 16.66,
+   "p": 0.997
+  },
+  {
+   "text": "it",
+   "start": 16.66,
+   "end": 16.76,
+   "p": 0.999
+  },
+  {
+   "text": "run",
+   "start": 16.76,
+   "end": 16.92,
+   "p": 0.999
+  },
+  {
+   "text": "for",
+   "start": 16.92,
+   "end": 17.06,
+   "p": 0.997
+  },
+  {
+   "text": "itself.",
+   "start": 17.06,
+   "end": 17.36,
+   "p": 0.977
+  },
+  {
+   "text": "For",
+   "start": 17.6,
+   "end": 17.72,
+   "p": 0.996
+  },
+  {
+   "text": "example,",
+   "start": 17.72,
+   "end": 18.0,
+   "p": 0.998
+  },
+  {
+   "text": "I",
+   "start": 18.2,
+   "end": 18.22,
+   "p": 0.926
+  },
+  {
+   "text": "toss",
+   "start": 18.22,
+   "end": 18.4,
+   "p": 0.488
+  },
+  {
+   "text": "mine",
+   "start": 18.4,
+   "end": 18.64,
+   "p": 0.896
+  },
+  {
+   "text": "a",
+   "start": 18.64,
+   "end": 18.8,
+   "p": 0.811
+  },
+  {
+   "text": "product",
+   "start": 18.8,
+   "end": 18.98,
+   "p": 0.992
+  },
+  {
+   "text": "launch.",
+   "start": 18.98,
+   "end": 19.3,
+   "p": 0.997
+  },
+  {
+   "text": "It",
+   "start": 19.48,
+   "end": 19.56,
+   "p": 0.991
+  },
+  {
+   "text": "maps",
+   "start": 19.56,
+   "end": 19.76,
+   "p": 0.507
+  },
+  {
+   "text": "the",
+   "start": 19.76,
+   "end": 19.96,
+   "p": 0.998
+  },
+  {
+   "text": "plan,",
+   "start": 19.96,
+   "end": 20.2,
+   "p": 0.983
+  },
+  {
+   "text": "built",
+   "start": 20.36,
+   "end": 20.5,
+   "p": 0.986
+  },
+  {
+   "text": "the",
+   "start": 20.5,
+   "end": 20.66,
+   "p": 0.98
+  },
+  {
+   "text": "landing",
+   "start": 20.66,
+   "end": 20.84,
+   "p": 0.997
+  },
+  {
+   "text": "page",
+   "start": 20.84,
+   "end": 21.1,
+   "p": 0.997
+  },
+  {
+   "text": "in",
+   "start": 21.1,
+   "end": 21.26,
+   "p": 0.953
+  },
+  {
+   "text": "Codex",
+   "start": 21.26,
+   "end": 21.66,
+   "p": 0.832
+  },
+  {
+   "text": "and",
+   "start": 21.66,
+   "end": 21.8,
+   "p": 0.8
+  },
+  {
+   "text": "only",
+   "start": 21.8,
+   "end": 22.08,
+   "p": 0.989
+  },
+  {
+   "text": "ever",
+   "start": 22.08,
+   "end": 22.26,
+   "p": 0.994
+  },
+  {
+   "text": "pinged",
+   "start": 22.26,
+   "end": 22.58,
+   "p": 0.946
+  },
+  {
+   "text": "me",
+   "start": 22.58,
+   "end": 22.68,
+   "p": 0.997
+  },
+  {
+   "text": "when",
+   "start": 22.68,
+   "end": 22.82,
+   "p": 0.992
+  },
+  {
+   "text": "it",
+   "start": 22.82,
+   "end": 22.9,
+   "p": 0.965
+  },
+  {
+   "text": "actually",
+   "start": 22.9,
+   "end": 23.14,
+   "p": 0.954
+  },
+  {
+   "text": "needed",
+   "start": 23.14,
+   "end": 23.5,
+   "p": 0.998
+  },
+  {
+   "text": "something",
+   "start": 23.5,
+   "end": 23.78,
+   "p": 0.998
+  },
+  {
+   "text": "from",
+   "start": 23.78,
+   "end": 24.02,
+   "p": 0.792
+  },
+  {
+   "text": "me.",
+   "start": 24.02,
+   "end": 24.16,
+   "p": 0.874
+  },
+  {
+   "text": "It",
+   "start": 24.26,
+   "end": 24.36,
+   "p": 0.994
+  },
+  {
+   "text": "pulls",
+   "start": 24.36,
+   "end": 24.52,
+   "p": 0.996
+  },
+  {
+   "text": "from",
+   "start": 24.52,
+   "end": 24.68,
+   "p": 0.952
+  },
+  {
+   "text": "your",
+   "start": 24.68,
+   "end": 24.8,
+   "p": 0.995
+  },
+  {
+   "text": "ChatGBT",
+   "start": 24.8,
+   "end": 25.36,
+   "p": 0.984
+  },
+  {
+   "text": "memory",
+   "start": 25.36,
+   "end": 25.64,
+   "p": 0.996
+  },
+  {
+   "text": "and",
+   "start": 25.64,
+   "end": 25.9,
+   "p": 0.763
+  },
+  {
+   "text": "whatever",
+   "start": 25.9,
+   "end": 26.08,
+   "p": 0.995
+  },
+  {
+   "text": "apps",
+   "start": 26.08,
+   "end": 26.38,
+   "p": 0.994
+  },
+  {
+   "text": "you",
+   "start": 26.38,
+   "end": 26.46,
+   "p": 0.994
+  },
+  {
+   "text": "hook",
+   "start": 26.46,
+   "end": 26.62,
+   "p": 0.999
+  },
+  {
+   "text": "up",
+   "start": 26.62,
+   "end": 26.8,
+   "p": 0.99
+  },
+  {
+   "text": "with",
+   "start": 26.8,
+   "end": 26.98,
+   "p": 0.931
+  },
+  {
+   "text": "ChatGBT",
+   "start": 26.98,
+   "end": 27.62,
+   "p": 0.992
+  },
+  {
+   "text": "work",
+   "start": 27.62,
+   "end": 27.86,
+   "p": 0.841
+  },
+  {
+   "text": "and",
+   "start": 27.86,
+   "end": 28.1,
+   "p": 0.994
+  },
+  {
+   "text": "Codex",
+   "start": 28.1,
+   "end": 28.56,
+   "p": 0.938
+  },
+  {
+   "text": "both",
+   "start": 28.56,
+   "end": 28.76,
+   "p": 0.835
+  },
+  {
+   "text": "grinding",
+   "start": 28.76,
+   "end": 29.12,
+   "p": 0.982
+  },
+  {
+   "text": "in",
+   "start": 29.12,
+   "end": 29.3,
+   "p": 0.942
+  },
+  {
+   "text": "the",
+   "start": 29.3,
+   "end": 29.36,
+   "p": 0.997
+  },
+  {
+   "text": "background",
+   "start": 29.36,
+   "end": 29.66,
+   "p": 0.997
+  },
+  {
+   "text": "for",
+   "start": 29.66,
+   "end": 29.98,
+   "p": 0.984
+  },
+  {
+   "text": "you.",
+   "start": 29.98,
+   "end": 30.16,
+   "p": 0.997
+  },
+  {
+   "text": "And",
+   "start": 30.26,
+   "end": 30.3,
+   "p": 0.861
+  },
+  {
+   "text": "you",
+   "start": 30.3,
+   "end": 30.38,
+   "p": 0.966
+  },
+  {
+   "text": "can",
+   "start": 30.38,
+   "end": 30.48,
+   "p": 0.971
+  },
+  {
+   "text": "even",
+   "start": 30.48,
+   "end": 30.62,
+   "p": 0.994
+  },
+  {
+   "text": "text",
+   "start": 30.62,
+   "end": 30.92,
+   "p": 0.95
+  },
+  {
+   "text": "your",
+   "start": 30.92,
+   "end": 31.14,
+   "p": 0.995
+  },
+  {
+   "text": "dot",
+   "start": 31.14,
+   "end": 31.36,
+   "p": 0.778
+  },
+  {
+   "text": "to",
+   "start": 31.36,
+   "end": 31.52,
+   "p": 0.985
+  },
+  {
+   "text": "keep",
+   "start": 31.52,
+   "end": 31.68,
+   "p": 0.997
+  },
+  {
+   "text": "things",
+   "start": 31.68,
+   "end": 31.88,
+   "p": 0.993
+  },
+  {
+   "text": "moving",
+   "start": 31.88,
+   "end": 32.16,
+   "p": 0.999
+  },
+  {
+   "text": "while",
+   "start": 32.16,
+   "end": 32.36,
+   "p": 0.973
+  },
+  {
+   "text": "you're",
+   "start": 32.36,
+   "end": 32.48,
+   "p": 0.971
+  },
+  {
+   "text": "away",
+   "start": 32.48,
+   "end": 32.66,
+   "p": 0.999
+  },
+  {
+   "text": "from",
+   "start": 32.66,
+   "end": 32.8,
+   "p": 0.99
+  },
+  {
+   "text": "your",
+   "start": 32.8,
+   "end": 32.92,
+   "p": 0.993
+  },
+  {
+   "text": "computer,",
+   "start": 32.92,
+   "end": 33.3,
+   "p": 0.997
+  },
+  {
+   "text": "straight",
+   "start": 33.4,
+   "end": 33.56,
+   "p": 0.989
+  },
+  {
+   "text": "from",
+   "start": 33.56,
+   "end": 33.78,
+   "p": 0.997
+  },
+  {
+   "text": "your",
+   "start": 33.78,
+   "end": 33.9,
+   "p": 0.996
+  },
+  {
+   "text": "phone.",
+   "start": 33.9,
+   "end": 34.12,
+   "p": 0.999
+  },
+  {
+   "text": "Links",
+   "start": 34.24,
+   "end": 34.4,
+   "p": 0.868
+  },
+  {
+   "text": "in",
+   "start": 34.4,
+   "end": 34.56,
+   "p": 0.98
+  },
+  {
+   "text": "the",
+   "start": 34.56,
+   "end": 34.62,
+   "p": 0.997
+  },
+  {
+   "text": "pinned",
+   "start": 34.62,
+   "end": 34.72,
+   "p": 0.576
+  },
+  {
+   "text": "comment,",
+   "start": 34.72,
+   "end": 35.0,
+   "p": 0.797
+  },
+  {
+   "text": "so",
+   "start": 35.14,
+   "end": 35.24,
+   "p": 0.995
+  },
+  {
+   "text": "go",
+   "start": 35.24,
+   "end": 35.4,
+   "p": 0.978
+  },
+  {
+   "text": "check",
+   "start": 35.4,
+   "end": 35.58,
+   "p": 0.998
+  },
+  {
+   "text": "it",
+   "start": 35.58,
+   "end": 35.72,
+   "p": 0.998
+  },
+  {
+   "text": "out.",
+   "start": 35.72,
+   "end": 35.82,
+   "p": 0.999
+  }
+ ]
+}

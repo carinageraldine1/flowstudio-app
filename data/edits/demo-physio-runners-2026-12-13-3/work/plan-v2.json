@@ -1,0 +1,89 @@
+{
+  "theme": {
+    "colour": "flow",
+    "bg": "flat",
+    "card": "lifted",
+    "fonts": "grotesk"
+  },
+  "captions": "headline",
+  "beats": [
+    {
+      "beat": 0,
+      "layout": "face"
+    },
+    {
+      "beat": 1,
+      "layout": "punch"
+    },
+    {
+      "beat": 2,
+      "layout": "card-top",
+      "graphic": {
+        "id": "e01-kinetic-quote",
+        "props": {
+          "kicker": "SAME WEEK",
+          "text": "Distance ↑ Speed ↑",
+          "key": "Speed ↑"
+        }
+      }
+    },
+    {
+      "beat": 3,
+      "layout": "face"
+    },
+    {
+      "beat": 4,
+      "layout": "punch"
+    },
+    {
+      "beat": 5,
+      "layout": "card-top",
+      "graphic": {
+        "id": "e03-big-number",
+        "props": {
+          "value": "1",
+          "caption": "change per week",
+          "sub": ""
+        },
+        "lead": 0.8
+      }
+    },
+    {
+      "beat": 6,
+      "layout": "punch"
+    },
+    {
+      "beat": 7,
+      "layout": "graphic",
+      "graphic": {
+        "id": "e01-kinetic-quote",
+        "props": {
+          "kicker": "THE FIX",
+          "text": "Load > rest",
+          "key": "Load"
+        }
+      }
+    },
+    {
+      "beat": 8,
+      "layout": "card-top",
+      "graphic": {
+        "id": "e03-big-number",
+        "props": {
+          "value": "6",
+          "caption": "marathons run",
+          "sub": ""
+        },
+        "lead": 0.8
+      }
+    },
+    {
+      "beat": 9,
+      "layout": "punch"
+    },
+    {
+      "beat": 10,
+      "layout": "face"
+    }
+  ]
+}

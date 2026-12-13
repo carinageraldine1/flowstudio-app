@@ -1,0 +1,99 @@
+{
+  "final": "output\\final.mp4",
+  "problems": [],
+  "notes": [],
+  "duration": 23.6,
+  "loudness": {
+    "whole": {
+      "lufs": -14.9,
+      "true_peak": -1.0
+    },
+    "hook_0_3s": {
+      "lufs": -13.8,
+      "true_peak": -1.0
+    },
+    "end_3s": {
+      "lufs": -15.4,
+      "true_peak": -1.0
+    }
+  },
+  "music_under_voice_lu": 36.0,
+  "words": [
+    {
+      "beat": 0,
+      "spoken": "Stop pitching your company on the first call.",
+      "heard": 1.0
+    },
+    {
+      "beat": 1,
+      "spoken": "Do this instead.",
+      "heard": 1.0
+    },
+    {
+      "beat": 2,
+      "spoken": "Founders who sell alone spend it on their own story.",
+      "heard": 1.0
+    },
+    {
+      "beat": 3,
+      "spoken": "The client nods, says thanks, and goes quiet.",
+      "heard": 1.0
+    },
+    {
+      "beat": 4,
+      "spoken": "Flip it. Ask how they buy.",
+      "heard": 1.0
+    },
+    {
+      "beat": 5,
+      "spoken": "Who else signs off? By what date?",
+      "heard": 1.0
+    },
+    {
+      "beat": 6,
+      "spoken": "Then talk less than they do.",
+      "heard": 1.0
+    },
+    {
+      "beat": 7,
+      "spoken": "Before you hang up, book step two.",
+      "heard": 1.0
+    },
+    {
+      "beat": 8,
+      "spoken": "A real date in the calendar.",
+      "heard": 1.0
+    },
+    {
+      "beat": 9,
+      "spoken": "That's the follow-up most founders never send.",
+      "heard": 1.0
+    },
+    {
+      "beat": 10,
+      "spoken": "Want help with your first calls? Book a call.",
+      "heard": 1.0
+    },
+    {
+      "beat": 11,
+      "spoken": "Because the first call was never a pitch.",
+      "heard": 1.0
+    }
+  ],
+  "frames": {
+    "contact_sheet": "output\\checks\\contact-1fps.jpg",
+    "entrances": [
+      "output\\checks\\enter-000.00.jpg",
+      "output\\checks\\enter-002.10.jpg",
+      "output\\checks\\enter-003.00.jpg",
+      "output\\checks\\enter-005.43.jpg",
+      "output\\checks\\enter-008.60.jpg",
+      "output\\checks\\enter-010.03.jpg",
+      "output\\checks\\enter-011.93.jpg",
+      "output\\checks\\enter-013.23.jpg",
+      "output\\checks\\enter-015.37.jpg",
+      "output\\checks\\enter-016.67.jpg",
+      "output\\checks\\enter-019.10.jpg"
+    ]
+  }
+}

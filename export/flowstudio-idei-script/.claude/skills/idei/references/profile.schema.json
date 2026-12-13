@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FlowStudio client profile",
+  "type": "object",
+  "required": ["slug","language","business","client","question_bank","voice","cta","never_say","niche","provable_claims"],
+  "properties": {
+    "slug": { "type": "string" },
+    "language": { "type": "string" },
+    "website": { "type": ["string","null"] },
+    "business": { "type": "object", "properties": { "one_liner": {"type":"string"}, "difference": {"type":"string"}, "services": {"type":"array","items":{"type":"string"}} } },
+    "client": { "type": "object", "properties": { "ideal": {"type":"string"}, "pain": {"type":"string"} } },
+    "question_bank": { "type": "array", "items": { "type": "object", "required": ["text","kind","source"], "properties": { "text": {"type":"string"}, "kind": {"enum":["question","objection"]}, "source": {"type":"string"}, "used": {"type":"integer"} } } },
+    "myths": { "type": "array", "items": { "type": "string" } },
+    "mistakes": { "type": "array", "items": { "type": "string" } },
+    "stories": { "type": "array", "items": { "type": "string" } },
+    "provable_claims": { "type": "array", "items": { "type": "string" } },
+    "voice": { "type": "object", "properties": { "tone": {"enum":["Calm & expert","Direct & bold","Friendly & warm"]}, "phrases": {"type":"array","items":{"type":"string"}} } },
+    "cta": { "enum": ["Message me","Book a call","Visit my website","Follow me"] },
+    "never_say": { "type": "array", "items": { "type": "string" } },
+    "niche": { "type": "object", "properties": { "label": {"type":"string"}, "slug": {"type":"string"}, "queries": {"type":"array","items":{"type":"string"},"minItems":5,"maxItems":8} } },
+    "preferences": { "type": "object", "properties": { "liked_angles": {"type":"array","items":{"type":"string"}}, "skipped_angles": {"type":"array","items":{"type":"string"}}, "style_notes": {"type":"array","items":{"type":"string"}} } }
+  }
+}

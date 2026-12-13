@@ -1,0 +1,86 @@
+{
+  "final": "output/final.mp4",
+  "problems": [
+    "beat 4 ('Start with the clients who value your wo') only 0% heard in the final file: a clipped word or a misheard name - listen to it"
+  ],
+  "notes": [],
+  "duration": 18.3,
+  "loudness": {
+    "whole": {
+      "lufs": -14.4,
+      "true_peak": -0.8
+    },
+    "hook_0_3s": {
+      "lufs": -13.4,
+      "true_peak": -1.0
+    },
+    "end_3s": {
+      "lufs": -14.4,
+      "true_peak": -1.0
+    }
+  },
+  "words": [
+    {
+      "beat": 0,
+      "spoken": "1 pushback isn't your whole market.",
+      "heard": 1.0
+    },
+    {
+      "beat": 2,
+      "spoken": "You raised prices. Your biggest client said no. You froze.",
+      "heard": 1.0
+    },
+    {
+      "beat": 3,
+      "spoken": "You started with the 1 client likeliest to say no.",
+      "heard": 1.0
+    },
+    {
+      "beat": 4,
+      "spoken": "Start with the clients who value your work most.",
+      "heard": 0
+    },
+    {
+      "beat": 5,
+      "spoken": "And skip the hourly rate. Offer a fixed package.",
+      "heard": 1.0
+    },
+    {
+      "beat": 6,
+      "spoken": "We've run this with 34 service firms since 2022.",
+      "heard": 0.89
+    },
+    {
+      "beat": 7,
+      "spoken": "Book a call. We'll pick who you raise first.",
+      "heard": 1.0
+    },
+    {
+      "beat": 8,
+      "spoken": "1 pushback. Everyone else hasn't been asked.",
+      "heard": 1.0
+    }
+  ],
+  "frames": {
+    "contact_sheet": "output/checks/contact-1fps.jpg",
+    "entrances": [
+      "output/checks/enter-000.00.jpg",
+      "output/checks/enter-001.93.jpg",
+      "output/checks/enter-004.40.jpg",
+      "output/checks/enter-006.63.jpg",
+      "output/checks/enter-008.97.jpg",
+      "output/checks/enter-011.37.jpg",
+      "output/checks/enter-013.67.jpg",
+      "output/checks/enter-015.60.jpg"
+    ]
+  },
+  "final_review": {
+    "status": "revise",
+    "average": null,
+    "failures": [
+      "no critic.json: run the independent review (critic_gate.py --brief)",
+      "finish.py: beat 4 ('Start with the clients who value your wo') only 0% heard in the final file: a clipped word or a misheard name - listen to it"
+    ],
+    "notes": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "theme": { "colour": "flow", "bg": "glow", "card": "lifted", "fonts": "grotesk" },
+  "captions": "headline",
+  "beats": [
+    { "beat": 0, "layout": "face" },
+    { "beat": 2, "layout": "punch" },
+    { "beat": 3, "layout": "face" },
+    { "beat": 4, "layout": "punch" },
+    { "beat": 5, "layout": "card-top", "graphic": { "id": "c02-versus", "props": { "title": "Raise the price", "sub": "Price the outcome, not the hours", "left": "Hourly rate", "leftItems": ["Higher number per hour"], "right": "Fixed package", "rightItems": ["One price for the outcome"] } } },
+    { "beat": 6, "layout": "graphic", "graphic": { "id": "e03-big-number", "props": { "value": "34", "caption": "B2B service firms", "sub": "since 2022" } } },
+    { "beat": 7, "layout": "graphic", "graphic": { "id": "e06-cta-button", "props": { "question": "Who do you raise first?", "button": "Book a call", "done": "✓ Booked", "note": "Link in bio", "doneNote": "We'll pick together" } } },
+    { "beat": 8, "layout": "face" }
+  ]
+}

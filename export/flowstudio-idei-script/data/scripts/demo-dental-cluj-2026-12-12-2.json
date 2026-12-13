@@ -1,0 +1,210 @@
+{
+  "idea_id": "demo-dental-cluj-2026-12-12-2",
+  "profile": "demo-dental-cluj",
+  "language": "en",
+  "target_seconds": 25,
+  "brief": {
+    "objective": "Get clients",
+    "length_range": "20-30",
+    "angle": "Written natively in English, not translated",
+    "domain": "dentistry (dental clinic)"
+  },
+  "boxes": {
+    "who": "Adults who haven't seen a dentist in years because they're scared or embarrassed",
+    "pain": "Fear of the dentist after a bad experience",
+    "more_pain": null,
+    "others_get_wrong": "The first visit is just a 30-minute talk, no instruments",
+    "why_you": null,
+    "proof": "The patient who stayed away 11 years now books his own checkup every 6 months (clinic's own story, Q11, no name)",
+    "what_you_do": "Professional cleaning (step 2 of the story)",
+    "feeling": "He comes in for checkups on his own, without the fear",
+    "action": "Message me"
+  },
+  "hooks": [
+    {
+      "formula": "Contrarian Flip",
+      "spoken": "His first visit in 11 years? We didn't touch his teeth.",
+      "on_screen": "11 years. Zero teeth touched",
+      "score": 77.8
+    },
+    {
+      "formula": "Someone Else's Result",
+      "spoken": "He avoided the dentist for 11 years. Sound like you?",
+      "on_screen": "11 years without a dentist",
+      "score": 54.8
+    },
+    {
+      "formula": "Nobody Tells You",
+      "spoken": "Nobody tells you your first dentist visit can be just talking.",
+      "on_screen": "First visit: just talking",
+      "score": 54.4
+    }
+  ],
+  "chosen_hook": 0,
+  "ab_test": {
+    "hook_a": 0,
+    "hook_b": 1,
+    "learn_if_a": "Scared adults stop for the surprise (a dentist who did nothing) more than for recognising themselves.",
+    "learn_if_b": "Naming their own situation (\"sound like you?\") holds them better than the surprise.",
+    "hold_constant": [
+      "cover",
+      "everything after the hook",
+      "caption",
+      "length",
+      "posting time"
+    ],
+    "decide_by": "3-second retention after ~1,000 views each (not likes)"
+  },
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0,
+      "end": 2.18,
+      "spoken": "His first visit in 11 years?",
+      "on_screen": "11 years. Zero teeth touched",
+      "shot": "Close-up frontal, already pushing the instrument tray out of frame at frame 0",
+      "emphasis": "Zero"
+    },
+    {
+      "section": "hook",
+      "start": 2.18,
+      "end": 4,
+      "spoken": "We didn't touch his teeth.",
+      "on_screen": "No instruments",
+      "shot": "Punch-in, hands up, palms open",
+      "emphasis": "No"
+    },
+    {
+      "section": "stake",
+      "start": 4,
+      "end": 8,
+      "spoken": "One bad extraction as a kid and he never came back.",
+      "on_screen": "Scared since childhood",
+      "shot": "Wide, sitting on the stool next to the empty dental chair, softer tone",
+      "emphasis": "Scared"
+    },
+    {
+      "section": "body",
+      "start": 8,
+      "end": 11.27,
+      "spoken": "We just talked. 30 minutes, about what scared him.",
+      "on_screen": "Visit 1: just talking",
+      "shot": "Wide, points at the two chairs facing each other",
+      "emphasis": "talking"
+    },
+    {
+      "section": "body",
+      "start": 11.27,
+      "end": 13.45,
+      "spoken": "Second visit: a cleaning. That's it.",
+      "on_screen": "Visit 2: one cleaning",
+      "shot": "Close-up on hands: only the cleaning kit goes on the tray",
+      "emphasis": "cleaning"
+    },
+    {
+      "section": "payoff",
+      "start": 13.45,
+      "end": 16.72,
+      "spoken": "Now he books his own checkup every 6 months.",
+      "on_screen": "Now: checkup every 6 months",
+      "shot": "Reception: appointment calendar on the monitor (names blurred), points at a checkup 6 months out",
+      "emphasis": "6"
+    },
+    {
+      "section": "payoff",
+      "start": 16.73,
+      "end": 20.73,
+      "spoken": "Been putting it off? Your first visit starts the same way.",
+      "on_screen": "Your first visit? Same",
+      "shot": "Walks through the empty reception toward the camera",
+      "emphasis": "Same"
+    },
+    {
+      "section": "cta",
+      "start": 20.73,
+      "end": 22.18,
+      "spoken": "Send me a message.",
+      "on_screen": "Message me",
+      "shot": "Holds the phone to camera with the Instagram DM screen (names blurred)",
+      "emphasis": "Message"
+    },
+    {
+      "section": "loop",
+      "start": 22.18,
+      "end": 24.73,
+      "spoken": "11 years or 2? We talk first.",
+      "on_screen": "We talk first",
+      "shot": "Back to the front close-up in the treatment room, smile, same tray gesture as the opening",
+      "emphasis": "talk"
+    }
+  ],
+  "estimated_seconds": 24.73,
+  "cta": "Send me a message.",
+  "cta_reason": "Your first visit starts the same way: just a talk. In the DM I tell you how it goes, no commitment.",
+  "placeholders": [],
+  "teleprompter": "His first visit in 11 years?\nWe didn't touch his teeth.\nOne bad extraction as a kid and he never came back.\nWe just talked. 30 minutes, about what scared him.\nSecond visit: a cleaning. That's it.\nNow he books his own checkup every 6 months.\nBeen putting it off? Your first visit starts the same way.\nSend me a message.\n11 years or 2? We talk first.",
+  "checks": {
+    "hook_score": 77.8,
+    "beat_flags": [],
+    "human_score": 70.7
+  },
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "A: treatment room, front close-up",
+      "frame": "Chest-up, phone on tripod at eye level, dental chair behind",
+      "covers_beats": [
+        1,
+        2,
+        9
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "A: treatment room, wide",
+      "frame": "Phone further back; stool and empty dental chair in frame",
+      "covers_beats": [
+        3,
+        4
+      ],
+      "essential": true
+    },
+    {
+      "n": 3,
+      "setup": "A: treatment room, hands close-up",
+      "frame": "Top-down on the instrument tray, hands only",
+      "covers_beats": [
+        5
+      ],
+      "essential": false
+    },
+    {
+      "n": 4,
+      "setup": "B: reception, monitor",
+      "frame": "Appointment calendar on screen, names blurred",
+      "covers_beats": [
+        6
+      ],
+      "essential": false
+    },
+    {
+      "n": 5,
+      "setup": "B: reception, walk",
+      "frame": "Phone on tripod at the end of the hall, empty reception, no patients",
+      "covers_beats": [
+        7
+      ],
+      "essential": true
+    },
+    {
+      "n": 6,
+      "setup": "B: reception, phone screen",
+      "frame": "Instagram DM screen held to camera, names and photos blurred",
+      "covers_beats": [
+        8
+      ],
+      "essential": true
+    }
+  ]
+}

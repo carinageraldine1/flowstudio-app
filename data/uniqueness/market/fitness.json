@@ -1,0 +1,223 @@
+{
+  "industry": "Fitness",
+  "created_at": "2026-12-13T06:28:05.739Z",
+  "model": "claude-haiku-5-5",
+  "patterns": [
+    {
+      "id": "ai-fitness-1",
+      "industry": "Fitness",
+      "category": "Lifestyle",
+      "pattern": "Morning routine transformation montage",
+      "hook": "This is what my 5 a.m. routine looks like now.",
+      "script": "Alarm goes off at 5 a.m. I'm out the door before my phone gets a look. Three months of this and my energy is completely different.",
+      "structure": "QSBC",
+      "tags": [
+        "morning routine",
+        "discipline",
+        "habit",
+        "daily life",
+        "transformation"
+      ],
+      "visual": [
+        "pov",
+        "fast-cuts",
+        "warm-grade",
+        "voice-over"
+      ],
+      "music": {
+        "style": "acoustic",
+        "bpm": 104
+      },
+      "source": "ai-market-scan"
+    },
+    {
+      "id": "ai-fitness-2",
+      "industry": "Fitness",
+      "category": "Lifestyle",
+      "pattern": "Day-in-my-life gym vlog",
+      "hook": "Come train with me and see my full day.",
+      "script": "Coffee first, then a quick breakfast. Lift session, then a long walk between meetings. Dinner is the same meals I eat every week.",
+      "structure": "SBBC",
+      "tags": [
+        "day in my life",
+        "routine",
+        "gym",
+        "meal prep",
+        "vlog"
+      ],
+      "visual": [
+        "handheld",
+        "b-roll",
+        "text-overlay",
+        "warm-grade"
+      ],
+      "music": {
+        "style": "hip-hop",
+        "bpm": 95
+      },
+      "source": "ai-market-scan"
+    },
+    {
+      "id": "ai-fitness-3",
+      "industry": "Fitness",
+      "category": "Social proof",
+      "pattern": "Mirror check progress reveal",
+      "hook": "Nobody believed I could get here in 90 days.",
+      "script": "Day one, I could barely do a push-up. Today, I can do ten clean reps and I finally like what I see in the mirror. Here's the exact plan.",
+      "structure": "XNC",
+      "tags": [
+        "progress",
+        "transformation",
+        "results",
+        "before and after",
+        "motivation"
+      ],
+      "visual": [
+        "mirror",
+        "before-after",
+        "text-overlay",
+        "talking-head"
+      ],
+      "music": {
+        "style": "pop",
+        "bpm": 120
+      },
+      "source": "ai-market-scan"
+    },
+    {
+      "id": "ai-fitness-4",
+      "industry": "Fitness",
+      "category": "Education",
+      "pattern": "Three mistakes beginners make",
+      "hook": "Stop doing these three things at the gym.",
+      "script": "Mistake one is lifting too heavy too soon. Mistake two is skipping warm-ups. Mistake three is ignoring rest days. Follow the fix in the next video.",
+      "structure": "QNBC",
+      "tags": [
+        "mistakes",
+        "beginners",
+        "form",
+        "tips",
+        "education"
+      ],
+      "visual": [
+        "talking-head",
+        "text-overlay",
+        "close-up",
+        "motion-graphics"
+      ],
+      "music": {
+        "style": "minimal-synth",
+        "bpm": 110
+      },
+      "source": "ai-market-scan"
+    },
+    {
+      "id": "ai-fitness-5",
+      "industry": "Fitness",
+      "category": "Entertainment",
+      "pattern": "Gym rat vs realistic me",
+      "hook": "Gym people versus me on a Monday.",
+      "script": "Gym people wake up and hit a PR before work. Me, I hit snooze three times and walk in half asleep. Both of us still show up.",
+      "structure": "XBC",
+      "tags": [
+        "relatable",
+        "humor",
+        "gym culture",
+        "comparison",
+        "everyday"
+      ],
+      "visual": [
+        "split-screen",
+        "reaction",
+        "fast-cuts",
+        "talking-head"
+      ],
+      "music": {
+        "style": "percussion",
+        "bpm": 130
+      },
+      "source": "ai-market-scan"
+    },
+    {
+      "id": "ai-fitness-6",
+      "industry": "Fitness",
+      "category": "Lifestyle",
+      "pattern": "Gym bag essentials walkthrough",
+      "hook": "Everything I actually bring to the gym.",
+      "script": "Water bottle, one towel, wireless earbuds. Then a pair of lifting shoes and a simple snack. That's it, I don't overpack.",
+      "structure": "QBC",
+      "tags": [
+        "gym bag",
+        "essentials",
+        "packing",
+        "minimalism",
+        "routine"
+      ],
+      "visual": [
+        "top-down",
+        "product-shot",
+        "voice-over",
+        "close-up"
+      ],
+      "music": {
+        "style": "minimal-synth",
+        "bpm": 100
+      },
+      "source": "ai-market-scan"
+    },
+    {
+      "id": "ai-fitness-7",
+      "industry": "Fitness",
+      "category": "Problem/solution",
+      "pattern": "Cozy home workout no equipment",
+      "hook": "No gym? No problem. Try this at home.",
+      "script": "You don't need equipment to get a real sweat. Do these four moves in a circuit for fifteen minutes. Save this for when you're short on time.",
+      "structure": "QBC",
+      "tags": [
+        "home workout",
+        "no equipment",
+        "quick routine",
+        "time saving",
+        "bodyweight"
+      ],
+      "visual": [
+        "full-body",
+        "talking-head",
+        "text-overlay",
+        "warm-grade"
+      ],
+      "music": {
+        "style": "electronic",
+        "bpm": 128
+      },
+      "source": "ai-market-scan"
+    },
+    {
+      "id": "ai-fitness-8",
+      "industry": "Fitness",
+      "category": "Lifestyle",
+      "pattern": "Sunday meal prep ASMR",
+      "hook": "Sunday meal prep with me, no talking.",
+      "script": "Chicken goes in the pan with a little oil. Rice is portioned into containers. Everything gets labeled for the week ahead.",
+      "structure": "BC",
+      "tags": [
+        "meal prep",
+        "asmr",
+        "nutrition",
+        "sunday routine",
+        "healthy eating"
+      ],
+      "visual": [
+        "asmr",
+        "macro",
+        "top-down",
+        "hands"
+      ],
+      "music": {
+        "style": "ambient",
+        "bpm": 70
+      },
+      "source": "ai-market-scan"
+    }
+  ]
+}

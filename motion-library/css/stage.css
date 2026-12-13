@@ -1,0 +1,101 @@
+/* ---------- Stage: the 1920x1080 (or 1080x1920) frame a graphic renders into ---------- */
+:root {
+  --font-head: 'Chakra Petch', system-ui, sans-serif;
+  --font-body: 'Chakra Petch', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --head-scale: 0.9; /* "headers 10% smaller" */
+}
+
+/* colour themes: set on <html data-colour="…"> */
+:root, [data-colour="paper"] { --bg:#e9e5dc; --card:#fbfaf6; --ink:#151515; --muted:#6f6a61; --line:#dcd6ca; --accent:#e5432d; --on-accent:#fff; --shadow:rgba(40,30,20,.16); --grain-blend:multiply; }
+[data-colour="greyscale"] { --bg:#e4e4e4; --card:#fafafa; --ink:#111; --muted:#6a6a6a; --line:#d6d6d6; --accent:#111; --on-accent:#fff; --shadow:rgba(0,0,0,.14); --grain-blend:multiply; }
+[data-colour="flow"]      { --bg:#090e0a; --card:#111913; --ink:#effff3; --muted:#86a08c; --line:#22322637; --accent:#39ff7a; --on-accent:#04150a; --shadow:rgba(0,0,0,.6); --grain-blend:overlay; }
+[data-colour="ember"]     { --bg:#16110e; --card:#211914; --ink:#f7eee6; --muted:#a8968a; --line:#3a2d25; --accent:#ff6a2b; --on-accent:#1a0d05; --shadow:rgba(0,0,0,.55); --grain-blend:overlay; }
+[data-colour="electric"]  { --bg:#0d0f1f; --card:#161a31; --ink:#eef0ff; --muted:#8f96c4; --line:#2a3058; --accent:#6382ff; --on-accent:#fff; --shadow:rgba(0,0,0,.55); --grain-blend:overlay; }
+[data-colour="mint"]      { --bg:#0c1411; --card:#14201b; --ink:#eafff6; --muted:#8aa99b; --line:#25392f; --accent:#3ee6a0; --on-accent:#05170f; --shadow:rgba(0,0,0,.55); --grain-blend:overlay; }
+[data-colour="sun"]       { --bg:#14120a; --card:#211e12; --ink:#fff8e4; --muted:#ada37f; --line:#3a3420; --accent:#ffc93c; --on-accent:#1d1600; --shadow:rgba(0,0,0,.55); --grain-blend:overlay; }
+[data-colour="coral"]     { --bg:#160f12; --card:#22181c; --ink:#fff0f2; --muted:#b0959c; --line:#3c2a30; --accent:#ff6f7d; --on-accent:#22060a; --shadow:rgba(0,0,0,.55); --grain-blend:overlay; }
+[data-colour="signal"]    { --bg:#111; --card:#1b1b1b; --ink:#f4f4f4; --muted:#9a9a9a; --line:#333; --accent:#ff3b30; --on-accent:#fff; --shadow:rgba(0,0,0,.6); --grain-blend:overlay; }
+[data-colour="warm"]      { --bg:#efe9de; --card:#fffcf6; --ink:#1d1a16; --muted:#736b5f; --line:#ddd5c7; --accent:#d4552a; --on-accent:#fff; --shadow:rgba(60,40,20,.14); --grain-blend:multiply; }
+[data-colour="charcoal"]  { --bg:#1b1b1a; --card:#252524; --ink:#f2f1ee; --muted:#9b9893; --line:#383735; --accent:#e8b04a; --on-accent:#1b1406; --shadow:rgba(0,0,0,.45); --grain-blend:overlay; }
+[data-colour="ocean"]     { --bg:#0a1418; --card:#11212a; --ink:#e8f8ff; --muted:#86a6b3; --line:#21404d; --accent:#22c3e6; --on-accent:#021419; --shadow:rgba(0,0,0,.55); --grain-blend:overlay; }
+:root { --accent-soft: color-mix(in srgb, var(--accent) 18%, var(--card)); --accent-mid: color-mix(in srgb, var(--accent) 45%, var(--card)); --card-2: color-mix(in srgb, var(--ink) 4%, var(--card)); }
+
+/* font pairings: <html data-fonts="…"> */
+[data-fonts="chakra"]   { --font-head:'Chakra Petch',sans-serif; --font-body:'Chakra Petch',sans-serif; }
+[data-fonts="serif"]    { --font-head:'Instrument Serif',serif; --font-body:'Manrope',sans-serif; }
+[data-fonts="grotesk"]  { --font-head:'Space Grotesk',sans-serif; --font-body:'Inter',sans-serif; }
+[data-fonts="condensed"]{ --font-head:'Barlow Condensed',sans-serif; --font-body:'Barlow',sans-serif; }
+[data-fonts="unbounded"]{ --font-head:'Unbounded',sans-serif; --font-body:'Manrope',sans-serif; }
+
+.mg-stage {
+  position: absolute; left: 0; top: 0; width: 1920px; height: 1080px;
+  transform-origin: 0 0; overflow: hidden;
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 34px; line-height: 1.25;
+  -webkit-font-smoothing: antialiased;
+}
+.vertical .mg-stage { width: 1080px; height: 1920px; }
+.mg-bg { position: absolute; inset: 0; pointer-events: none; }
+
+/* backgrounds: <html data-bg="…"> */
+[data-bg="glow"] .mg-bg { background: radial-gradient(60% 55% at 50% 50%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%); }
+[data-bg="wash"] .mg-bg { background: linear-gradient(to top, color-mix(in srgb, var(--accent) 26%, transparent), transparent 55%); }
+[data-bg="grid"] .mg-bg { background-image: linear-gradient(color-mix(in srgb, var(--ink) 7%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--ink) 7%, transparent) 2px, transparent 2px); background-size: 64px 64px; background-position: center; }
+[data-bg="grain"] .mg-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.45 0 0 0 0 0.4 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: var(--grain-blend); opacity: .9;
+}
+
+/* card geometry */
+.mg-card {
+  position: absolute; left: 120px; top: 90px; right: 120px; bottom: 90px;
+  background: var(--card); border-radius: 28px; overflow: hidden;
+}
+.face .mg-card { right: 460px; }
+.vertical .mg-card { left: 60px; right: 60px; top: 90px; bottom: 90px; }
+.vertical.face .mg-card { right: 60px; bottom: 820px; }
+.mg-face {
+  position: absolute; display: none; right: 120px; top: 90px; width: 300px; bottom: 90px;
+  border-radius: 28px; background: color-mix(in srgb, var(--ink) 9%, var(--bg));
+  border: 2px dashed color-mix(in srgb, var(--ink) 20%, transparent);
+  align-items: center; justify-content: center;
+  font: 500 22px var(--font-mono); color: var(--muted); letter-spacing: .08em; text-transform: uppercase;
+}
+.face .mg-face { display: flex; }
+.vertical .mg-face { left: 60px; right: 60px; width: auto; top: auto; height: 680px; bottom: 90px; }
+
+/* card styles: <html data-card="…"> */
+[data-card="none"] .mg-card { background: transparent; }
+[data-card="flat"] .mg-card { border: 2px solid var(--line); }
+[data-card="lifted"] .mg-card { box-shadow: 0 2px 0 var(--line), 0 30px 70px -20px var(--shadow), 0 10px 24px -12px var(--shadow); }
+[data-card="accent"] .mg-card { border-top: 12px solid var(--accent); box-shadow: 0 20px 50px -24px var(--shadow); }
+[data-card="lit"] .mg-card { border: 2px solid color-mix(in srgb, var(--accent) 70%, transparent); box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 14%, transparent), 0 0 60px -10px color-mix(in srgb, var(--accent) 50%, transparent); }
+
+/* content box authors draw into */
+.mg-body { position: absolute; inset: 0; container-type: size; padding: 72px 80px; display: flex; flex-direction: column; gap: 36px; }
+.mg-head { display: flex; flex-direction: column; gap: 10px; }
+.mg-title { margin: 0; font: 600 calc(86px * var(--head-scale)) / 1.02 var(--font-head); letter-spacing: -0.01em; }
+[data-fonts="serif"] .mg-title { font-weight: 400; font-size: calc(100px * var(--head-scale)); }
+[data-fonts="unbounded"] .mg-title { font-size: calc(72px * var(--head-scale)); }
+.mg-sub { margin: 0; font-size: 34px; color: var(--muted); }
+.mg-err { color: var(--accent); font: 28px var(--font-mono); }
+
+/* shared utility classes graphics may use */
+.mg-mono { font-family: var(--font-mono); letter-spacing: .02em; }
+.mg-muted { color: var(--muted); }
+.mg-accent { color: var(--accent); }
+.mg-big { font: 600 200px/0.9 var(--font-head); letter-spacing: -0.03em; }
+.mg-tile { background: var(--card-2); border: 2px solid var(--line); border-radius: 20px; padding: 28px 32px; }
+.mg-pill { display: inline-flex; align-items: center; gap: 12px; padding: 10px 22px; border-radius: 999px; background: var(--accent-soft); color: var(--ink); font-weight: 600; }
+.mg-fill { flex: 1; min-height: 0; position: relative; }
+.mg-row { display: flex; gap: 28px; }
+.mg-col { display: flex; flex-direction: column; gap: 20px; }
+.mg-center { display: flex; align-items: center; justify-content: center; }
+.vertical .mg-row.mg-stack-v { flex-direction: column; }
+
+/* camera worlds (h.world / h.camera): the view fills the card edge to edge, the world is moved by the camera */
+.mg-view { position: absolute; inset: 0; overflow: hidden; container-type: size; }
+.mg-world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.mg-world > * { position: absolute; }
+.mg-cursor { position: absolute; z-index: 20; transform-origin: 15% 10%; filter: drop-shadow(0 4px 6px rgba(0,0,0,.25)); }

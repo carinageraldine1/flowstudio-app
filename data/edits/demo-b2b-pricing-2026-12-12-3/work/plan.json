@@ -1,0 +1,121 @@
+{
+  "theme": {
+    "colour": "flow",
+    "bg": "flat",
+    "card": "lifted",
+    "fonts": "grotesk"
+  },
+  "captions": "headline",
+  "beats": [
+    {
+      "beat": 0,
+      "layout": "face"
+    },
+    {
+      "beat": 2,
+      "layout": "card-top",
+      "graphic": {
+        "id": "u11-inbox",
+        "props": {
+          "title": "Your biggest client",
+          "sub": "",
+          "inboxLabel": "Inbox",
+          "unreadLabel": "unread",
+          "rows": [
+            [
+              "Calendar",
+              "Pricing call moved",
+              "Tue"
+            ],
+            [
+              "Accountant",
+              "Invoice draft ready",
+              "Mon"
+            ],
+            [
+              "Team",
+              "New rates deck, final",
+              "Mon"
+            ]
+          ],
+          "newRow": [
+            "Biggest client",
+            "Re: new prices. We will pass.",
+            "now"
+          ]
+        },
+        "lead": 0.6
+      }
+    },
+    {
+      "beat": 3,
+      "layout": "face"
+    },
+    {
+      "beat": 4,
+      "layout": "card-top",
+      "graphic": {
+        "id": "c07-myth-fact",
+        "props": {
+          "title": "Who you ask first",
+          "sub": "",
+          "mythKicker": "Not",
+          "mythText": "The client likeliest to say no",
+          "factKicker": "Start",
+          "factText": "The ones least likely to say no"
+        },
+        "lead": 2.1
+      }
+    },
+    {
+      "beat": 5,
+      "layout": "card-top",
+      "graphic": {
+        "id": "c02-versus",
+        "props": {
+          "title": "Raise the price",
+          "sub": "Price the outcome, not the hours",
+          "left": "Hourly rate",
+          "leftItems": [
+            "Higher number per hour"
+          ],
+          "right": "Fixed package",
+          "rightItems": [
+            "One price for the outcome"
+          ]
+        }
+      }
+    },
+    {
+      "beat": 6,
+      "layout": "graphic",
+      "graphic": {
+        "id": "e03-big-number",
+        "props": {
+          "value": "34",
+          "caption": "B2B service firms",
+          "sub": "since 2022"
+        },
+        "lead": 2.2
+      }
+    },
+    {
+      "beat": 7,
+      "layout": "graphic",
+      "graphic": {
+        "id": "e06-cta-button",
+        "props": {
+          "question": "Who do you raise first?",
+          "button": "Book a call",
+          "done": "✓ Booked",
+          "note": "Link in bio",
+          "doneNote": "We'll pick together"
+        }
+      }
+    },
+    {
+      "beat": 8,
+      "layout": "face"
+    }
+  ]
+}

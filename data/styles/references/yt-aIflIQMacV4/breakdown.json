@@ -1,0 +1,345 @@
+{
+ "source": "https://www.youtube.com/shorts/aIflIQMacV4",
+ "length_s": 13.2,
+ "cuts": 7,
+ "average_shot_s": 1.87,
+ "median_shot_s": 1.04,
+ "cuts_per_second": 0.53,
+ "words_per_second": 4.24,
+ "first_3s_said": "Just because something is quote -unquote saturate doesn't actually mean that it's not",
+ "cut_times": [
+  0.05,
+  3.87,
+  5.23,
+  6.27,
+  7.23,
+  11.73,
+  12.53
+ ],
+ "words": [
+  {
+   "text": "Just",
+   "start": 0.0,
+   "end": 0.12,
+   "p": 0.609
+  },
+  {
+   "text": "because",
+   "start": 0.12,
+   "end": 0.28,
+   "p": 0.426
+  },
+  {
+   "text": "something",
+   "start": 0.28,
+   "end": 0.54,
+   "p": 0.986
+  },
+  {
+   "text": "is",
+   "start": 0.54,
+   "end": 0.72,
+   "p": 0.941
+  },
+  {
+   "text": "quote",
+   "start": 0.72,
+   "end": 0.88,
+   "p": 0.458
+  },
+  {
+   "text": "-unquote",
+   "start": 0.88,
+   "end": 1.08,
+   "p": 0.764
+  },
+  {
+   "text": "saturate",
+   "start": 1.08,
+   "end": 1.6,
+   "p": 0.491
+  },
+  {
+   "text": "doesn't",
+   "start": 1.6,
+   "end": 1.9,
+   "p": 0.918
+  },
+  {
+   "text": "actually",
+   "start": 1.9,
+   "end": 2.1,
+   "p": 0.972
+  },
+  {
+   "text": "mean",
+   "start": 2.1,
+   "end": 2.38,
+   "p": 0.998
+  },
+  {
+   "text": "that",
+   "start": 2.38,
+   "end": 2.62,
+   "p": 0.957
+  },
+  {
+   "text": "it's",
+   "start": 2.62,
+   "end": 2.82,
+   "p": 0.986
+  },
+  {
+   "text": "not",
+   "start": 2.82,
+   "end": 3.06,
+   "p": 0.996
+  },
+  {
+   "text": "like",
+   "start": 3.06,
+   "end": 3.4,
+   "p": 0.572
+  },
+  {
+   "text": "something",
+   "start": 3.4,
+   "end": 3.84,
+   "p": 0.847
+  },
+  {
+   "text": "that",
+   "start": 3.84,
+   "end": 4.08,
+   "p": 0.779
+  },
+  {
+   "text": "you",
+   "start": 4.08,
+   "end": 4.16,
+   "p": 0.993
+  },
+  {
+   "text": "can",
+   "start": 4.16,
+   "end": 4.26,
+   "p": 0.983
+  },
+  {
+   "text": "make",
+   "start": 4.26,
+   "end": 4.4,
+   "p": 0.996
+  },
+  {
+   "text": "money",
+   "start": 4.4,
+   "end": 4.64,
+   "p": 0.998
+  },
+  {
+   "text": "in.",
+   "start": 4.64,
+   "end": 4.84,
+   "p": 0.87
+  },
+  {
+   "text": "Saturation",
+   "start": 5.18,
+   "end": 5.58,
+   "p": 0.918
+  },
+  {
+   "text": "is",
+   "start": 5.58,
+   "end": 5.8,
+   "p": 0.971
+  },
+  {
+   "text": "kind",
+   "start": 5.8,
+   "end": 5.96,
+   "p": 0.682
+  },
+  {
+   "text": "of",
+   "start": 5.96,
+   "end": 6.04,
+   "p": 0.997
+  },
+  {
+   "text": "like",
+   "start": 6.04,
+   "end": 6.1,
+   "p": 0.986
+  },
+  {
+   "text": "peak",
+   "start": 6.1,
+   "end": 6.34,
+   "p": 0.832
+  },
+  {
+   "text": "oil.",
+   "start": 6.34,
+   "end": 6.66,
+   "p": 0.985
+  },
+  {
+   "text": "If",
+   "start": 7.22,
+   "end": 7.42,
+   "p": 0.967
+  },
+  {
+   "text": "anything,",
+   "start": 7.42,
+   "end": 7.7,
+   "p": 0.998
+  },
+  {
+   "text": "the",
+   "start": 7.94,
+   "end": 8.0,
+   "p": 0.991
+  },
+  {
+   "text": "saturation",
+   "start": 8.0,
+   "end": 8.4,
+   "p": 0.99
+  },
+  {
+   "text": "point",
+   "start": 8.4,
+   "end": 8.74,
+   "p": 0.993
+  },
+  {
+   "text": "will",
+   "start": 8.74,
+   "end": 8.92,
+   "p": 0.988
+  },
+  {
+   "text": "be",
+   "start": 8.92,
+   "end": 9.06,
+   "p": 0.999
+  },
+  {
+   "text": "where",
+   "start": 9.06,
+   "end": 9.24,
+   "p": 0.991
+  },
+  {
+   "text": "the",
+   "start": 9.24,
+   "end": 9.36,
+   "p": 0.997
+  },
+  {
+   "text": "most",
+   "start": 9.36,
+   "end": 9.58,
+   "p": 0.998
+  },
+  {
+   "text": "amount",
+   "start": 9.58,
+   "end": 9.8,
+   "p": 0.999
+  },
+  {
+   "text": "of",
+   "start": 9.8,
+   "end": 9.92,
+   "p": 0.998
+  },
+  {
+   "text": "money",
+   "start": 9.92,
+   "end": 10.14,
+   "p": 0.999
+  },
+  {
+   "text": "is",
+   "start": 10.14,
+   "end": 10.3,
+   "p": 0.993
+  },
+  {
+   "text": "possible",
+   "start": 10.3,
+   "end": 10.64,
+   "p": 0.996
+  },
+  {
+   "text": "using",
+   "start": 10.64,
+   "end": 10.96,
+   "p": 0.947
+  },
+  {
+   "text": "the",
+   "start": 10.96,
+   "end": 11.12,
+   "p": 0.955
+  },
+  {
+   "text": "business",
+   "start": 11.12,
+   "end": 11.3,
+   "p": 0.913
+  },
+  {
+   "text": "model",
+   "start": 11.3,
+   "end": 11.68,
+   "p": 0.998
+  },
+  {
+   "text": "and",
+   "start": 11.68,
+   "end": 11.88,
+   "p": 0.49
+  },
+  {
+   "text": "then",
+   "start": 11.88,
+   "end": 11.98,
+   "p": 0.537
+  },
+  {
+   "text": "from",
+   "start": 11.98,
+   "end": 12.06,
+   "p": 0.96
+  },
+  {
+   "text": "there",
+   "start": 12.06,
+   "end": 12.22,
+   "p": 0.993
+  },
+  {
+   "text": "it'll",
+   "start": 12.22,
+   "end": 12.4,
+   "p": 0.803
+  },
+  {
+   "text": "go",
+   "start": 12.4,
+   "end": 12.52,
+   "p": 0.997
+  },
+  {
+   "text": "down.",
+   "start": 12.52,
+   "end": 12.74,
+   "p": 0.999
+  }
+ ]
+}

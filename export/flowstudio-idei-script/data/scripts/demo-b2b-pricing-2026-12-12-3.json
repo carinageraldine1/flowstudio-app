@@ -1,0 +1,202 @@
+{
+  "idea_id": "demo-b2b-pricing-2026-12-12-3",
+  "profile": "demo-b2b-pricing",
+  "language": "en",
+  "target_seconds": 25,
+  "brief": {
+    "objective": "Get clients",
+    "length_range": "20-30",
+    "angle": null,
+    "domain": "B2B pricing consulting"
+  },
+  "boxes": {
+    "who": "Founders of agencies and IT service firms with 10-80 people who are fully booked but thin on profit",
+    "pain": "We tried raising prices once and a big client pushed back",
+    "more_pain": "They freeze and never try again, so the old price stays",
+    "others_get_wrong": null,
+    "why_you": "They choose who to raise first and move clients to fixed packages instead of a higher hourly rate",
+    "proof": "Pricing projects with 34 B2B service firms since 2022 (the firm's own stated number)",
+    "what_you_do": "Pricing review, moving from hourly rates to fixed packages",
+    "feeling": null,
+    "action": "Book a call"
+  },
+  "hooks": [
+    {
+      "formula": "The Objection",
+      "spoken": "\"Our biggest client pushed back.\" That's 1 client, not your market.",
+      "on_screen": "Your biggest client pushed back?",
+      "score": 79.4
+    },
+    {
+      "formula": "Nobody Tells You",
+      "spoken": "1 pushback isn't your whole market. Nobody tells you that.",
+      "on_screen": "1 PUSHBACK ≠ YOUR MARKET",
+      "score": 84.4
+    },
+    {
+      "formula": "Negative Command",
+      "spoken": "Stop raising prices on your toughest client first.",
+      "on_screen": "Stop starting with your toughest client",
+      "score": 55.8
+    }
+  ],
+  "chosen_hook": 1,
+  "ab_test": {
+    "hook_a": 1,
+    "hook_b": 0,
+    "learn_if_a": "Founders stop for a blunt truth stated as a fact.",
+    "learn_if_b": "Quoting the sentence they said themselves (the form behind this week's 22x outlier) works better for this audience.",
+    "hold_constant": [
+      "cover",
+      "everything after the hook",
+      "caption",
+      "length",
+      "posting time"
+    ],
+    "decide_by": "3-second retention after ~1,000 views each (not likes)"
+  },
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0,
+      "end": 2.18,
+      "spoken": "1 pushback isn't your whole market.",
+      "on_screen": "1 PUSHBACK ≠ YOUR MARKET",
+      "shot": "Close-up frontal at the desk, already holding up 1 finger at frame 0",
+      "emphasis": "1"
+    },
+    {
+      "section": "hook",
+      "start": 2.18,
+      "end": 3.63,
+      "spoken": "Nobody tells you that.",
+      "on_screen": "The part nobody says",
+      "shot": "Lean in toward the camera, lower voice",
+      "emphasis": "nobody"
+    },
+    {
+      "section": "stake",
+      "start": 3.64,
+      "end": 7.28,
+      "spoken": "You raised prices. Your biggest client said no. You froze.",
+      "on_screen": "Raised prices. Big client: no.",
+      "shot": "Side angle, leans back in the chair, mimes reading a reply on the laptop",
+      "emphasis": "no"
+    },
+    {
+      "section": "stake",
+      "start": 7.27,
+      "end": 10.91,
+      "spoken": "You started with the 1 client likeliest to say no.",
+      "on_screen": "Wrong client first",
+      "shot": "Back to front, shakes head slightly",
+      "emphasis": "Wrong"
+    },
+    {
+      "section": "body",
+      "start": 10.91,
+      "end": 14.18,
+      "spoken": "Start with the clients who value your work most.",
+      "on_screen": "Your biggest fans first",
+      "shot": "Laptop screen to camera: a client list with names blurred, points at the top rows",
+      "emphasis": "fans"
+    },
+    {
+      "section": "body",
+      "start": 14.18,
+      "end": 17.45,
+      "spoken": "And skip the hourly rate. Offer a fixed package.",
+      "on_screen": "Fixed package, not hourly",
+      "shot": "Punch-in, two hands: one \"hourly\", the other \"package\"",
+      "emphasis": "Fixed"
+    },
+    {
+      "section": "payoff",
+      "start": 17.45,
+      "end": 20.72,
+      "spoken": "We've run this with 34 service firms since 2022.",
+      "on_screen": "34 firms since 2022",
+      "shot": "Wide shot, standing by the whiteboard or window, calm",
+      "emphasis": "34"
+    },
+    {
+      "section": "cta",
+      "start": 20.73,
+      "end": 24,
+      "spoken": "Book a call. We'll pick who you raise first.",
+      "on_screen": "Book a call",
+      "shot": "Front close-up, nod",
+      "emphasis": "call"
+    },
+    {
+      "section": "loop",
+      "start": 24,
+      "end": 26.55,
+      "spoken": "1 pushback. Everyone else hasn't been asked.",
+      "on_screen": "Nobody else was asked",
+      "shot": "Back to the opening frame, same 1 finger up",
+      "emphasis": "else"
+    }
+  ],
+  "estimated_seconds": 26.55,
+  "cta": "Book a call",
+  "cta_reason": "On the call we go through your client list and pick who you raise first.",
+  "placeholders": [],
+  "teleprompter": "1 pushback isn't your whole market.\nNobody tells you that.\nYou raised prices. Your biggest client said no. You froze.\nYou started with the 1 client likeliest to say no.\nStart with the clients who value your work most.\nAnd skip the hourly rate. Offer a fixed package.\nWe've run this with 34 service firms since 2022.\nBook a call. We'll pick who you raise first.\n1 pushback. Everyone else hasn't been asked.",
+  "checks": {
+    "hook_score": 84.4,
+    "beat_flags": [],
+    "human_score": 67.1
+  },
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "A: desk, front close-up",
+      "frame": "Chest-up, phone on tripod at eye level, laptop to one side",
+      "covers_beats": [
+        1,
+        2,
+        4,
+        8,
+        9
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "A: desk, side angle",
+      "frame": "Phone 45 degrees left, same desk",
+      "covers_beats": [
+        3
+      ],
+      "essential": false
+    },
+    {
+      "n": 3,
+      "setup": "A: desk, punch-in",
+      "frame": "Tighter crop, hands visible",
+      "covers_beats": [
+        6
+      ],
+      "essential": false
+    },
+    {
+      "n": 4,
+      "setup": "A: desk, laptop screen",
+      "frame": "Laptop turned to camera, client list with names blurred",
+      "covers_beats": [
+        5
+      ],
+      "essential": true
+    },
+    {
+      "n": 5,
+      "setup": "B: standing, wide",
+      "frame": "Phone further back, standing by a whiteboard or window",
+      "covers_beats": [
+        7
+      ],
+      "essential": false
+    }
+  ]
+}

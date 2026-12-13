@@ -1,0 +1,486 @@
+{
+  "duration": 23.567,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tracks": {
+    "voice": [
+      {
+        "id": "v0",
+        "beat": 0,
+        "layout": "face",
+        "file": "work/talking-head.mp4",
+        "start": 0,
+        "end": 2.1,
+        "src_in": 4.9667,
+        "src_out": 7.0667
+      },
+      {
+        "id": "v1",
+        "beat": 1,
+        "layout": "punch",
+        "file": "work/talking-head.mp4",
+        "start": 2.1,
+        "end": 3,
+        "src_in": 7.7667,
+        "src_out": 8.6667
+      },
+      {
+        "id": "v2",
+        "beat": 2,
+        "layout": "face",
+        "file": "work/talking-head.mp4",
+        "start": 3,
+        "end": 5.433,
+        "src_in": 9.4,
+        "src_out": 11.8333
+      },
+      {
+        "id": "v3",
+        "beat": 3,
+        "layout": "punch",
+        "file": "work/talking-head.mp4",
+        "start": 5.433,
+        "end": 8.6,
+        "src_in": 12.5,
+        "src_out": 15.6667
+      },
+      {
+        "id": "v4",
+        "beat": 4,
+        "layout": "card-top",
+        "file": "work/talking-head.mp4",
+        "start": 8.6,
+        "end": 9.133,
+        "src_in": 16.4,
+        "src_out": 16.9333
+      },
+      {
+        "id": "v5",
+        "beat": 4,
+        "layout": "card-top",
+        "file": "work/talking-head.mp4",
+        "start": 9.133,
+        "end": 10.033,
+        "src_in": 17.6,
+        "src_out": 18.5
+      },
+      {
+        "id": "v6",
+        "beat": 5,
+        "layout": "card-top",
+        "file": "work/talking-head.mp4",
+        "start": 10.033,
+        "end": 11.1,
+        "src_in": 19.1667,
+        "src_out": 20.2334
+      },
+      {
+        "id": "v7",
+        "beat": 5,
+        "layout": "card-top",
+        "file": "work/talking-head.mp4",
+        "start": 11.1,
+        "end": 11.933,
+        "src_in": 20.8,
+        "src_out": 21.6333
+      },
+      {
+        "id": "v8",
+        "beat": 6,
+        "layout": "punch",
+        "file": "work/talking-head.mp4",
+        "start": 11.933,
+        "end": 13.233,
+        "src_in": 22.3,
+        "src_out": 23.6
+      },
+      {
+        "id": "v9",
+        "beat": 7,
+        "layout": "broll",
+        "file": "work/talking-head.mp4",
+        "start": 13.233,
+        "end": 15.367,
+        "src_in": 24.1667,
+        "src_out": 26.3
+      },
+      {
+        "id": "v10",
+        "beat": 8,
+        "layout": "face",
+        "file": "work/talking-head.mp4",
+        "start": 15.367,
+        "end": 16.667,
+        "src_in": 26.9,
+        "src_out": 28.2
+      },
+      {
+        "id": "v11",
+        "beat": 9,
+        "layout": "graphic",
+        "file": "work/talking-head.mp4",
+        "start": 16.667,
+        "end": 19.1,
+        "src_in": 28.6,
+        "src_out": 31.0333
+      },
+      {
+        "id": "v12",
+        "beat": 10,
+        "layout": "graphic",
+        "file": "work/talking-head.mp4",
+        "start": 19.1,
+        "end": 20.933,
+        "src_in": 31.6,
+        "src_out": 33.4333
+      },
+      {
+        "id": "v13",
+        "beat": 10,
+        "layout": "graphic",
+        "file": "work/talking-head.mp4",
+        "start": 20.933,
+        "end": 21.733,
+        "src_in": 34,
+        "src_out": 34.8
+      },
+      {
+        "id": "v14",
+        "beat": 11,
+        "layout": "face",
+        "file": "work/talking-head.mp4",
+        "start": 21.733,
+        "end": 23.567,
+        "src_in": 35.4333,
+        "src_out": 37.2666
+      }
+    ],
+    "graphics": [
+      {
+        "id": "g0",
+        "beat": 4,
+        "template": "p01-numbered-steps",
+        "layout": "card-top",
+        "start": 8.6,
+        "end": 10.033,
+        "props": {
+          "title": "Ask how they buy",
+          "sub": "Call 1, flipped",
+          "steps": [
+            [
+              "Who signs",
+              "Everyone in the loop"
+            ],
+            [
+              "By when",
+              "A real date"
+            ],
+            [
+              "Then",
+              "Talk less"
+            ]
+          ],
+          "tags": []
+        }
+      },
+      {
+        "id": "g1",
+        "beat": 5,
+        "template": "p05-checklist",
+        "layout": "card-top",
+        "start": 10.033,
+        "end": 11.933,
+        "props": {
+          "title": "Ask two things",
+          "sub": "",
+          "items": [
+            "Who else signs off?",
+            "By what date?"
+          ],
+          "done": ""
+        }
+      },
+      {
+        "id": "g2",
+        "beat": 9,
+        "template": "e01-kinetic-quote",
+        "layout": "graphic",
+        "start": 16.667,
+        "end": 19.1,
+        "props": {
+          "kicker": "— THE PART EVERYONE SKIPS",
+          "text": "Book step two before you hang up.",
+          "key": "step two"
+        }
+      },
+      {
+        "id": "g3",
+        "beat": 10,
+        "template": "e06-cta-button",
+        "layout": "graphic",
+        "start": 19.1,
+        "end": 21.733,
+        "props": {
+          "question": "Want help with your first calls?",
+          "button": "Book a call",
+          "done": "✓ Booked",
+          "note": "Link in bio",
+          "doneNote": "See you on the call"
+        }
+      }
+    ],
+    "headlines": [
+      {
+        "id": "h0",
+        "beat": 0,
+        "text": "STOP PITCHING ON CALL 1",
+        "emphasis": "STOP",
+        "start": 0,
+        "end": 2.1
+      },
+      {
+        "id": "h1",
+        "beat": 1,
+        "text": "Do this instead",
+        "emphasis": "instead",
+        "start": 2.1,
+        "end": 3
+      },
+      {
+        "id": "h2",
+        "beat": 2,
+        "text": "All about you",
+        "emphasis": "you",
+        "start": 3,
+        "end": 5.433
+      },
+      {
+        "id": "h3",
+        "beat": 3,
+        "text": "...then silence",
+        "emphasis": "silence",
+        "start": 5.433,
+        "end": 8.6
+      },
+      {
+        "id": "h4",
+        "beat": 6,
+        "text": "Talk less",
+        "emphasis": "less",
+        "start": 11.933,
+        "end": 13.233
+      },
+      {
+        "id": "h5",
+        "beat": 7,
+        "text": "Book step 2",
+        "emphasis": "2",
+        "start": 13.233,
+        "end": 15.366
+      },
+      {
+        "id": "h6",
+        "beat": 8,
+        "text": "A real date",
+        "emphasis": "date",
+        "start": 15.367,
+        "end": 16.667
+      }
+    ],
+    "captions": [
+      {
+        "id": "c0",
+        "text": "Stop pitching your",
+        "start": 0.053,
+        "end": 0.813
+      },
+      {
+        "id": "c1",
+        "text": "company on the",
+        "start": 0.813,
+        "end": 1.473
+      },
+      {
+        "id": "c2",
+        "text": "first call.",
+        "start": 1.473,
+        "end": 2.073
+      },
+      {
+        "id": "c3",
+        "text": "Do this instead.",
+        "start": 2.153,
+        "end": 2.893
+      },
+      {
+        "id": "c4",
+        "text": "Founders who sell",
+        "start": 3.08,
+        "end": 3.78
+      },
+      {
+        "id": "c5",
+        "text": "a loan spend",
+        "start": 3.78,
+        "end": 4.32
+      },
+      {
+        "id": "c6",
+        "text": "it on their",
+        "start": 4.32,
+        "end": 4.8
+      },
+      {
+        "id": "c7",
+        "text": "own story.",
+        "start": 4.8,
+        "end": 5.36
+      },
+      {
+        "id": "c8",
+        "text": "The client nods,",
+        "start": 5.493,
+        "end": 6.413
+      },
+      {
+        "id": "c9",
+        "text": "says thanks, and",
+        "start": 6.693,
+        "end": 7.973
+      },
+      {
+        "id": "c10",
+        "text": "goes quiet.",
+        "start": 7.973,
+        "end": 8.553
+      },
+      {
+        "id": "c11",
+        "text": "Flip it.",
+        "start": 8.66,
+        "end": 9.133
+      },
+      {
+        "id": "c12",
+        "text": "Ask how they",
+        "start": 9.213,
+        "end": 9.753
+      },
+      {
+        "id": "c13",
+        "text": "buy.",
+        "start": 9.753,
+        "end": 10.033
+      },
+      {
+        "id": "c14",
+        "text": "Who else signs",
+        "start": 10.087,
+        "end": 10.707
+      },
+      {
+        "id": "c15",
+        "text": "off?",
+        "start": 10.707,
+        "end": 11.1
+      },
+      {
+        "id": "c16",
+        "text": "Buy what date?",
+        "start": 11.16,
+        "end": 11.9
+      },
+      {
+        "id": "c17",
+        "text": "Then talk less",
+        "start": 11.993,
+        "end": 12.653
+      },
+      {
+        "id": "c18",
+        "text": "than they do.",
+        "start": 12.653,
+        "end": 13.233
+      },
+      {
+        "id": "c19",
+        "text": "Before you hang",
+        "start": 13.287,
+        "end": 14.007
+      },
+      {
+        "id": "c20",
+        "text": "up, book step",
+        "start": 14.007,
+        "end": 14.987
+      },
+      {
+        "id": "c21",
+        "text": "2.",
+        "start": 14.987,
+        "end": 15.367
+      },
+      {
+        "id": "c22",
+        "text": "A real date",
+        "start": 15.427,
+        "end": 15.947
+      },
+      {
+        "id": "c23",
+        "text": "in the calendar.",
+        "start": 15.947,
+        "end": 16.567
+      },
+      {
+        "id": "c24",
+        "text": "Because the first",
+        "start": 21.8,
+        "end": 22.48
+      },
+      {
+        "id": "c25",
+        "text": "call was never",
+        "start": 22.48,
+        "end": 23.14
+      },
+      {
+        "id": "c26",
+        "text": "a pitch.",
+        "start": 23.14,
+        "end": 23.54
+      }
+    ],
+    "broll": [
+      {
+        "id": "b0",
+        "beat": 7,
+        "file": "input/broll/calendar.png",
+        "start": 13.233,
+        "end": 15.366,
+        "src_in": 0
+      }
+    ],
+    "music": [
+      {
+        "id": "music",
+        "file": "input/music/test-bed.mp3",
+        "start": 0,
+        "end": 23.567,
+        "src_in": 0,
+        "volume": 0.08
+      }
+    ],
+    "sfx": [
+      {
+        "id": "sfx0",
+        "beat": 0,
+        "file": "input/sfx/pop.wav",
+        "start": 0.053,
+        "end": 0.203,
+        "volume": 0.5
+      }
+    ]
+  }
+}

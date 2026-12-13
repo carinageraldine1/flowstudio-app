@@ -1,0 +1,19 @@
+{"critic": "independent", "final_sha256": "1c3b41f56620d19d8cfc01069dd6d96e2de5f74eabd3c887db00007a7417d792", "verdict": "revise",
+"hard_failures": [
+"beat 1 'Nobody tells you that.' is missing from the final (not in the recording); the hook is cut to one sentence and the script's second hook beat never plays",
+"beat 2 inbox card shows 'Re: new prices. We will pass.' and filler rows (Calendar, Accountant, Team) that the script never says"
+],
+"scores": {"hook_frame": 8, "face_framing": 8, "readability": 5, "on_the_word": 7, "motion_causality": 7, "pace": 5, "consistency": 8, "restraint": 6},
+"notes": [
+"beat 0 (0-2 s): face is whole and centred, hook headline reads instantly with the green 1; but the pill sits on the cap/forehead and the framing is a very tight close-up (chin near the bottom edge). Pull the crop back a little or shift the pill to y~300.",
+"beat 2 (3.6-7 s): the inbox card is a tiny-type UI mock. Row text (Calendar, Pricing call moved, Re: new prices. We will pass.) is unreadable on a phone and the 'We will pass' line is invented. Cut it to one big line, 'Biggest client: no', or the three short sentences as large words.",
+"beat 3 (7-11 s): headline 'Wrong client first' fades in dim over the cap for about 0.3 s, a half-faded caption on the first frame. Make it fully in on its first frame. The face crop is good here.",
+"beat 4 (10.9-14 s): the card says 'The ones least likely to say no' and the founder said 'Start with the ones least likely to say that', not the script line 'Start with the clients who value your work most'. The card matches the audio but not the script. Re-record the line, or put 'Biggest fans first' on the card. The NOT/START text is tiny and the card flips edge-on mid-frame (a decorative 3D turn). Use a flat swap on the word 'Start'.",
+"beat 5 (14-17.5 s): 'Raise the price' versus card: sub-labels ('Higher number per hour', 'One price for the outcome') are tiny, and the VS badge overlaps the Hourly row text. Remove the sub-labels and move VS between the rows. The card stays about 3 s with no face between it and beat 4's card, so cards run for about 7 s.",
+"beat 6 (17.5-20.7 s): the '34' card is static for about 3.3 s with a blank lower half, and 'since 2022' is micro text. Make 'since 2022' larger, count up or add a change at about 1.5 s, and cut to the face midway.",
+"beat 7 (20.7-24 s): the CTA card is a mostly empty card for 3 s; the cursor sits over the word 'call' in the button, and 'Link in bio' is tiny. Show the founder at 'We'll pick who you raise first' and move the cursor so it does not cover the label.",
+"beat 8 (24 s): back to the face with 'Nobody else was asked'. Clean, and it loops to the opening. The caption restates the spoken line, which is acceptable here.",
+"overall: 34 card then CTA card give about 7 s with no face, and cards run 10.9-14 and 14-24 s almost without a face break. Pace and readability fail. Waived: beat 4 '0% heard' is a different spoken wording, not a clipped word, but the script line is still not said."
+],
+"waived": {"beat 4 ('Start with the clients who value your wo') only 0% heard in the final file: a clipped word or a misheard name - listen to it": "The founder said 'Start with the ones least likely to say that', in other words, so it is not a clipped word; the wording mismatch with the script is flagged in the notes."}
+}

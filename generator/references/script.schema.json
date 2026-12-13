@@ -1,0 +1,338 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FlowStudio script response (POST /api/script)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "idea_id",
+    "profile",
+    "language",
+    "target_seconds",
+    "hooks",
+    "chosen_hook",
+    "beats",
+    "estimated_seconds",
+    "cta",
+    "placeholders",
+    "teleprompter",
+    "checks",
+    "boxes",
+    "cta_reason",
+    "ab_test",
+    "shot_list"
+  ],
+  "properties": {
+    "idea_id": {
+      "type": "string"
+    },
+    "profile": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "target_seconds": {
+      "type": "integer",
+      "minimum": 15,
+      "maximum": 60
+    },
+    "brief": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "What the founder chose in the studio. Optional for scripts made before 12 Dec 2026.",
+      "required": ["objective", "length_range"],
+      "properties": {
+        "objective": {
+          "enum": ["Get clients", "Get leads", "Build trust", "Launch an offer", "Grow followers"]
+        },
+        "length_range": {
+          "enum": ["10-20", "20-30", "30-60"]
+        },
+        "angle": {
+          "type": ["string", "null"]
+        },
+        "domain": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "hooks": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "formula",
+          "spoken",
+          "on_screen",
+          "score"
+        ],
+        "properties": {
+          "formula": {
+            "type": "string"
+          },
+          "spoken": {
+            "type": "string"
+          },
+          "on_screen": {
+            "type": "string"
+          },
+          "score": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "chosen_hook": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2
+    },
+    "beats": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "section",
+          "start",
+          "end",
+          "spoken",
+          "on_screen",
+          "shot",
+          "emphasis"
+        ],
+        "properties": {
+          "section": {
+            "enum": [
+              "hook",
+              "stake",
+              "body",
+              "payoff",
+              "cta",
+              "loop"
+            ]
+          },
+          "start": {
+            "type": "number"
+          },
+          "end": {
+            "type": "number"
+          },
+          "spoken": {
+            "type": "string"
+          },
+          "on_screen": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "shot": {
+            "type": "string"
+          },
+          "emphasis": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "estimated_seconds": {
+      "type": "number"
+    },
+    "cta": {
+      "type": "string"
+    },
+    "placeholders": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "teleprompter": {
+      "type": "string"
+    },
+    "checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hook_score",
+        "beat_flags",
+        "human_score"
+      ],
+      "properties": {
+        "hook_score": {
+          "type": "number"
+        },
+        "beat_flags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "human_score": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "boxes": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "9 boxes filled only from real profile facts; null = no fact, left out",
+      "required": [
+        "who",
+        "pain",
+        "more_pain",
+        "others_get_wrong",
+        "why_you",
+        "proof",
+        "what_you_do",
+        "feeling",
+        "action"
+      ],
+      "properties": {
+        "who": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pain": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "more_pain": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "others_get_wrong": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "why_you": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "proof": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "what_you_do": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "feeling": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "action": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "cta_reason": {
+      "type": "string"
+    },
+    "ab_test": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hook_a",
+        "hook_b",
+        "learn_if_a",
+        "learn_if_b",
+        "hold_constant",
+        "decide_by"
+      ],
+      "properties": {
+        "hook_a": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "hook_b": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "learn_if_a": {
+          "type": "string"
+        },
+        "learn_if_b": {
+          "type": "string"
+        },
+        "hold_constant": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "decide_by": {
+          "type": "string"
+        }
+      }
+    },
+    "shot_list": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "n",
+          "setup",
+          "frame",
+          "covers_beats",
+          "essential"
+        ],
+        "properties": {
+          "n": {
+            "type": "integer"
+          },
+          "setup": {
+            "type": "string"
+          },
+          "frame": {
+            "type": "string"
+          },
+          "covers_beats": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "integer"
+            }
+          },
+          "essential": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

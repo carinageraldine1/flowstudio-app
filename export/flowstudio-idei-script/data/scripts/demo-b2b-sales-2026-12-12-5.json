@@ -1,0 +1,218 @@
+{
+  "idea_id": "demo-b2b-sales-2026-12-12-5",
+  "profile": "demo-b2b-sales",
+  "language": "en",
+  "target_seconds": 30,
+  "boxes": {
+    "who": "Founders of IT service companies with 10-50 people who still sell everything themselves",
+    "pain": "Deals die because nobody follows up after the first call",
+    "others_get_wrong": "Only 5 clients at a time, staying until the first salesperson closes a deal",
+    "why_you": null,
+    "what_you_do": "Sales process setup, first sales hire, founder sales coaching",
+    "feeling": null,
+    "action": "Book a call",
+    "more_pain": "Hiring a salesperson before a process: the new hire copies nothing and nothing changes",
+    "proof": null
+  },
+  "hooks": [
+    {
+      "formula": "Contrarian Flip",
+      "spoken": "You don't need a sales team. You need a pipeline you can see.",
+      "on_screen": "No sales team needed",
+      "score": 75
+    },
+    {
+      "formula": "Nobody Tells You",
+      "spoken": "Nobody tells you a sales team copies whatever mess you already have.",
+      "on_screen": "They copy your mess",
+      "score": 54.4
+    },
+    {
+      "formula": "Negative Command",
+      "spoken": "Stop hiring salespeople to fix a problem one founder can fix.",
+      "on_screen": "Stop hiring sales yet",
+      "score": 53.2
+    }
+  ],
+  "chosen_hook": 0,
+  "ab_test": {
+    "hook_a": 0,
+    "hook_b": 1,
+    "learn_if_a": "Founders respond to being told they don't need the thing they think they need.",
+    "learn_if_b": "They respond to a hidden reason (\"nobody tells you\") more than a direct contradiction.",
+    "hold_constant": [
+      "cover",
+      "everything after the hook",
+      "caption",
+      "length",
+      "posting time"
+    ],
+    "decide_by": "3-second retention after ~1,000 views each"
+  },
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0,
+      "end": 2.2,
+      "spoken": "You don't need a sales team.",
+      "on_screen": "NO SALES TEAM NEEDED",
+      "emphasis": "NO",
+      "shot": "Close-up, already shaking head at frame 0"
+    },
+    {
+      "section": "hook",
+      "start": 2.2,
+      "end": 4.7,
+      "spoken": "You need a pipeline you can see.",
+      "on_screen": "A pipeline you can see",
+      "emphasis": "see",
+      "shot": "Punch-in"
+    },
+    {
+      "section": "stake",
+      "start": 4.7,
+      "end": 6.6,
+      "spoken": "Founders think salespeople come first.",
+      "on_screen": "Hire first?",
+      "emphasis": "first",
+      "shot": "Cut to wide"
+    },
+    {
+      "section": "stake",
+      "start": 6.5,
+      "end": 9.1,
+      "spoken": "So they hire one, and nothing changes.",
+      "on_screen": "Nothing changes",
+      "emphasis": "Nothing",
+      "shot": "Shrug"
+    },
+    {
+      "section": "body",
+      "start": 9.1,
+      "end": 12,
+      "spoken": "A new hire copies whatever you already do.",
+      "on_screen": "They copy you",
+      "emphasis": "copy",
+      "shot": "Side angle"
+    },
+    {
+      "section": "body",
+      "start": 12,
+      "end": 14.2,
+      "spoken": "Nothing written down? They copy nothing.",
+      "on_screen": "Nothing written = nothing",
+      "emphasis": "Nothing",
+      "shot": "Tap the table"
+    },
+    {
+      "section": "body",
+      "start": 14.2,
+      "end": 16.4,
+      "spoken": "One founder can run this alone.",
+      "on_screen": null,
+      "emphasis": null,
+      "shot": "Front angle again"
+    },
+    {
+      "section": "body",
+      "start": 16.4,
+      "end": 18.2,
+      "spoken": "Every lead on one list.",
+      "on_screen": "1 list of leads",
+      "emphasis": "1",
+      "shot": "Phone screen: own lead list, names blurred"
+    },
+    {
+      "section": "body",
+      "start": 18.2,
+      "end": 20,
+      "spoken": "Every follow-up with a date.",
+      "on_screen": "Every follow-up dated",
+      "emphasis": "dated",
+      "shot": "Same screen, scroll to dates column"
+    },
+    {
+      "section": "body",
+      "start": 20,
+      "end": 22.9,
+      "spoken": "List too long for you? Now you hire.",
+      "on_screen": "Too long? Now hire",
+      "emphasis": "Now",
+      "shot": "Back to face, nod"
+    },
+    {
+      "section": "cta",
+      "start": 22.9,
+      "end": 25.1,
+      "spoken": "Want yours checked? Book a call.",
+      "on_screen": "Book a call",
+      "emphasis": "call",
+      "shot": "Point at camera"
+    },
+    {
+      "section": "loop",
+      "start": 25.1,
+      "end": 28,
+      "spoken": "No team. Just a pipeline you can see.",
+      "on_screen": null,
+      "emphasis": null,
+      "shot": "Hook frame for clean loop"
+    }
+  ],
+  "estimated_seconds": 28,
+  "cta_reason": "Want yours checked?",
+  "cta": "Book a call",
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "A: front close-up",
+      "frame": "Chest-up, phone at eye level",
+      "covers_beats": [
+        1,
+        2,
+        4,
+        7,
+        10,
+        11,
+        12
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "A: front wide",
+      "frame": "Step back",
+      "covers_beats": [
+        3
+      ],
+      "essential": true
+    },
+    {
+      "n": 3,
+      "setup": "B: side angle",
+      "frame": "Phone 45 degrees left",
+      "covers_beats": [
+        5,
+        6
+      ],
+      "essential": false
+    },
+    {
+      "n": 4,
+      "setup": "C: screen recording",
+      "frame": "Own lead list on laptop/phone, names blurred",
+      "covers_beats": [
+        8,
+        9
+      ],
+      "essential": true
+    }
+  ],
+  "placeholders": [],
+  "teleprompter": "You don't need a sales team.\nYou need a pipeline you can see.\nFounders think salespeople come first.\nSo they hire one, and nothing changes.\nA new hire copies whatever you already do.\nNothing written down? They copy nothing.\nOne founder can run this alone.\nEvery lead on one list.\nEvery follow-up with a date.\nList too long for you? Now you hire.\nWant yours checked? Book a call.\nNo team. Just a pipeline you can see.",
+  "checks": {
+    "hook_score": 75,
+    "beat_flags": [],
+    "human_score": 36.3
+  }
+}

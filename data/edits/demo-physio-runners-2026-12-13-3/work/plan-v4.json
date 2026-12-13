@@ -1,0 +1,103 @@
+{
+  "theme": {
+    "colour": "flow",
+    "bg": "flat",
+    "card": "lifted",
+    "fonts": "grotesk"
+  },
+  "captions": "headline",
+  "headline_style": "clean",
+  "beats": [
+    {
+      "beat": 0,
+      "layout": "face"
+    },
+    {
+      "beat": 1,
+      "layout": "punch"
+    },
+    {
+      "beat": 2,
+      "layout": "card-top",
+      "graphic": {
+        "id": "q08-two-signed",
+        "props": {
+          "a": "+km",
+          "aLabel": "distance",
+          "b": "+speed",
+          "bLabel": "speed"
+        },
+        "lead": 0.6
+      }
+    },
+    {
+      "beat": 3,
+      "layout": "punch"
+    },
+    {
+      "beat": 4,
+      "layout": "face"
+    },
+    {
+      "beat": 5,
+      "layout": "card-top",
+      "graphic": {
+        "id": "q03-one-big-digit",
+        "props": {
+          "big": "1",
+          "text": "change per week",
+          "key": "week"
+        },
+        "lead": 0.6
+      }
+    },
+    {
+      "beat": 6,
+      "layout": "card-top",
+      "graphic": {
+        "id": "q02-times-per",
+        "props": {
+          "num": "2",
+          "mult": "x",
+          "unit": "week",
+          "label": "calf training"
+        },
+        "lead": 0.6
+      }
+    },
+    {
+      "beat": 7,
+      "layout": "graphic",
+      "graphic": {
+        "id": "o05-versus",
+        "props": {
+          "a": "Load",
+          "sign": ">",
+          "b": "Rest"
+        },
+        "lead": 0.5
+      }
+    },
+    {
+      "beat": 8,
+      "layout": "card-top",
+      "graphic": {
+        "id": "q05-number-label-row",
+        "props": {
+          "num": "6",
+          "label": "marathons",
+          "sub": "I've run"
+        },
+        "lead": 0.6
+      }
+    },
+    {
+      "beat": 9,
+      "layout": "punch"
+    },
+    {
+      "beat": 10,
+      "layout": "face"
+    }
+  ]
+}

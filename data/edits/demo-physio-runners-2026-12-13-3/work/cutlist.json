@@ -1,0 +1,687 @@
+{
+  "script": "data/scripts/demo-physio-runners-2026-12-13-3.json",
+  "fps": 30.0,
+  "gap": 0.06,
+  "duration": 21.5,
+  "source_duration": 29.67,
+  "segments": [
+    {
+      "beat": 0,
+      "src_in": 1.3,
+      "src_out": 3.2333,
+      "out_start": 0.0,
+      "out_end": 1.9333,
+      "words": [
+        {
+          "text": "Your",
+          "out_start": 0.04,
+          "out_end": 0.56
+        },
+        {
+          "text": "shins",
+          "out_start": 0.56,
+          "out_end": 0.88
+        },
+        {
+          "text": "aren't",
+          "out_start": 0.88,
+          "out_end": 1.3
+        },
+        {
+          "text": "the",
+          "out_start": 1.3,
+          "out_end": 1.4
+        },
+        {
+          "text": "problem.",
+          "out_start": 1.4,
+          "out_end": 1.68
+        }
+      ]
+    },
+    {
+      "beat": 1,
+      "src_in": 3.4667,
+      "src_out": 4.7334,
+      "out_start": 1.9333,
+      "out_end": 3.2,
+      "words": [
+        {
+          "text": "Your",
+          "out_start": 2.007,
+          "out_end": 2.147
+        },
+        {
+          "text": "training",
+          "out_start": 2.147,
+          "out_end": 2.507
+        },
+        {
+          "text": "split",
+          "out_start": 2.507,
+          "out_end": 2.787
+        },
+        {
+          "text": "is.",
+          "out_start": 2.787,
+          "out_end": 3.067
+        }
+      ]
+    },
+    {
+      "beat": 2,
+      "src_in": 5.4667,
+      "src_out": 6.6334,
+      "out_start": 3.2,
+      "out_end": 4.3667,
+      "words": [
+        {
+          "text": "Distance",
+          "out_start": 3.233,
+          "out_end": 3.673
+        },
+        {
+          "text": "and",
+          "out_start": 3.673,
+          "out_end": 3.873
+        },
+        {
+          "text": "speed,",
+          "out_start": 3.873,
+          "out_end": 4.093
+        }
+      ]
+    },
+    {
+      "beat": 2,
+      "src_in": 6.5667,
+      "src_out": 8.0,
+      "out_start": 4.3667,
+      "out_end": 5.8,
+      "words": [
+        {
+          "text": "both",
+          "out_start": 4.42,
+          "out_end": 4.72
+        },
+        {
+          "text": "take",
+          "out_start": 4.72,
+          "out_end": 5.08
+        },
+        {
+          "text": "up",
+          "out_start": 5.08,
+          "out_end": 5.3
+        },
+        {
+          "text": "1",
+          "out_start": 5.3,
+          "out_end": 5.54
+        },
+        {
+          "text": "week.",
+          "out_start": 5.54,
+          "out_end": 5.74
+        }
+      ]
+    },
+    {
+      "beat": 3,
+      "src_in": 8.4333,
+      "src_out": 10.0333,
+      "out_start": 5.8,
+      "out_end": 7.4,
+      "words": [
+        {
+          "text": "Your",
+          "out_start": 5.847,
+          "out_end": 5.987
+        },
+        {
+          "text": "calves",
+          "out_start": 5.987,
+          "out_end": 6.227
+        },
+        {
+          "text": "can't",
+          "out_start": 6.227,
+          "out_end": 6.687
+        },
+        {
+          "text": "take",
+          "out_start": 6.687,
+          "out_end": 6.787
+        },
+        {
+          "text": "that",
+          "out_start": 6.787,
+          "out_end": 6.947
+        },
+        {
+          "text": "load",
+          "out_start": 6.947,
+          "out_end": 7.147
+        },
+        {
+          "text": "yet.",
+          "out_start": 7.147,
+          "out_end": 7.347
+        }
+      ]
+    },
+    {
+      "beat": 4,
+      "src_in": 10.5,
+      "src_out": 11.8333,
+      "out_start": 7.4,
+      "out_end": 8.7333,
+      "words": [
+        {
+          "text": "So",
+          "out_start": 7.52,
+          "out_end": 7.58
+        },
+        {
+          "text": "your",
+          "out_start": 7.58,
+          "out_end": 7.74
+        },
+        {
+          "text": "shins",
+          "out_start": 7.74,
+          "out_end": 7.98
+        },
+        {
+          "text": "take",
+          "out_start": 7.98,
+          "out_end": 8.16
+        },
+        {
+          "text": "it",
+          "out_start": 8.16,
+          "out_end": 8.28
+        },
+        {
+          "text": "instead.",
+          "out_start": 8.28,
+          "out_end": 8.58
+        }
+      ]
+    },
+    {
+      "beat": 5,
+      "src_in": 12.5,
+      "src_out": 13.9333,
+      "out_start": 8.7333,
+      "out_end": 10.1667,
+      "words": [
+        {
+          "text": "Change",
+          "out_start": 8.773,
+          "out_end": 9.013
+        },
+        {
+          "text": "1",
+          "out_start": 9.013,
+          "out_end": 9.413
+        },
+        {
+          "text": "thing",
+          "out_start": 9.413,
+          "out_end": 9.653
+        },
+        {
+          "text": "per",
+          "out_start": 9.653,
+          "out_end": 9.933
+        },
+        {
+          "text": "week.",
+          "out_start": 9.933,
+          "out_end": 10.133
+        }
+      ]
+    },
+    {
+      "beat": 5,
+      "src_in": 14.5,
+      "src_out": 16.0333,
+      "out_start": 10.1667,
+      "out_end": 11.7,
+      "words": [
+        {
+          "text": "Distance",
+          "out_start": 10.227,
+          "out_end": 10.687
+        },
+        {
+          "text": "or",
+          "out_start": 10.687,
+          "out_end": 11.287
+        },
+        {
+          "text": "speed.",
+          "out_start": 11.287,
+          "out_end": 11.547
+        }
+      ]
+    },
+    {
+      "beat": 6,
+      "src_in": 16.3333,
+      "src_out": 18.5333,
+      "out_start": 11.7,
+      "out_end": 13.9,
+      "words": [
+        {
+          "text": "And",
+          "out_start": 11.787,
+          "out_end": 11.867
+        },
+        {
+          "text": "train",
+          "out_start": 11.867,
+          "out_end": 12.047
+        },
+        {
+          "text": "your",
+          "out_start": 12.047,
+          "out_end": 12.187
+        },
+        {
+          "text": "calves",
+          "out_start": 12.187,
+          "out_end": 12.467
+        },
+        {
+          "text": "2",
+          "out_start": 12.467,
+          "out_end": 12.907
+        },
+        {
+          "text": "times",
+          "out_start": 12.907,
+          "out_end": 13.427
+        },
+        {
+          "text": "a",
+          "out_start": 13.427,
+          "out_end": 13.607
+        },
+        {
+          "text": "week.",
+          "out_start": 13.607,
+          "out_end": 13.747
+        }
+      ]
+    },
+    {
+      "beat": 7,
+      "src_in": 19.0667,
+      "src_out": 19.5667,
+      "out_start": 13.9,
+      "out_end": 14.4,
+      "words": [
+        {
+          "text": "Load,",
+          "out_start": 13.933,
+          "out_end": 14.273
+        }
+      ]
+    },
+    {
+      "beat": 7,
+      "src_in": 19.9333,
+      "src_out": 20.5666,
+      "out_start": 14.4,
+      "out_end": 15.0333,
+      "words": [
+        {
+          "text": "not",
+          "out_start": 14.447,
+          "out_end": 14.707
+        },
+        {
+          "text": "rest.",
+          "out_start": 14.707,
+          "out_end": 14.947
+        }
+      ]
+    },
+    {
+      "beat": 7,
+      "src_in": 20.6333,
+      "src_out": 21.8333,
+      "out_start": 15.0333,
+      "out_end": 16.2333,
+      "words": [
+        {
+          "text": "And",
+          "out_start": 15.24,
+          "out_end": 15.28
+        },
+        {
+          "text": "then",
+          "out_start": 15.28,
+          "out_end": 15.46
+        },
+        {
+          "text": "add",
+          "out_start": 15.46,
+          "out_end": 15.62
+        },
+        {
+          "text": "the",
+          "out_start": 15.62,
+          "out_end": 15.72
+        },
+        {
+          "text": "km.",
+          "out_start": 15.72,
+          "out_end": 15.9
+        }
+      ]
+    },
+    {
+      "beat": 8,
+      "src_in": 22.2333,
+      "src_out": 23.6,
+      "out_start": 16.2333,
+      "out_end": 17.6,
+      "words": [
+        {
+          "text": "I've",
+          "out_start": 16.28,
+          "out_end": 16.52
+        },
+        {
+          "text": "run",
+          "out_start": 16.52,
+          "out_end": 16.66
+        },
+        {
+          "text": "6",
+          "out_start": 16.66,
+          "out_end": 16.96
+        },
+        {
+          "text": "marathons.",
+          "out_start": 16.96,
+          "out_end": 17.44
+        }
+      ]
+    },
+    {
+      "beat": 8,
+      "src_in": 23.8667,
+      "src_out": 24.9,
+      "out_start": 17.6,
+      "out_end": 18.6333,
+      "words": [
+        {
+          "text": "Let's",
+          "out_start": 17.633,
+          "out_end": 17.873
+        },
+        {
+          "text": "watch",
+          "out_start": 17.873,
+          "out_end": 18.033
+        },
+        {
+          "text": "you",
+          "out_start": 18.033,
+          "out_end": 18.293
+        },
+        {
+          "text": "run.",
+          "out_start": 18.293,
+          "out_end": 18.493
+        }
+      ]
+    },
+    {
+      "beat": 9,
+      "src_in": 25.1667,
+      "src_out": 26.2334,
+      "out_start": 18.6333,
+      "out_end": 19.7,
+      "words": [
+        {
+          "text": "Book",
+          "out_start": 18.687,
+          "out_end": 18.887
+        },
+        {
+          "text": "a",
+          "out_start": 18.887,
+          "out_end": 19.007
+        },
+        {
+          "text": "call",
+          "out_start": 19.007,
+          "out_end": 19.187
+        },
+        {
+          "text": "with",
+          "out_start": 19.187,
+          "out_end": 19.367
+        },
+        {
+          "text": "us.",
+          "out_start": 19.367,
+          "out_end": 19.567
+        }
+      ]
+    },
+    {
+      "beat": 10,
+      "src_in": 26.9,
+      "src_out": 28.7,
+      "out_start": 19.7,
+      "out_end": 21.5,
+      "words": [
+        {
+          "text": "Your",
+          "out_start": 19.76,
+          "out_end": 19.98
+        },
+        {
+          "text": "shins",
+          "out_start": 19.98,
+          "out_end": 20.24
+        },
+        {
+          "text": "were",
+          "out_start": 20.24,
+          "out_end": 20.56
+        },
+        {
+          "text": "never",
+          "out_start": 20.56,
+          "out_end": 20.82
+        },
+        {
+          "text": "the",
+          "out_start": 20.82,
+          "out_end": 21.0
+        },
+        {
+          "text": "problem.",
+          "out_start": 21.0,
+          "out_end": 21.3
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "beat": 0,
+      "section": "hook",
+      "spoken": "Your shins aren't the problem.",
+      "on_screen": "Not your SHINS",
+      "emphasis": "SHINS",
+      "shot": "Walks in mid-run, taps both shins at frame 0",
+      "takes_found": 2,
+      "score": 1.0,
+      "take": 1,
+      "retakes_dropped": 1,
+      "out_start": 0.0,
+      "out_end": 1.9333,
+      "emphasis_at": 0.56
+    },
+    {
+      "beat": 1,
+      "section": "hook",
+      "spoken": "Your training split is.",
+      "on_screen": "Your training SPLIT",
+      "emphasis": "SPLIT",
+      "shot": "Holds up a phone with a training calendar (personal data hidden)",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 1.9333,
+      "out_end": 3.2,
+      "emphasis_at": 2.507
+    },
+    {
+      "beat": 2,
+      "section": "stake",
+      "spoken": "Distance and speed, both up in 1 week.",
+      "on_screen": "Distance ↑ + speed ↑",
+      "emphasis": "speed",
+      "shot": "Points at two days on the calendar",
+      "takes_found": 1,
+      "score": 0.88,
+      "take": 1,
+      "out_start": 3.2,
+      "out_end": 5.8,
+      "emphasis_at": 3.873
+    },
+    {
+      "beat": 3,
+      "section": "body",
+      "spoken": "Your calves can't take that load yet.",
+      "on_screen": "Calves: not ready",
+      "emphasis": "Calves",
+      "shot": "Side angle, squeezes calf",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 5.8,
+      "out_end": 7.4,
+      "emphasis_at": 5.987
+    },
+    {
+      "beat": 4,
+      "section": "body",
+      "spoken": "So your shins take it instead.",
+      "on_screen": "Shins pay",
+      "emphasis": "Shins",
+      "shot": "Taps shin again, wince",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 7.4,
+      "out_end": 8.7333,
+      "emphasis_at": 7.74
+    },
+    {
+      "beat": 5,
+      "section": "body",
+      "spoken": "Change 1 thing per week. Distance or speed.",
+      "on_screen": "1 change / week",
+      "emphasis": "1",
+      "shot": "Holds up 1 finger",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 8.7333,
+      "out_end": 11.7,
+      "emphasis_at": 9.013
+    },
+    {
+      "beat": 6,
+      "section": "body",
+      "spoken": "And train your calves 2 times a week.",
+      "on_screen": "Calves × 2 / week",
+      "emphasis": "2",
+      "shot": "2 calf raises off a step",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 11.7,
+      "out_end": 13.9,
+      "emphasis_at": 12.467
+    },
+    {
+      "beat": 7,
+      "section": "payoff",
+      "spoken": "Load, not rest. Then add the km.",
+      "on_screen": "Load > rest",
+      "emphasis": "Load",
+      "shot": "Leans into camera",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 13.9,
+      "out_end": 16.2333,
+      "emphasis_at": 13.933
+    },
+    {
+      "beat": 8,
+      "section": "cta",
+      "spoken": "I've run 6 marathons. Let's watch you run.",
+      "on_screen": "6 marathons. Watch you run.",
+      "emphasis": "6",
+      "shot": "Treadmill behind, presses start",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 16.2333,
+      "out_end": 18.6333,
+      "emphasis_at": 16.66
+    },
+    {
+      "beat": 9,
+      "section": "cta",
+      "spoken": "Book a call with us.",
+      "on_screen": "Book a call",
+      "emphasis": "call",
+      "shot": "Nods at camera",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 18.6333,
+      "out_end": 19.7,
+      "emphasis_at": 19.007
+    },
+    {
+      "beat": 10,
+      "section": "loop",
+      "spoken": "Your shins were never the problem.",
+      "on_screen": "Never the SHINS",
+      "emphasis": "SHINS",
+      "shot": "Taps shins, shakes head",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 19.7,
+      "out_end": 21.5,
+      "emphasis_at": 19.98
+    }
+  ],
+  "dropped_words": 2,
+  "dropped": [
+    {
+      "text": "Thank",
+      "start": 29.08
+    },
+    {
+      "text": "you.",
+      "start": 29.12
+    }
+  ],
+  "flags": []
+}

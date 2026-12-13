@@ -1,0 +1,92 @@
+{
+  "final": "output/final.mp4",
+  "problems": [],
+  "notes": [],
+  "duration": 21.6,
+  "loudness": {
+    "whole": {
+      "lufs": -14.6,
+      "true_peak": -0.7
+    },
+    "hook_0_3s": {
+      "lufs": -13.8,
+      "true_peak": -0.7
+    },
+    "end_3s": {
+      "lufs": -14.2,
+      "true_peak": -0.8
+    }
+  },
+  "words": [
+    {
+      "beat": 0,
+      "spoken": "Your shins aren't the problem.",
+      "heard": 1.0
+    },
+    {
+      "beat": 1,
+      "spoken": "Your training split is.",
+      "heard": 1.0
+    },
+    {
+      "beat": 2,
+      "spoken": "Distance and speed, both up in 1 week.",
+      "heard": 0.88
+    },
+    {
+      "beat": 3,
+      "spoken": "Your calves can't take that load yet.",
+      "heard": 1.0
+    },
+    {
+      "beat": 4,
+      "spoken": "So your shins take it instead.",
+      "heard": 1.0
+    },
+    {
+      "beat": 5,
+      "spoken": "Change 1 thing per week. Distance or speed.",
+      "heard": 1.0
+    },
+    {
+      "beat": 6,
+      "spoken": "And train your calves 2 times a week.",
+      "heard": 1.0
+    },
+    {
+      "beat": 7,
+      "spoken": "Load, not rest. Then add the km.",
+      "heard": 1.0
+    },
+    {
+      "beat": 8,
+      "spoken": "I've run 6 marathons. Let's watch you run.",
+      "heard": 1.0
+    },
+    {
+      "beat": 9,
+      "spoken": "Book a call with us.",
+      "heard": 1.0
+    },
+    {
+      "beat": 10,
+      "spoken": "Your shins were never the problem.",
+      "heard": 1.0
+    }
+  ],
+  "frames": {
+    "contact_sheet": "output/checks/contact-1fps.jpg",
+    "entrances": [
+      "output/checks/enter-000.00.jpg",
+      "output/checks/enter-001.93.jpg",
+      "output/checks/enter-003.20.jpg",
+      "output/checks/enter-005.80.jpg",
+      "output/checks/enter-008.73.jpg",
+      "output/checks/enter-011.70.jpg",
+      "output/checks/enter-013.90.jpg",
+      "output/checks/enter-016.23.jpg",
+      "output/checks/enter-018.63.jpg",
+      "output/checks/enter-019.70.jpg"
+    ]
+  }
+}

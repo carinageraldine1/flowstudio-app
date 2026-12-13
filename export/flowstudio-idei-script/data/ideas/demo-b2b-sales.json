@@ -1,0 +1,152 @@
+{
+  "profile": "demo-b2b-sales",
+  "history": [
+    {
+      "id": "demo-b2b-sales-2026-12-12-1",
+      "source": "quiz",
+      "title": "How long it really takes before a sales process brings clients",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "Every founder asks me the same thing: how long until this actually brings clients?",
+      "hook_on_screen": "How long until it works?",
+      "key_points": [
+        "Why the honest answer depends on your sales cycle, not on us",
+        "The first sign it's working: follow-ups happen without you",
+        "When you should expect the first deal: {your number} weeks"
+      ],
+      "cta": "Book a call",
+      "origin": "Your most frequent client question: \"How long until we see results?\"",
+      "score": 8,
+      "score_reason": "It repeats the exact question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [
+        "{your number}"
+      ],
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "demo-b2b-sales-2026-12-12-2",
+      "source": "quiz",
+      "title": "The mistake of hiring a salesperson before having a process",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Don't hire your first salesperson yet. Here's what to build first.",
+      "hook_on_screen": "Don't hire sales yet",
+      "key_points": [
+        "A new salesperson copies whatever process exists, and usually there is none",
+        "The three things to write down before hiring",
+        "How you know you're ready to hire"
+      ],
+      "cta": "Book a call",
+      "origin": "The mistake you see clients make over and over",
+      "score": 9,
+      "score_reason": "It tells founders to stop something they're about to do, which creates instant tension for exactly your audience.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "demo-b2b-sales-2026-12-12-3",
+      "source": "quiz",
+      "title": "Six months with no new client: the follow-up nobody sent",
+      "angle": "story",
+      "hook_formula": "Mid-Sentence Start",
+      "hook_spoken": "...and that's how a 12-person company went six months without signing anyone.",
+      "hook_on_screen": "6 months, zero new clients",
+      "key_points": [
+        "The founder did every first call alone",
+        "Good calls, no second message",
+        "The simple follow-up rule that changed it"
+      ],
+      "cta": "Book a call",
+      "origin": "Your story about a client you helped (no names)",
+      "score": 8,
+      "score_reason": "Starting mid-story makes people stay to find out what happened, and every small founder sees themselves in it.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": "No proof found this week: YouTube research has not run yet (no API key).",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "demo-b2b-sales-2026-12-12-4",
+      "source": "quiz",
+      "title": "Too small for a sales consultant? That's exactly when it's cheapest",
+      "angle": "objection",
+      "hook_formula": "The Objection",
+      "hook_spoken": "\"We're too small to afford a sales consultant.\" I hear it every week.",
+      "hook_on_screen": "Too small for this?",
+      "key_points": [
+        "What it costs to keep selling everything yourself: deals lost after the first call",
+        "Why fixing follow-up at 12 people is easier than at 50",
+        "What to do first if you really can't hire help yet"
+      ],
+      "cta": "Book a call",
+      "origin": "What makes people hesitate before working with you: \"We're too small to afford a sales consultant.\"",
+      "score": 8,
+      "score_reason": "It says out loud the exact doubt small founders have, so the ones thinking it stay to hear your answer.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "chosen"
+    },
+    {
+      "id": "demo-b2b-sales-2026-12-12-5",
+      "source": "quiz",
+      "title": "You don't need a sales team to sell B2B",
+      "angle": "myth",
+      "hook_formula": "Contrarian Flip",
+      "hook_spoken": "You don't need a sales team. You need a pipeline you can see.",
+      "hook_on_screen": "No sales team needed",
+      "key_points": [
+        "Why the team comes after the process, not before",
+        "What one founder can run alone: every lead written down, every follow-up dated",
+        "The sign you've outgrown doing it yourself"
+      ],
+      "cta": "Book a call",
+      "origin": "The belief in your field you say is wrong: \"You need a big team to sell B2B.\"",
+      "score": 7,
+      "score_reason": "It contradicts something your audience assumes and uses your own phrase, but the payoff needs the second sentence to land.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "chosen"
+    },
+    {
+      "id": "demo-b2b-sales-2026-12-12-6",
+      "source": "outlier",
+      "title": "Stop pitching your company on the first call",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop telling prospects about your company on the first call.",
+      "hook_on_screen": "Stop pitching on call one",
+      "key_points": [
+        "Founders who sell alone fill the first call with their own story",
+        "Ask about how they buy and who else decides instead",
+        "End the call with a dated next step, so the follow-up actually happens"
+      ],
+      "cta": "Book a call",
+      "origin": "Short format that beat its channel 10x this week (discovery-call mistake), filled with your clients' pain: deals lost after the first call.",
+      "score": 8,
+      "score_reason": "Same short 'stop doing this' form that just outperformed in your niche, aimed at a habit every founder-seller recognises.",
+      "placeholders": [],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Small channel (median 117 views over 25 Shorts); 4 higher-multiple results skipped as off-topic film-clip breakdowns.",
+      "date": "2026-12-12",
+      "status": "chosen"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "demo-b2b-pricing",
+  "language": "en",
+  "website": null,
+  "business": {
+    "one_liner": "We help B2B service companies (agencies, IT shops, consultancies) with 10-80 people raise their prices without losing their best clients.",
+    "difference": "We work on one thing only, pricing, and we sit in on your real sales calls instead of handing you a spreadsheet.",
+    "services": [
+      "pricing review",
+      "moving from hourly rates to fixed packages",
+      "sitting in on sales calls and proposal reviews"
+    ]
+  },
+  "client": {
+    "ideal": "Founders and managing partners of agencies and IT service firms with 10-80 people who are fully booked but thin on profit.",
+    "pain": "They're fully booked and still barely profitable."
+  },
+  "question_bank": [
+    {
+      "text": "Won't we lose clients if we raise our prices?",
+      "kind": "question",
+      "source": "quiz Q7",
+      "used": 1
+    },
+    {
+      "text": "We tried raising prices once and a big client pushed back.",
+      "kind": "objection",
+      "source": "quiz Q8",
+      "used": 1
+    },
+    {
+      "text": "We're fully booked, so why aren't we making money?",
+      "kind": "question",
+      "source": "quiz Q6",
+      "used": 0
+    }
+  ],
+  "myths": [
+    "Clients choose you because you're cheaper."
+  ],
+  "mistakes": [
+    "Giving a discount the moment a client hesitates, before asking why they hesitate."
+  ],
+  "stories": [
+    "A 25-person design agency hadn't touched its rate in 4 years. They stopped quoting hourly and offered their 3 biggest clients fixed packages. 2 said yes on the first call; 1 left, and the team got those hours back for better-paid work."
+  ],
+  "provable_claims": [
+    "We've run pricing projects with 34 B2B service firms since 2022."
+  ],
+  "voice": {
+    "tone": "Calm & expert",
+    "phrases": [
+      "price the outcome, not the hours",
+      "busy isn't profitable",
+      "ask before you discount",
+      "your best clients aren't buying cheap"
+    ]
+  },
+  "cta": "Book a call",
+  "never_say": [
+    "client names",
+    "exact prices or hourly rates",
+    "revenue or profit numbers we can't prove",
+    "named competitors",
+    "\"guaranteed\" price increases or results",
+    "statistics without a source",
+    "NDA topics"
+  ],
+  "niche": {
+    "label": "B2B pricing consulting",
+    "slug": "b2b-pricing-consulting",
+    "queries": [
+      "how to raise prices agency",
+      "raise rates without losing clients",
+      "agency pricing hourly vs fixed",
+      "stop giving discounts to clients",
+      "how to price consulting services",
+      "fully booked but not profitable agency"
+    ]
+  },
+  "preferences": {
+    "liked_angles": [
+      "objection"
+    ],
+    "skipped_angles": [
+      "story",
+      "mistake"
+    ],
+    "style_notes": []
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "demo-dental-cluj",
+  "language": "ro",
+  "website": null,
+  "business": {
+    "one_liner": "Suntem o clinică dentară mică din Cluj, cu 2 cabinete, unde tratăm adulți cărora le e frică de dentist.",
+    "difference": "Prima vizită e doar o discuție de 30 de minute, fără instrumente în gură; nu începem nimic până nu înțelegi planul și costul.",
+    "services": [
+      "consultație și plan de tratament",
+      "igienizare profesională",
+      "tratament carii",
+      "tratament de canal",
+      "coroane și fațete"
+    ]
+  },
+  "client": {
+    "ideal": "Adulți de 30-55 de ani din Cluj care n-au mai fost la dentist de ani de zile, din frică sau din rușine.",
+    "pain": "Le e rușine de cum arată dinții și se tem că vor fi certați sau că o să-i doară."
+  },
+  "question_bank": [
+    {
+      "text": "O să mă doară?",
+      "kind": "question",
+      "source": "quiz Q7",
+      "used": 1
+    },
+    {
+      "text": "O să fie foarte scump și o să-mi găsiți o grămadă de probleme.",
+      "kind": "objection",
+      "source": "quiz Q8",
+      "used": 0
+    },
+    {
+      "text": "Mi-e rușine cu cât de rău arată dinții mei.",
+      "kind": "objection",
+      "source": "quiz Q6",
+      "used": 0
+    }
+  ],
+  "myths": [
+    "Dacă nu te doare, n-ai nimic la dinți."
+  ],
+  "mistakes": [
+    "Vin la dentist abia când îi doare, iar o carie mică ajunge tratament de canal."
+  ],
+  "stories": [
+    "Un pacient de 42 de ani n-a mai fost la dentist 11 ani, după o extracție urâtă din copilărie. Prima dată a venit doar să vorbim. A doua oară am făcut doar o igienizare. Acum vine singur la control la 6 luni."
+  ],
+  "provable_claims": [
+    "Peste 600 de pacienți tratați din 2021.",
+    "Prima vizită durează 30 de minute și e doar discuție, fără instrumente."
+  ],
+  "voice": {
+    "tone": "Friendly & warm",
+    "phrases": [
+      "nu te certăm",
+      "mergem în ritmul tău",
+      "întâi vorbim, apoi vedem",
+      "ridici mâna și ne oprim",
+      "fără surprize la cost"
+    ]
+  },
+  "cta": "Message me",
+  "never_say": [
+    "nume de pacienți",
+    "prețuri",
+    "poze sau clipuri cu pacienți fără acordul lor scris",
+    "\"fără durere garantat\" sau orice rezultat garantat",
+    "comparații cu alte clinici",
+    "diagnostic sau sfat de tratament prin mesaj",
+    "statistici fără sursă",
+    "promisiuni de rezultat (dinți perfecți, albire în X zile)"
+  ],
+  "niche": {
+    "label": "Dentist for anxious adults",
+    "slug": "dental-anxious-adults",
+    "queries": [
+      "scared of the dentist",
+      "dental anxiety tips",
+      "haven't been to the dentist in years",
+      "does a root canal hurt",
+      "embarrassed about my teeth dentist",
+      "frica de dentist",
+      "dentist fara durere"
+    ]
+  },
+  "preferences": {
+    "liked_angles": [
+      "story"
+    ],
+    "skipped_angles": [
+      "direct answer",
+      "behind the scenes"
+    ],
+    "style_notes": []
+  }
+}

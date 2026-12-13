@@ -1,0 +1,116 @@
+{
+  "niche": "Dentist for anxious adults",
+  "niche_slug": "dental-anxious-adults",
+  "week": "2026-W50",
+  "generated_at": "2026-12-12T17:24:54.838Z",
+  "queries": [
+    "scared of the dentist",
+    "dental anxiety tips",
+    "haven't been to the dentist in years",
+    "does a root canal hurt",
+    "embarrassed about my teeth dentist",
+    "frica de dentist",
+    "dentist fara durere"
+  ],
+  "window": {
+    "days": 7,
+    "min": 3
+  },
+  "quota_used": 818,
+  "outliers": [
+    {
+      "url": "https://www.youtube.com/shorts/Oos-0lT824E",
+      "title": "POV: We haven't even started and the patient is already scared 😅 | Dentistree Rewa #shorts",
+      "description": "😅 POV: We haven't even started and the patient is already scared!\nRelax - at Dentistree your dental treatment is gentle and comfortable.\n\n📲 9479427690\n📍 Yadvendra Tower, University Road, Rewa (M.P.)\n\n#Dentistree #DentistLife #DentalFear #PainlessDentistry #RewaDentist\n\n[dentist in rewa, dental clinic rewa, painless dental treatment, dental anxiety, dentistree rewa, dr sachin rai]",
+      "channel": "Dentistree Dental Care",
+      "published": "2026-12-10T12:30:33Z",
+      "seconds": 9,
+      "views": 14329,
+      "channel_median": 646,
+      "channel_sample": 28,
+      "multiple": 22.2,
+      "comments": [
+        "Thambi neega pudugaporathu nellu ila pallu 🤷🏻‍♀️🤷🏻‍♀️🤷🏻‍♀️🤷🏻‍♀️Bayamathana irukum konjam pacify panalamla atha vitutu ungapatuku poi ukathutega🤣👌🏻👌🏻👌🏻"
+      ],
+      "hook_formula": "Cold Open Demo",
+      "classified_by": "judgement",
+      "relevant": false,
+      "relevance_note": "9 s POV skit filmed on a scared patient; needs patient footage (never allowed without written consent) and a second person.",
+      "structure": "POV caption over 9 s clip of a nervous patient in the chair, laugh reaction, no spoken point."
+    },
+    {
+      "url": "https://www.youtube.com/shorts/ezwiL0bmkUo",
+      "title": "Safe on your own? Women who cross for the dentist #Shorts",
+      "description": "Safe on your own? Three friends from Arizona, a yearly girls' trip from Minnesota and a woman from Northern California who was scared of the dentist. Interviews: AllyPatientManager.\r\n\r\nCompare 202 dental clinics in Los Algodones: https://www.molarcity.com/how-safe-is-los-algodones/\r\nPatients' personal experiences; general information, not a safety guarantee. Results and prices vary. Molar City is an independent comparison platform, not a clinic.\r\n\r\n#LosAlgodones #DentalTourism #GirlsTrip #MolarC",
+      "channel": "Molar City",
+      "published": "2026-12-09T01:02:23Z",
+      "seconds": 31,
+      "views": 1086,
+      "channel_median": 68,
+      "channel_sample": 14,
+      "multiple": 16,
+      "comments": [],
+      "hook_formula": "The Verbatim Question",
+      "classified_by": "judgement",
+      "relevant": false,
+      "relevance_note": "Dental tourism to Mexico; not what an anxious adult in Cluj searches for.",
+      "structure": "Question title, patient interviews cut together, platform plug."
+    },
+    {
+      "url": "https://www.youtube.com/shorts/-VgVBJt3DGI",
+      "title": "Are your kids afraid of dental treatment?",
+      "description": "Kids stay calm, relaxed, and comfortable throughout their dental care making treatments easier, gentler, and far less stressful.\n\n📍 Changuvetty, Kottakkal\n📞 85930 04003 | 8593 004 002 | 8593 004 003\n🌐 www.royaaleo.com\n\n#Royaaleo #KidsDentist #PediatricDental #KidsDentalCare #ConsciousSedation #Kottakkal",
+      "channel": "Royaaleo Dental Clinic",
+      "published": "2026-12-08T11:20:21Z",
+      "seconds": 45,
+      "views": 5193,
+      "channel_median": 530,
+      "channel_sample": 43,
+      "multiple": 9.8,
+      "comments": [],
+      "hook_formula": "The Verbatim Question",
+      "relevant": false,
+      "relevance_note": "About children; this clinic treats adults.",
+      "structure": "Question to parents, calm kids in the chair, clinic info."
+    },
+    {
+      "url": "https://www.youtube.com/shorts/f8FlmW6PaxQ",
+      "title": "RTS  Title: Haven't Been to the Dentist in 10 Years? Watch This",
+      "description": "Haven't been to the dentist in 10 years? You're not the only one, and you won't get a lecture here.\n\nHere's what the first visit actually looks like:\n→ Full X-rays, scans, and photos\n→ We chart your gums and check your bite\n→ An oral cancer screening\n→ Then we walk you through it: what's high-risk and what can wait\n\nYou don't have to fix everything at once. We'll help you figure out what comes first.\n\nIf it's been a while, what's kept you away? 👇\n\n#UplandCA #UplandDentist #InlandEmpireDentist #",
+      "channel": "Premier Dental Esthetics | Dentist Arcadia",
+      "published": "2026-12-07T15:42:39Z",
+      "seconds": 31,
+      "views": 1233,
+      "channel_median": 161,
+      "channel_sample": 32,
+      "multiple": 7.7,
+      "comments": [],
+      "hook_formula": "If This, Then Watch",
+      "classified_by": "judgement",
+      "relevant": true,
+      "relevance_note": "Same audience as the clinic: adults who skipped the dentist for years. Form is a talking-head walk-through of the first visit, filmable alone.",
+      "structure": "Situation question to the viewer (0-3 s) -> \"you are not the only one, no lecture\" -> what the first visit actually looks like, step by step -> \"you do not fix everything at once\" -> question in comments. ~31 s."
+    },
+    {
+      "url": "https://www.youtube.com/shorts/R-Ns7AAVZcI",
+      "title": "🍭 Zoey’s Sweet Tooth Trouble! Kpop Demon Hunters Toca Boca Version",
+      "description": "Oh no! Zoey has a toothache! 🦷😫\n\nFrom visiting a café to enjoying a delicious cupcake, Zoey tries to ignore her painful toothache because she’s scared of going to the dentist! 🧁🍌\n\nBut when Rumi and Mira finally discover her secret, they take her straight to the dentist! Will Zoey overcome her fear? 💜\n\nWatch until the end to find out! ✨\n\nDon’t forget to LIKE, COMMENT & SUBSCRIBE for more fun Toca Boca adventures! 💖\n\n#tocaboca  #kpopdemonhunters  #zoey  #rumi  #mira  #tocalifeworld  #dentist",
+      "channel": "A&J's Gaming Corner",
+      "published": "2026-12-06T12:00:32Z",
+      "seconds": 58,
+      "views": 4285,
+      "channel_median": 593,
+      "channel_sample": 43,
+      "multiple": 7.2,
+      "comments": [
+        "😱🦷🦷🦷🦷🦷🦷🦷🦷🦷🦷🦷🦷🦷",
+        "I’m just going home 🏠 and I’m not going anywhere until you come back home so you don’t need"
+      ],
+      "hook_formula": "Cold Open Demo",
+      "classified_by": "judgement",
+      "relevant": false,
+      "relevance_note": "Kids cartoon (game footage); off-topic.",
+      "structure": "Animated story, 58 s."
+    }
+  ]
+}

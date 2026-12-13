@@ -1,0 +1,19 @@
+{
+  "theme": { "colour": "flow", "bg": "glow", "card": "lifted", "fonts": "grotesk" },
+  "captions": "both",
+  "music": { "file": "input/music/test-bed.mp3", "volume": 0.08 },
+  "beats": [
+    { "beat": 0, "layout": "face", "sfx": [ { "file": "input/sfx/pop.wav", "at": "emphasis", "volume": 0.5 } ] },
+    { "beat": 1, "layout": "punch" },
+    { "beat": 2, "layout": "face" },
+    { "beat": 3, "layout": "punch" },
+    { "beat": 4, "layout": "card-top", "graphic": { "id": "p01-numbered-steps", "props": { "title": "Ask how they buy", "sub": "Call 1, flipped", "steps": [["Who signs", "Everyone in the loop"], ["By when", "A real date"], ["Then", "Talk less"]], "tags": [] } } },
+    { "beat": 5, "layout": "card-top", "graphic": { "id": "p05-checklist", "props": { "title": "Ask two things", "sub": "", "items": ["Who else signs off?", "By what date?"], "done": "" } } },
+    { "beat": 6, "layout": "punch" },
+    { "beat": 7, "layout": "broll", "broll": { "file": "input/broll/calendar.png" } },
+    { "beat": 8, "layout": "face" },
+    { "beat": 9, "layout": "graphic", "graphic": { "id": "e01-kinetic-quote", "props": { "kicker": "— THE PART EVERYONE SKIPS", "text": "Book step two before you hang up.", "key": "step two" } } },
+    { "beat": 10, "layout": "graphic", "graphic": { "id": "e06-cta-button", "props": { "question": "Want help with your first calls?", "button": "Book a call", "done": "✓ Booked", "note": "Link in bio", "doneNote": "See you on the call" } } },
+    { "beat": 11, "layout": "face" }
+  ]
+}

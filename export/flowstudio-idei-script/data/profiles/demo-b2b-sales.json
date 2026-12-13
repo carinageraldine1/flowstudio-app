@@ -1,0 +1,74 @@
+{
+  "slug": "demo-b2b-sales",
+  "language": "en",
+  "website": null,
+  "business": {
+    "one_liner": "We help IT companies with 10-50 people build their first sales process and hire their first salesperson.",
+    "difference": "We only take 5 clients at a time and stay until the first salesperson closes a deal.",
+    "services": [
+      "sales process setup",
+      "first sales hire",
+      "founder sales coaching"
+    ]
+  },
+  "client": {
+    "ideal": "Founders of IT service companies with 10-50 people who still sell everything themselves.",
+    "pain": "They lose deals because nobody follows up after the first call."
+  },
+  "question_bank": [
+    {
+      "text": "How long until we see results?",
+      "kind": "question",
+      "source": "quiz Q7",
+      "used": 1
+    },
+    {
+      "text": "We're too small to afford a sales consultant.",
+      "kind": "objection",
+      "source": "quiz Q8",
+      "used": 1
+    }
+  ],
+  "myths": [
+    "You need a big team to sell B2B."
+  ],
+  "mistakes": [
+    "Hiring a salesperson before there is a sales process."
+  ],
+  "stories": [
+    "A 12-person company that hadn't signed a new client in 6 months; the founder was doing every call alone and never followed up."
+  ],
+  "provable_claims": [],
+  "voice": {
+    "tone": "Direct & bold",
+    "phrases": [
+      "follow-up",
+      "pipeline you can see",
+      "stop guessing"
+    ]
+  },
+  "cta": "Book a call",
+  "never_say": [
+    "client names",
+    "prices",
+    "results we can't prove",
+    "NDA topics",
+    "named competitors"
+  ],
+  "niche": {
+    "label": "B2B sales consulting",
+    "slug": "b2b-sales-consulting",
+    "queries": [
+      "b2b sales tips",
+      "first sales hire startup",
+      "sales process small business",
+      "founder led sales",
+      "b2b follow up mistakes"
+    ]
+  },
+  "preferences": {
+    "liked_angles": [],
+    "skipped_angles": [],
+    "style_notes": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "profile": "demo-contabil-srl",
+  "history": [
+    {
+      "id": "demo-contabil-srl-2026-12-13-1",
+      "source": "quiz",
+      "title": "Firma n-a făcut nimic luna asta? Tot depui declarații",
+      "angle": "myth",
+      "hook_formula": "Myth Bust",
+      "hook_spoken": "Firma ta n-a avut activitate? ANAF tot așteaptă declarații.",
+      "hook_on_screen": "Zero activitate ≠ zero declarații",
+      "key_points": [
+        "Lipsa activității nu te scutește de declarații: le depui cu zero",
+        "Un client a strâns 3 declarații nedepuse pe un an în care firma nu făcuse nimic",
+        "Amenda vine pe fiecare declarație lipsă, nu pe ce ai câștigat"
+      ],
+      "cta": "Scrie-mi în mesaj",
+      "origin": "Mitul din quiz (Q9) și povestea clientului cu 3 declarații nedepuse.",
+      "score": 8,
+      "score_reason": "Răstoarnă o credință pe care o are aproape orice antreprenor la primul SRL, cu o poveste reală.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "chosen"
+    },
+    {
+      "id": "demo-contabil-srl-2026-12-13-2",
+      "source": "quiz",
+      "title": "Cumpărăturile personale pe firmă: de ce nu merge",
+      "angle": "direct answer",
+      "hook_formula": "Direct Question",
+      "hook_spoken": "Pui benzina de weekend pe firmă? Uite ce vede ANAF.",
+      "hook_on_screen": "Benzina de weekend, pe firmă?",
+      "key_points": [
+        "O cheltuială intră pe firmă doar dacă ține de activitatea firmei",
+        "Banii scoși fără document rămân de justificat, de obicei la control",
+        "Varianta curată: îți plătești salariu sau dividende și cumperi din banii tăi"
+      ],
+      "cta": "Scrie-mi în mesaj",
+      "origin": "Întrebarea din quiz Q7 despre cumpărături personale din contul firmei.",
+      "score": 7,
+      "score_reason": "Întrebare pe care clienții o pun des, cu un exemplu din viața lor.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "demo-contabil-srl-2026-12-13-3",
+      "source": "outlier",
+      "title": "PFA sau SRL: întrebarea pe care o pui înainte de calcul",
+      "angle": "comparison",
+      "hook_formula": "Comparison",
+      "hook_spoken": "PFA sau SRL? Întâi răspunde la o singură întrebare.",
+      "hook_on_screen": "PFA sau SRL? O întrebare",
+      "key_points": [
+        "Calculul de taxe depinde de cât vrei să scoți din firmă, nu doar de cât încasezi",
+        "Dacă lași bani în firmă ca să crești, SRL-ul arată altfel",
+        "Fă calculul pe cifrele tale, nu pe ale unui exemplu de pe internet"
+      ],
+      "cta": "Scrie-mi în mesaj",
+      "origin": "Comparație PFA vs SRL care a mers peste media canalului săptămâna asta, umplută cu serviciul tău de trecere de la PFA la SRL.",
+      "score": 7,
+      "score_reason": "Subiect căutat acum în nișa ta; unghiul tău e întrebarea dinaintea calculului, nu calculul.",
+      "placeholders": [],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/-0k1zgMlqao",
+        "title": "PFA sau SRL la 100.000 lei pe an: cine rămâne cu mai mulți bani? Calcul Andrei vs Mihai (2026)",
+        "channel": "Cristi Bărcan",
+        "views": 1099,
+        "multiple": 2.4,
+        "published": "2026-11-27T17:28:36Z"
+      },
+      "evidence_note": "Doar 2.4x (pragul obișnuit e 3x; căutarea s-a lărgit la 30 de zile). Rezultatul de 2.7x e italian și l-am sărit.",
+      "date": "2026-12-13",
+      "status": "proposed"
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+.intro-hero {
+  position: relative;
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      520px circle at var(--spot-x, 50%) var(--spot-y, 45%),
+      rgba(74, 222, 128, 0.24),
+      rgba(34, 197, 94, 0.06) 36%,
+      transparent 65%
+    ),
+    radial-gradient(circle at 50% 45%, #070d09 0%, #020403 65%, #010202 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 4vw;
+  cursor: default;
+  overflow: hidden;
+  user-select: none;
+}
+
+.intro-terminal-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.26;
+  mix-blend-mode: screen;
+  mask-image: radial-gradient(
+    circle at 50% 50%,
+    rgba(0, 0, 0, 0.85) 22%,
+    rgba(0, 0, 0, 0.08) 88%
+  );
+  -webkit-mask-image: radial-gradient(
+    circle at 50% 50%,
+    rgba(0, 0, 0, 0.85) 22%,
+    rgba(0, 0, 0, 0.08) 88%
+  );
+}
+
+.intro-hero::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(74, 222, 128, 0.022) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(74, 222, 128, 0.022) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 50% 50%, #000 28%, transparent 82%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 50%, #000 28%, transparent 82%);
+  z-index: 1;
+}
+
+.intro-vignette {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    circle at center,
+    rgba(0, 0, 0, 0.18) 38%,
+    rgba(0, 0, 0, 0.82) 100%
+  );
+  z-index: 1;
+}
+
+.intro-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 54px;
+  width: 100%;
+  animation: introReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes introReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.intro-studio-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(74, 222, 128, 0.28);
+  background: rgba(6, 12, 9, 0.85);
+  backdrop-filter: blur(10px);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(187, 247, 208, 0.88);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.intro-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 12px #4ade80;
+  animation: introPulse 2.2s ease-in-out infinite;
+}
+
+@keyframes introPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.84);
+  }
+}
+
+.intro-title-stage {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: clamp(5.5rem, 21vw, 17.5rem);
+  width: min(92vw, 1180px);
+}
+
+.masked-title {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.04em;
+  font-family: Impact, "Arial Black", system-ui, sans-serif;
+  font-size: clamp(5.5rem, 21vw, 17.5rem);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  line-height: 0.9;
+  text-transform: uppercase;
+  transform: scaleX(1.06);
+  transform-origin: center;
+  overflow: visible;
+  transition: opacity 0.16s ease, transform 0.2s ease;
+}
+
+.masked-title.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: scaleX(0.95) scale(0.96);
+}
+
+.masked-letter {
+  position: relative;
+  display: inline-block;
+  transform:
+    translate3d(var(--lx, 0px), var(--ly, 0px), 0)
+    rotate(var(--lrot, 0deg))
+    scale(var(--lscale, 1));
+  transform-origin: center;
+  will-change: transform, opacity;
+  transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Neon verde curat (fără gradient și fără nuanță minty) */
+.masked-letter-glow {
+  display: inline-block;
+  color: #4ade80;
+  -webkit-text-fill-color: #4ade80;
+  -webkit-text-stroke: 1.5px #86efac;
+  text-shadow:
+    0 0 10px rgba(74, 222, 128, 0.88),
+    0 0 24px rgba(34, 197, 94, 0.62),
+    0 0 46px rgba(34, 197, 94, 0.36);
+  filter: drop-shadow(0 0 18px rgba(74, 222, 128, 0.48));
+  animation: introNeonIgnite 1.55s cubic-bezier(0.22, 1, 0.36, 1) var(--letter-delay, 0s) both;
+  transition:
+    color 0.25s ease,
+    -webkit-text-fill-color 0.25s ease,
+    -webkit-text-stroke-color 0.25s ease,
+    text-shadow 0.25s ease,
+    filter 0.25s ease;
+}
+
+.intro-hero:not(.is-entering):not(.has-word) .masked-letter:hover .masked-letter-glow {
+  color: #6ee79a;
+  -webkit-text-fill-color: #6ee79a;
+  -webkit-text-stroke: 1.5px #bbf7d0;
+  text-shadow:
+    0 0 12px #4ade80,
+    0 0 28px rgba(74, 222, 128, 0.88),
+    0 0 56px rgba(34, 197, 94, 0.58);
+  filter: drop-shadow(0 0 24px rgba(74, 222, 128, 0.75));
+}
+
+@keyframes introNeonIgnite {
+  0% {
+    opacity: 0.14;
+    text-shadow: none;
+    filter: drop-shadow(0 0 0px rgba(74, 222, 128, 0));
+  }
+  9% {
+    opacity: 0.96;
+    text-shadow:
+      0 0 12px #4ade80,
+      0 0 28px rgba(74, 222, 128, 0.82);
+    filter: drop-shadow(0 0 20px rgba(74, 222, 128, 0.65));
+  }
+  17% {
+    opacity: 0.18;
+    text-shadow: 0 0 4px rgba(74, 222, 128, 0.2);
+    filter: drop-shadow(0 0 2px rgba(74, 222, 128, 0.15));
+  }
+  26% {
+    opacity: 0.9;
+    text-shadow:
+      0 0 14px #4ade80,
+      0 0 32px rgba(74, 222, 128, 0.86);
+    filter: drop-shadow(0 0 22px rgba(74, 222, 128, 0.7));
+  }
+  35% {
+    opacity: 0.36;
+    text-shadow: 0 0 6px rgba(74, 222, 128, 0.3);
+    filter: drop-shadow(0 0 8px rgba(74, 222, 128, 0.25));
+  }
+  48% {
+    opacity: 1;
+    text-shadow:
+      0 0 14px #4ade80,
+      0 0 36px rgba(74, 222, 128, 0.92);
+    filter: drop-shadow(0 0 24px rgba(74, 222, 128, 0.78));
+  }
+  58% {
+    opacity: 0.68;
+    text-shadow: 0 0 10px rgba(74, 222, 128, 0.52);
+    filter: drop-shadow(0 0 12px rgba(74, 222, 128, 0.42));
+  }
+  72%,
+  100% {
+    opacity: 1;
+    text-shadow:
+      0 0 10px rgba(74, 222, 128, 0.88),
+      0 0 24px rgba(34, 197, 94, 0.62),
+      0 0 46px rgba(34, 197, 94, 0.36);
+    filter: drop-shadow(0 0 18px rgba(74, 222, 128, 0.48));
+  }
+}
+
+.expanded-word-banner {
+  position: absolute;
+  inset: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  font-family: Impact, "Arial Black", system-ui, sans-serif;
+  font-size: clamp(2.4rem, 9.5vw, 8.2rem);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #4ade80;
+  -webkit-text-fill-color: #4ade80;
+  -webkit-text-stroke: 1.5px #86efac;
+  text-shadow:
+    0 0 12px #4ade80,
+    0 0 28px rgba(74, 222, 128, 0.82),
+    0 0 56px rgba(34, 197, 94, 0.48);
+  animation: wordPopIn 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.expanded-word-banner.is-sequence {
+  animation: sequenceWordPulse 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.intro-hero.is-entering .expanded-word-banner {
+  opacity: 0;
+  transform: scale(1.12);
+  transition: opacity 0.25s ease, transform 0.3s ease;
+}
+
+@keyframes wordPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes sequenceWordPulse {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.92);
+  }
+  25% {
+    opacity: 1;
+    transform: translateY(0) scale(1.02);
+  }
+  85% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0.25;
+    transform: translateY(-6px) scale(0.98);
+  }
+}
+
+.intro-f-portal {
+  position: absolute;
+  left: 52%;
+  top: 48%;
+  width: 0.34em;
+  height: 0.34em;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  background: radial-gradient(
+    circle,
+    #ffffff 0%,
+    #dcfce7 32%,
+    rgba(74, 222, 128, 0.75) 65%,
+    transparent 100%
+  );
+  opacity: 0;
+  pointer-events: none;
+}
+
+.intro-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(6, 12, 9, 0.78);
+  backdrop-filter: blur(8px);
+  color: rgba(255, 255, 255, 0.78);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    background-color 0.25s ease,
+    box-shadow 0.25s ease,
+    opacity 0.3s ease;
+}
+
+.intro-arrow {
+  color: #4ade80;
+  transition: transform 0.25s ease;
+}
+
+.intro-hint:hover:not(:disabled) {
+  color: #bbf7d0;
+  border-color: rgba(74, 222, 128, 0.65);
+  background: rgba(74, 222, 128, 0.1);
+  transform: translateY(-3px);
+  box-shadow: 0 0 26px rgba(74, 222, 128, 0.32);
+}
+
+.intro-hint:hover:not(:disabled) .intro-arrow {
+  transform: translateX(4px);
+}
+
+.intro-hint:disabled {
+  cursor: default;
+  opacity: 0.85;
+}
+
+.intro-flash {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background-color: #ffffff;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* --- TRANZIȚIE PRIN LITERA F --- */
+
+.intro-hero.is-entering .intro-terminal-canvas {
+  transition: opacity 0.35s ease;
+  opacity: 0.04;
+}
+
+.intro-hero.is-entering .intro-studio-tag,
+.intro-hero.is-entering .intro-hint {
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+}
+
+.intro-hero.is-entering .masked-letter.is-side-letter {
+  animation: sideLettersExit 0.55s cubic-bezier(0.32, 0, 0.67, 0) forwards;
+}
+
+.intro-hero.is-entering .masked-letter.is-entry-f {
+  z-index: 6;
+  animation: enterThroughF 0.78s cubic-bezier(0.65, 0, 0.88, 0.2) forwards;
+}
+
+.intro-hero.is-entering .intro-f-portal {
+  animation: portalThroughF 0.78s cubic-bezier(0.55, 0, 0.9, 0.25) forwards;
+}
+
+.intro-hero.is-entering .intro-flash {
+  animation: whiteFadeEnter 0.78s ease-in forwards;
+}
+
+@keyframes sideLettersExit {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--f-shift, 40px), 0, 0) scale(0.86);
+  }
+}
+
+@keyframes enterThroughF {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+  45% {
+    transform: translate3d(18%, 0, 0) scale(3.4);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(34%, 0, 0) scale(13);
+    opacity: 0;
+  }
+}
+
+@keyframes portalThroughF {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.2);
+  }
+  35% {
+    opacity: 0.85;
+    transform: translate(-50%, -50%) scale(2.6);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(16);
+  }
+}
+
+@keyframes whiteFadeEnter {
+  0%,
+  42% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

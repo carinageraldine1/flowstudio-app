@@ -1,0 +1,142 @@
+{
+  "idea_id": "we-help-people-2026-12-12-mxkmsv8t-2",
+  "profile": "we-help-people",
+  "language": "en",
+  "target_seconds": 15,
+  "brief": {
+    "objective": "Get clients",
+    "length_range": "10-20",
+    "angle": null,
+    "domain": "Professional Services"
+  },
+  "hooks": [
+    {
+      "formula": "Insider Leak",
+      "spoken": "Here's what working with us actually looks like.",
+      "on_screen": "HOW WE ACTUALLY WORK",
+      "score": 40.8
+    },
+    {
+      "formula": "Nobody Tells You",
+      "spoken": "Any: nobody tells you this part.",
+      "on_screen": "NOBODY SAYS THIS",
+      "score": 52.2
+    },
+    {
+      "formula": "The Callout",
+      "spoken": "Any, this one's for you.",
+      "on_screen": "ANY",
+      "score": 37.8
+    }
+  ],
+  "chosen_hook": 1,
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0,
+      "end": 2.2,
+      "spoken": "Any: nobody tells you this part.",
+      "on_screen": "NOBODY SAYS THIS",
+      "shot": "Front, close-up, already mid-gesture at frame 0",
+      "emphasis": "NOBODY"
+    },
+    {
+      "section": "body",
+      "start": 2.2,
+      "end": 4.4,
+      "spoken": "{What we do: we consider creativity}",
+      "on_screen": "WHAT WE DO: WE CONSIDER CREATIVITY",
+      "shot": "Cut-in close-up of hands while explaining",
+      "emphasis": "WHAT"
+    },
+    {
+      "section": "cta",
+      "start": 4.4,
+      "end": 9.5,
+      "spoken": "If this sounds like your company, a short call shows you where to start.",
+      "on_screen": null,
+      "shot": "Back to front, relaxed, point down to the caption",
+      "emphasis": null
+    },
+    {
+      "section": "cta",
+      "start": 9.5,
+      "end": 10.5,
+      "spoken": "Book a call.",
+      "on_screen": "BOOK A CALL",
+      "shot": "Back to front, relaxed, point down to the caption",
+      "emphasis": "BOOK"
+    }
+  ],
+  "estimated_seconds": 10.6,
+  "cta": "Book a call",
+  "placeholders": [
+    "{What we do: we consider creativity}"
+  ],
+  "teleprompter": "Any: nobody tells you this part.\n{What we do: we consider creativity}\nIf this sounds like your company, a short call shows you where to start.\nBook a call.",
+  "checks": {
+    "hook_score": 52.2,
+    "beat_flags": [
+      "Beat 3: 5.1s on one beat",
+      "Lines in {braces} are yours to say in your own words (no LLM connected yet)."
+    ],
+    "human_score": null
+  },
+  "boxes": {
+    "who": "Any",
+    "pain": null,
+    "more_pain": null,
+    "others_get_wrong": "We consider creativity",
+    "why_you": null,
+    "proof": "After working with us the clients consider us loyal",
+    "what_you_do": "We help people",
+    "feeling": null,
+    "action": "Book a call"
+  },
+  "cta_reason": "If this sounds like your company, a short call shows you where to start.",
+  "ab_test": {
+    "hook_a": 1,
+    "hook_b": 0,
+    "learn_if_a": "Leading with \"Nobody Tells You\" stops your viewers better.",
+    "learn_if_b": "Leading with \"Insider Leak\" stops your viewers better.",
+    "hold_constant": [
+      "cover",
+      "length",
+      "caption",
+      "posting time",
+      "everything after the hook"
+    ],
+    "decide_by": "3-second retention after roughly 1,000 views each, not likes"
+  },
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "Front, eye level, window light",
+      "frame": "Close-up, phone at eye level",
+      "covers_beats": [
+        1,
+        3,
+        4
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "Side angle, same spot",
+      "frame": "Waist up, 45 degrees",
+      "covers_beats": [
+        2
+      ],
+      "essential": true
+    },
+    {
+      "n": 3,
+      "setup": "Detail",
+      "frame": "Hands, screen or object close-up",
+      "covers_beats": [
+        2
+      ],
+      "essential": false
+    }
+  ]
+}

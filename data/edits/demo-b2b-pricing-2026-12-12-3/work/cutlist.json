@@ -1,0 +1,585 @@
+{
+  "script": "data/scripts/demo-b2b-pricing-2026-12-12-3.json",
+  "fps": 30.0,
+  "gap": 0.1,
+  "duration": 18.1999,
+  "source_duration": 24.68,
+  "segments": [
+    {
+      "beat": 0,
+      "src_in": 0.4667,
+      "src_out": 2.4,
+      "out_start": 0.0,
+      "out_end": 1.9333,
+      "words": [
+        {
+          "text": "1",
+          "out_start": 0.053,
+          "out_end": 0.513
+        },
+        {
+          "text": "pushback",
+          "out_start": 0.513,
+          "out_end": 0.933
+        },
+        {
+          "text": "isn't",
+          "out_start": 0.933,
+          "out_end": 1.293
+        },
+        {
+          "text": "your",
+          "out_start": 1.293,
+          "out_end": 1.413
+        },
+        {
+          "text": "whole",
+          "out_start": 1.413,
+          "out_end": 1.573
+        },
+        {
+          "text": "market.",
+          "out_start": 1.573,
+          "out_end": 1.873
+        }
+      ]
+    },
+    {
+      "beat": 2,
+      "src_in": 3.2333,
+      "src_out": 4.0,
+      "out_start": 1.9333,
+      "out_end": 2.7,
+      "words": [
+        {
+          "text": "You",
+          "out_start": 2.04,
+          "out_end": 2.06
+        },
+        {
+          "text": "raised",
+          "out_start": 2.06,
+          "out_end": 2.24
+        },
+        {
+          "text": "prices.",
+          "out_start": 2.24,
+          "out_end": 2.64
+        }
+      ]
+    },
+    {
+      "beat": 2,
+      "src_in": 4.3667,
+      "src_out": 5.6,
+      "out_start": 2.7,
+      "out_end": 3.9333,
+      "words": [
+        {
+          "text": "Your",
+          "out_start": 2.753,
+          "out_end": 2.813
+        },
+        {
+          "text": "biggest",
+          "out_start": 2.813,
+          "out_end": 2.973
+        },
+        {
+          "text": "client",
+          "out_start": 2.973,
+          "out_end": 3.273
+        },
+        {
+          "text": "said",
+          "out_start": 3.273,
+          "out_end": 3.533
+        },
+        {
+          "text": "no.",
+          "out_start": 3.533,
+          "out_end": 3.773
+        }
+      ]
+    },
+    {
+      "beat": 2,
+      "src_in": 5.8667,
+      "src_out": 6.3334,
+      "out_start": 3.9333,
+      "out_end": 4.4,
+      "words": [
+        {
+          "text": "You",
+          "out_start": 4.027,
+          "out_end": 4.087
+        },
+        {
+          "text": "froze.",
+          "out_start": 4.087,
+          "out_end": 4.287
+        }
+      ]
+    },
+    {
+      "beat": 3,
+      "src_in": 6.7667,
+      "src_out": 9.0,
+      "out_start": 4.4,
+      "out_end": 6.6333,
+      "words": [
+        {
+          "text": "You",
+          "out_start": 4.473,
+          "out_end": 4.553
+        },
+        {
+          "text": "started",
+          "out_start": 4.553,
+          "out_end": 4.753
+        },
+        {
+          "text": "with",
+          "out_start": 4.753,
+          "out_end": 4.973
+        },
+        {
+          "text": "the",
+          "out_start": 4.973,
+          "out_end": 5.153
+        },
+        {
+          "text": "1",
+          "out_start": 5.153,
+          "out_end": 5.353
+        },
+        {
+          "text": "client",
+          "out_start": 5.353,
+          "out_end": 5.673
+        },
+        {
+          "text": "likeliest",
+          "out_start": 5.673,
+          "out_end": 6.113
+        },
+        {
+          "text": "to",
+          "out_start": 6.113,
+          "out_end": 6.233
+        },
+        {
+          "text": "say",
+          "out_start": 6.233,
+          "out_end": 6.353
+        },
+        {
+          "text": "no.",
+          "out_start": 6.353,
+          "out_end": 6.573
+        }
+      ]
+    },
+    {
+      "beat": 4,
+      "src_in": 9.8667,
+      "src_out": 12.2,
+      "words": [
+        {
+          "text": "Start",
+          "out_start": 6.747,
+          "out_end": 6.987
+        },
+        {
+          "text": "with",
+          "out_start": 6.987,
+          "out_end": 7.147
+        },
+        {
+          "text": "the",
+          "out_start": 7.147,
+          "out_end": 7.247
+        },
+        {
+          "text": "ones",
+          "out_start": 7.247,
+          "out_end": 7.487
+        },
+        {
+          "text": "least",
+          "out_start": 7.487,
+          "out_end": 7.767
+        },
+        {
+          "text": "likely",
+          "out_start": 7.767,
+          "out_end": 8.087
+        },
+        {
+          "text": "to",
+          "out_start": 8.087,
+          "out_end": 8.447
+        },
+        {
+          "text": "say",
+          "out_start": 8.447,
+          "out_end": 8.647
+        },
+        {
+          "text": "that.",
+          "out_start": 8.647,
+          "out_end": 8.827
+        }
+      ],
+      "out_start": 6.6333,
+      "out_end": 8.9666
+    },
+    {
+      "beat": 5,
+      "src_in": 12.4667,
+      "src_out": 14.8667,
+      "out_start": 8.9666,
+      "out_end": 11.3666,
+      "words": [
+        {
+          "text": "And",
+          "out_start": 9.02,
+          "out_end": 9.12
+        },
+        {
+          "text": "skip",
+          "out_start": 9.12,
+          "out_end": 9.3
+        },
+        {
+          "text": "the",
+          "out_start": 9.3,
+          "out_end": 9.46
+        },
+        {
+          "text": "hourly",
+          "out_start": 9.46,
+          "out_end": 9.7
+        },
+        {
+          "text": "rate.",
+          "out_start": 9.7,
+          "out_end": 10.06
+        },
+        {
+          "text": "Offer",
+          "out_start": 10.38,
+          "out_end": 10.68
+        },
+        {
+          "text": "a",
+          "out_start": 10.68,
+          "out_end": 10.8
+        },
+        {
+          "text": "fixed",
+          "out_start": 10.8,
+          "out_end": 10.94
+        },
+        {
+          "text": "package.",
+          "out_start": 10.94,
+          "out_end": 11.3
+        }
+      ]
+    },
+    {
+      "beat": 6,
+      "src_in": 15.2,
+      "src_out": 17.5,
+      "out_start": 11.3666,
+      "out_end": 13.6666,
+      "words": [
+        {
+          "text": "We've",
+          "out_start": 11.427,
+          "out_end": 11.567
+        },
+        {
+          "text": "run",
+          "out_start": 11.567,
+          "out_end": 11.707
+        },
+        {
+          "text": "this",
+          "out_start": 11.707,
+          "out_end": 11.887
+        },
+        {
+          "text": "with",
+          "out_start": 11.887,
+          "out_end": 12.027
+        },
+        {
+          "text": "34",
+          "out_start": 12.027,
+          "out_end": 12.347
+        },
+        {
+          "text": "service",
+          "out_start": 12.347,
+          "out_end": 12.727
+        },
+        {
+          "text": "firms",
+          "out_start": 12.727,
+          "out_end": 12.927
+        },
+        {
+          "text": "since",
+          "out_start": 12.927,
+          "out_end": 13.147
+        },
+        {
+          "text": "2022.",
+          "out_start": 13.147,
+          "out_end": 13.587
+        }
+      ]
+    },
+    {
+      "beat": 7,
+      "src_in": 17.8667,
+      "src_out": 19.8,
+      "out_start": 13.6666,
+      "out_end": 15.5999,
+      "words": [
+        {
+          "text": "Book",
+          "out_start": 13.72,
+          "out_end": 13.92
+        },
+        {
+          "text": "a",
+          "out_start": 13.92,
+          "out_end": 14.04
+        },
+        {
+          "text": "call.",
+          "out_start": 14.04,
+          "out_end": 14.22
+        },
+        {
+          "text": "We'll",
+          "out_start": 14.5,
+          "out_end": 14.62
+        },
+        {
+          "text": "pick",
+          "out_start": 14.62,
+          "out_end": 14.76
+        },
+        {
+          "text": "who",
+          "out_start": 14.76,
+          "out_end": 14.98
+        },
+        {
+          "text": "you",
+          "out_start": 14.98,
+          "out_end": 15.08
+        },
+        {
+          "text": "raise",
+          "out_start": 15.08,
+          "out_end": 15.32
+        },
+        {
+          "text": "first.",
+          "out_start": 15.32,
+          "out_end": 15.52
+        }
+      ]
+    },
+    {
+      "beat": 8,
+      "src_in": 20.2667,
+      "src_out": 21.1334,
+      "out_start": 15.5999,
+      "out_end": 16.4666,
+      "words": [
+        {
+          "text": "1",
+          "out_start": 15.673,
+          "out_end": 15.933
+        },
+        {
+          "text": "pushback.",
+          "out_start": 15.933,
+          "out_end": 16.393
+        }
+      ]
+    },
+    {
+      "beat": 8,
+      "src_in": 21.5,
+      "src_out": 23.2333,
+      "out_start": 16.4666,
+      "out_end": 18.1999,
+      "words": [
+        {
+          "text": "Everyone",
+          "out_start": 16.547,
+          "out_end": 16.907
+        },
+        {
+          "text": "else",
+          "out_start": 16.907,
+          "out_end": 17.247
+        },
+        {
+          "text": "hasn't",
+          "out_start": 17.247,
+          "out_end": 17.787
+        },
+        {
+          "text": "been",
+          "out_start": 17.787,
+          "out_end": 17.927
+        },
+        {
+          "text": "asked.",
+          "out_start": 17.927,
+          "out_end": 18.127
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "beat": 0,
+      "section": "hook",
+      "spoken": "1 pushback isn't your whole market.",
+      "on_screen": "1 PUSHBACK ≠ YOUR MARKET",
+      "emphasis": "1",
+      "shot": "Close-up frontal at the desk, already holding up 1 finger at frame 0",
+      "takes_found": 2,
+      "score": 1.0,
+      "take": 1,
+      "retakes_dropped": 1,
+      "out_start": 0.0,
+      "out_end": 1.9333,
+      "emphasis_at": 0.053
+    },
+    {
+      "beat": 1,
+      "section": "hook",
+      "spoken": "Nobody tells you that.",
+      "on_screen": "The part nobody says",
+      "emphasis": "nobody",
+      "shot": "Lean in toward the camera, lower voice",
+      "takes_found": 0,
+      "missing": true
+    },
+    {
+      "beat": 2,
+      "section": "stake",
+      "spoken": "You raised prices. Your biggest client said no. You froze.",
+      "on_screen": "Raised prices. Big client: no.",
+      "emphasis": "no",
+      "shot": "Side angle, leans back in the chair, mimes reading a reply on the laptop",
+      "takes_found": 2,
+      "score": 1.0,
+      "take": 1,
+      "retakes_dropped": 1,
+      "out_start": 1.9333,
+      "out_end": 4.4,
+      "emphasis_at": 3.533
+    },
+    {
+      "beat": 3,
+      "section": "stake",
+      "spoken": "You started with the 1 client likeliest to say no.",
+      "on_screen": "Wrong client first",
+      "emphasis": "Wrong",
+      "shot": "Back to front, shakes head slightly",
+      "takes_found": 2,
+      "score": 1.0,
+      "take": 1,
+      "retakes_dropped": 1,
+      "out_start": 4.4,
+      "out_end": 6.6333
+    },
+    {
+      "beat": 4,
+      "section": "body",
+      "spoken": "Start with the clients who value your work most.",
+      "on_screen": "Your biggest fans first",
+      "emphasis": "fans",
+      "shot": "Laptop screen to camera: a client list with names blurred, points at the top rows",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 6.6333,
+      "out_end": 8.9666,
+      "note": "said in other words: \"Start with the ones least likely to say that.\" (kept by hand)"
+    },
+    {
+      "beat": 5,
+      "section": "body",
+      "spoken": "And skip the hourly rate. Offer a fixed package.",
+      "on_screen": "Fixed package, not hourly",
+      "emphasis": "Fixed",
+      "shot": "Punch-in, two hands: one \"hourly\", the other \"package\"",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 8.9666,
+      "out_end": 11.3666,
+      "emphasis_at": 10.8
+    },
+    {
+      "beat": 6,
+      "section": "payoff",
+      "spoken": "We've run this with 34 service firms since 2022.",
+      "on_screen": "34 firms since 2022",
+      "emphasis": "34",
+      "shot": "Wide shot, standing by the whiteboard or window, calm",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 11.3666,
+      "out_end": 13.6666,
+      "emphasis_at": 12.027
+    },
+    {
+      "beat": 7,
+      "section": "cta",
+      "spoken": "Book a call. We'll pick who you raise first.",
+      "on_screen": "Book a call",
+      "emphasis": "call",
+      "shot": "Front close-up, nod",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 13.6666,
+      "out_end": 15.5999,
+      "emphasis_at": 14.04
+    },
+    {
+      "beat": 8,
+      "section": "loop",
+      "spoken": "1 pushback. Everyone else hasn't been asked.",
+      "on_screen": "Nobody else was asked",
+      "emphasis": "else",
+      "shot": "Back to the opening frame, same 1 finger up",
+      "takes_found": 1,
+      "score": 1.0,
+      "take": 1,
+      "out_start": 15.5999,
+      "out_end": 18.1999,
+      "emphasis_at": 16.907
+    }
+  ],
+  "dropped_words": 0,
+  "dropped": [],
+  "flags": [
+    "beat 1 ('Nobody tells you that.') not found in the recording",
+    "beat 4 said in other words; full take kept by hand (9.87-12.20 s in the source)"
+  ]
+}

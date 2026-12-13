@@ -1,0 +1,108 @@
+{
+  "niche": "B2B sales consulting",
+  "niche_slug": "b2b-sales-consulting",
+  "week": "2026-W50",
+  "generated_at": "2026-12-12T12:27:56.870Z",
+  "queries": [
+    "b2b sales tips",
+    "first sales hire startup",
+    "sales process small business",
+    "founder led sales",
+    "b2b follow up mistakes"
+  ],
+  "window": {
+    "days": 7,
+    "min": 3
+  },
+  "quota_used": 540,
+  "outliers": [
+    {
+      "url": "https://www.youtube.com/shorts/W_l9N46ghtM",
+      "title": "Real sales history by Spellit  #b2c #b2b #funny",
+      "description": "How do you sell a garage company to a stranger in under a minute? Jordan Belfort's first call, move by move ♟️\n\nWatch the mortgage line, the whole call turns on it.\n\nClip: The Wolf of Wall Street (2013). All rights belong to their owners. Used for commentary and education.\n\n#salestips #coldcalling #wolfofwallstreet",
+      "channel": "Spellit",
+      "published": "2026-12-07T17:30:21Z",
+      "seconds": 60,
+      "views": 6289,
+      "channel_median": 149,
+      "channel_sample": 12,
+      "multiple": 42.2,
+      "comments": [
+        "Relator are the exact same\nType of people they don’t give a duck about you"
+      ],
+      "hook_formula": "Cold Open Demo",
+      "structure": "Famous film sales call clip, paused move by move with on-screen labels (chess-style \"move\" captions); one lesson per pause; ends on the move that closes the deal.",
+      "relevant": false,
+      "relevance_note": "Uses a copyrighted film clip; topic is penny-stock cold calling, not founder-led B2B sales."
+    },
+    {
+      "url": "https://www.youtube.com/shorts/miUPjSa-y3g",
+      "title": "Sales history in 30 sec  #b2c #b2b #funny",
+      "description": "John says what the money is for. Jordan agrees with him, and soon John names his own number ♟️\n\nThe close from The Wolf of Wall Street, move by move.\n\nClip: The Wolf of Wall Street (2013). All rights belong to their owners. Used for commentary and education.\n\n#salestips #coldcalling #wolfofwallstreet",
+      "channel": "Spellit",
+      "published": "2026-12-07T20:00:14Z",
+      "seconds": 27,
+      "views": 4905,
+      "channel_median": 149,
+      "channel_sample": 12,
+      "multiple": 32.9,
+      "comments": [],
+      "hook_formula": "Cold Open Demo",
+      "structure": "Famous film sales call clip, paused move by move with on-screen labels (chess-style \"move\" captions); one lesson per pause; ends on the move that closes the deal.",
+      "relevant": false,
+      "relevance_note": "Same channel and format as #1; film clip."
+    },
+    {
+      "url": "https://www.youtube.com/shorts/39AKAdPI70s",
+      "title": "Wolf of Wall Street cold call, reviewed like chess ♟️ #sales #coldcalling  #b2c #b2b",
+      "description": "Jordan Belfort's first penny-stock call, reviewed like a chess game ♟️\n\nHe opens with the buyer's own request and lets him name the dream. Copy the structure, not the lies.\n\nClip: The Wolf of Wall Street (2013). All rights belong to their owners. Used for commentary and education.\n\n#salestips #coldcalling #wolfofwallstreet #salestraining #b2bsales",
+      "channel": "Spellit",
+      "published": "2026-12-05T17:00:03Z",
+      "seconds": 60,
+      "views": 1724,
+      "channel_median": 149,
+      "channel_sample": 12,
+      "multiple": 11.6,
+      "comments": [],
+      "hook_formula": "Cold Open Demo",
+      "structure": "Famous film sales call clip, paused move by move with on-screen labels (chess-style \"move\" captions); one lesson per pause; ends on the move that closes the deal.",
+      "relevant": false,
+      "relevance_note": "Same channel and format as #1; film clip."
+    },
+    {
+      "url": "https://www.youtube.com/shorts/F3rPheLYKXI",
+      "title": "The Wolf of Wall Street close, move by move ♟️ #sales #coldcalling",
+      "description": "The close from The Wolf of Wall Street, reviewed like a chess game ♟️\n\nJohn names his real pain. Jordan just agrees and makes it the reason to buy.\n\nClip: The Wolf of Wall Street (2013). All rights belong to their owners. Used for commentary and education.\n\nMade by Spellit.ai\n\n#salestips #coldcalling #wolfofwallstreet #salestraining #b2bsales",
+      "channel": "Spellit",
+      "published": "2026-12-05T20:20:02Z",
+      "seconds": 27,
+      "views": 1627,
+      "channel_median": 149,
+      "channel_sample": 12,
+      "multiple": 10.9,
+      "comments": [],
+      "hook_formula": "Cold Open Demo",
+      "structure": "Famous film sales call clip, paused move by move with on-screen labels (chess-style \"move\" captions); one lesson per pause; ends on the move that closes the deal.",
+      "relevant": false,
+      "relevance_note": "Same channel and format as #1; film clip."
+    },
+    {
+      "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+      "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+      "description": "\"The worst thing that can happen on a free discovery call is you spend most of the time talking about yourself.\"\n\nResearch anyone you're about to meet, understand their business, and come in curious.\n\n#discoverycall #salescall #sales #salestips #agencyowner #agencyfounder #founder #entrepreneur #smallbusiness #businessadvice #businesscoach #clients #b2bsales #agencygrowth #shorts",
+      "channel": "The Road Map by Kurt Schmidt",
+      "published": "2026-12-07T13:00:37Z",
+      "seconds": 20,
+      "views": 1193,
+      "channel_median": 117,
+      "channel_sample": 25,
+      "multiple": 10.2,
+      "comments": [],
+      "hook_formula": "Negative Command",
+      "structure": "20 s talking head. Opens on a quoted rule (\"the worst thing on a discovery call is...\"), names the mistake, gives the replacement in one line (research them, come in curious). No list, no CTA beyond the point.",
+      "relevant": true,
+      "relevance_note": "Founders who sell themselves make this exact mistake on first calls."
+    }
+  ],
+  "classified_by": "judgement (no hooks.json match regex fired on these titles)"
+}

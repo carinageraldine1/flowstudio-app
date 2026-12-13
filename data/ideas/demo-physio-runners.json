@@ -1,0 +1,81 @@
+{
+  "profile": "demo-physio-runners",
+  "history": [
+    {
+      "id": "demo-physio-runners-2026-12-13-1",
+      "source": "quiz",
+      "title": "Rest didn't fix it. Here's why the pain came back at km 3",
+      "angle": "story",
+      "hook_formula": "Story Open",
+      "hook_spoken": "She rested 6 weeks. The pain came back at km 3.",
+      "hook_on_screen": "6 weeks rest. Pain at km 3.",
+      "key_points": [
+        "Rest takes the pain away but leaves the leg as weak as before",
+        "Her shins weren't the problem; her calf and hip strength was",
+        "Load, not rest: build strength first, then add distance back slowly"
+      ],
+      "cta": "Book an assessment",
+      "origin": "The runner story from the quiz (Q11), against the objection 'I'll just rest for two weeks'.",
+      "score": 8,
+      "score_reason": "A story every injured runner has lived, with a turn they don't expect.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "chosen"
+    },
+    {
+      "id": "demo-physio-runners-2026-12-13-2",
+      "source": "quiz",
+      "title": "New shoes won't fix your knee",
+      "angle": "direct answer",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Don't buy new shoes for your knee pain yet.",
+      "hook_on_screen": "Not the shoes. Yet.",
+      "key_points": [
+        "Shoes change where the load goes, not how much your knee can take",
+        "Watch how you land and how far your knee drops in before you blame the shoe",
+        "If shoes are 2 years old or past 800 km, swap them, but that's not the plan"
+      ],
+      "cta": "Book an assessment",
+      "origin": "Quiz Q7: 'Will new shoes fix my knee pain?'",
+      "score": 7,
+      "score_reason": "Answers a question runners ask before spending money, with a practical check.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-13",
+      "status": "proposed"
+    },
+    {
+      "id": "demo-physio-runners-2026-12-13-3",
+      "source": "outlier",
+      "title": "Why your shins hurt every time you add distance",
+      "angle": "mistake",
+      "hook_formula": "Why Question",
+      "hook_spoken": "Your shins hurt every time you add distance. Here's why.",
+      "hook_on_screen": "Shins hurt when you add km?",
+      "key_points": [
+        "Adding distance and speed in the same week is the usual trigger",
+        "Your shins take load your calves can't handle yet",
+        "Change one thing per week, and train your calves twice a week"
+      ],
+      "cta": "Book an assessment",
+      "origin": "A 'why your shins hurt' Short that beat its channel 20x this week, filled with your mistake from the quiz: distance and speed in the same week.",
+      "score": 8,
+      "score_reason": "Proven form in your niche right now, aimed at the exact pain your clients name.",
+      "placeholders": [],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/1ZCpJGGkEqc",
+        "title": "Why Your Shins Hurt Every Time You Run",
+        "channel": "ZETKAY Fitness & Health",
+        "views": 1027,
+        "multiple": 20.5,
+        "published": "2026-12-06T09:00:06Z"
+      },
+      "evidence_note": "Picked over the 30.6x 'running bad for your knees' result because shin pain matches this founder's quiz mistake more closely.",
+      "date": "2026-12-13",
+      "status": "chosen"
+    }
+  ]
+}

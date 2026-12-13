@@ -1,0 +1,196 @@
+{
+  "idea_id": "demo-physio-runners-2026-12-13-1",
+  "profile": "demo-physio-runners",
+  "language": "en",
+  "target_seconds": 25,
+  "brief": {
+    "objective": "Get clients",
+    "length_range": "20-30",
+    "angle": null,
+    "domain": "running injuries"
+  },
+  "boxes": {
+    "who": "Amateur runners training for a first half or full marathon",
+    "pain": "Shin pain that returns when they add distance",
+    "more_pain": "Weeks of rest, then the pain is back on day one",
+    "others_get_wrong": "Treat where it hurts instead of how you run",
+    "why_you": "Physio since 2016, 6 marathons finished",
+    "proof": "The runner who rested 6 weeks and felt it again at km 3",
+    "what_you_do": "Treadmill gait analysis and a return-to-run strength plan",
+    "feeling": null,
+    "action": "Book an assessment"
+  },
+  "hooks": [
+    {
+      "formula": "Negative Command",
+      "spoken": "Stop resting your shin pain away.",
+      "on_screen": "Stop RESTING it away",
+      "score": 52.2
+    },
+    {
+      "formula": "Story Open",
+      "spoken": "She rested 6 weeks. The pain came back at km 3.",
+      "on_screen": "6 weeks rest. Pain at km 3.",
+      "score": 50.6
+    },
+    {
+      "formula": "Contrarian Flip",
+      "spoken": "Rest isn't fixing your shin pain. It's hiding it.",
+      "on_screen": "Rest hides it",
+      "score": 37.8
+    }
+  ],
+  "chosen_hook": 0,
+  "ab_test": {
+    "hook_a": 0,
+    "hook_b": 1,
+    "learn_if_a": "A direct 'stop' command beats a story for injured runners.",
+    "learn_if_b": "A specific story (6 weeks, km 3) beats a command.",
+    "hold_constant": [
+      "cover",
+      "everything after the hook",
+      "caption",
+      "length",
+      "posting time"
+    ],
+    "decide_by": "3-second retention after ~1,000 views each"
+  },
+  "cta": "Book an assessment",
+  "cta_reason": "First session, I watch you run on a treadmill.",
+  "placeholders": [],
+  "checks": {
+    "hook_score": 52.2,
+    "beat_flags": [],
+    "human_score": 60.5
+  },
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0.0,
+      "end": 2.18,
+      "spoken": "Stop resting your shin pain away.",
+      "on_screen": "Stop RESTING it away",
+      "shot": "Walks into frame in running kit, hand up 'stop' at frame 0",
+      "emphasis": "RESTING"
+    },
+    {
+      "section": "stake",
+      "start": 2.18,
+      "end": 5.45,
+      "spoken": "She rested 6 weeks. Pain back at km 3.",
+      "on_screen": "6 weeks off → km 3",
+      "shot": "Sits on the bench, taps shin",
+      "emphasis": "3"
+    },
+    {
+      "section": "stake",
+      "start": 5.45,
+      "end": 8.36,
+      "spoken": "Rest takes the pain away. Not the weakness.",
+      "on_screen": "Pain gone ≠ fixed",
+      "shot": "Shrugs, palm open",
+      "emphasis": "fixed"
+    },
+    {
+      "section": "body",
+      "start": 8.36,
+      "end": 11.27,
+      "spoken": "Her shins weren't the problem. Her calves were.",
+      "on_screen": "Calves, not shins",
+      "shot": "Points at calf",
+      "emphasis": "Calves"
+    },
+    {
+      "section": "body",
+      "start": 11.27,
+      "end": 13.82,
+      "spoken": "So: calf strength 2 times a week.",
+      "on_screen": "Calves × 2 / week",
+      "shot": "Does 2 calf raises off a step",
+      "emphasis": "2"
+    },
+    {
+      "section": "body",
+      "start": 13.82,
+      "end": 16.73,
+      "spoken": "Then distance back, 1 small step a week.",
+      "on_screen": "+1 small step / week",
+      "shot": "Holds up 1 finger",
+      "emphasis": "step"
+    },
+    {
+      "section": "payoff",
+      "start": 16.73,
+      "end": 18.91,
+      "spoken": "That's the fix: load, not rest.",
+      "on_screen": "Load > rest",
+      "shot": "Stands, leans into camera",
+      "emphasis": "Load"
+    },
+    {
+      "section": "cta",
+      "start": 18.91,
+      "end": 22.18,
+      "spoken": "First session, I watch you run on a treadmill.",
+      "on_screen": "Treadmill, session 1",
+      "shot": "Treadmill behind, presses start",
+      "emphasis": "Treadmill"
+    },
+    {
+      "section": "cta",
+      "start": 22.18,
+      "end": 23.27,
+      "spoken": "Book an assessment.",
+      "on_screen": "Book an assessment",
+      "shot": "Nods at camera",
+      "emphasis": "assessment"
+    },
+    {
+      "section": "loop",
+      "start": 23.27,
+      "end": 24.72,
+      "spoken": "Stop resting. Start loading.",
+      "on_screen": "Start LOADING",
+      "shot": "Hand up again, then thumbs up",
+      "emphasis": "LOADING"
+    }
+  ],
+  "estimated_seconds": 24.7,
+  "teleprompter": "Stop resting your shin pain away.\nShe rested 6 weeks. Pain back at km 3.\nRest takes the pain away. Not the weakness.\nHer shins weren't the problem. Her calves were.\nSo: calf strength 2 times a week.\nThen distance back, 1 small step a week.\nThat's the fix: load, not rest.\nFirst session, I watch you run on a treadmill.\nBook an assessment.\nStop resting. Start loading.",
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "Clinic, treadmill corner",
+      "frame": "Full body, running kit",
+      "covers_beats": [
+        0,
+        7,
+        9
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "Clinic bench",
+      "frame": "Medium, sitting",
+      "covers_beats": [
+        1,
+        2,
+        3,
+        6,
+        8
+      ],
+      "essential": true
+    },
+    {
+      "n": 3,
+      "setup": "Clinic step",
+      "frame": "Side angle, calf raises",
+      "covers_beats": [
+        4,
+        5
+      ],
+      "essential": false
+    }
+  ]
+}

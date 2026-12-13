@@ -1,0 +1,338 @@
+{
+  ".mcp.json": {
+    "mtime": 1796914068.4784772,
+    "seen": 1797070608.395179,
+    "ast_hash": "20efea41cc811cfb0656957f5d200de6",
+    "semantic_hash": "20efea41cc811cfb0656957f5d200de6"
+  },
+  "hackathon/frontend/eslint.config.js": {
+    "mtime": 1796720596.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "3aa4b57d7f08181d86bde52a4dcb7f22",
+    "semantic_hash": "3aa4b57d7f08181d86bde52a4dcb7f22"
+  },
+  "hackathon/frontend/package.json": {
+    "mtime": 1796722382.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "eae974d757bdbdea1968e6be01b8dc97",
+    "semantic_hash": "eae974d757bdbdea1968e6be01b8dc97"
+  },
+  "hackathon/frontend/src/App.css": {
+    "mtime": 1796846022.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "4a878e7e092beb580e7caf8884d3e581",
+    "semantic_hash": "4a878e7e092beb580e7caf8884d3e581"
+  },
+  "hackathon/frontend/src/App.jsx": {
+    "mtime": 1796988406.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "f8b4265d672b433e0597616d0437e864",
+    "semantic_hash": "f8b4265d672b433e0597616d0437e864"
+  },
+  "hackathon/frontend/src/components/Footer.jsx": {
+    "mtime": 1796720980.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "hackathon/frontend/src/components/Navbar.css": {
+    "mtime": 1796981468.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "2cd15421d02688fc318e6de7a4f3a01a",
+    "semantic_hash": "2cd15421d02688fc318e6de7a4f3a01a"
+  },
+  "hackathon/frontend/src/components/Navbar.jsx": {
+    "mtime": 1796988328.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "7c2df5af3516581c5c971ad6fcc4c8c8",
+    "semantic_hash": "7c2df5af3516581c5c971ad6fcc4c8c8"
+  },
+  "hackathon/frontend/src/index.css": {
+    "mtime": 1796731096.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "365047a4c5d7b25040bfaaace706e2cb",
+    "semantic_hash": "365047a4c5d7b25040bfaaace706e2cb"
+  },
+  "hackathon/frontend/src/main.jsx": {
+    "mtime": 1796721972.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "7659180e125ef2ae58796d5eda861912",
+    "semantic_hash": "7659180e125ef2ae58796d5eda861912"
+  },
+  "hackathon/frontend/src/pages/Dashboard.jsx": {
+    "mtime": 1796844310.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "c5c5aab49efbf450915e924f4da42db3",
+    "semantic_hash": "c5c5aab49efbf450915e924f4da42db3"
+  },
+  "hackathon/frontend/src/pages/Home.css": {
+    "mtime": 1796987432.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "901d6a942d15214cb0567ae9918eec66",
+    "semantic_hash": "901d6a942d15214cb0567ae9918eec66"
+  },
+  "hackathon/frontend/src/pages/Home.jsx": {
+    "mtime": 1796990582.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "c64d6fd33c8a09fc38e653dd81173747",
+    "semantic_hash": "c64d6fd33c8a09fc38e653dd81173747"
+  },
+  "hackathon/frontend/src/pages/Intro.css": {
+    "mtime": 1796983094.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "7ee5920589e94e46a2a9f04eb352a9f8",
+    "semantic_hash": "7ee5920589e94e46a2a9f04eb352a9f8"
+  },
+  "hackathon/frontend/src/pages/Intro.jsx": {
+    "mtime": 1796982904.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "a9ddee465b31116051e64f49e719a33b",
+    "semantic_hash": "a9ddee465b31116051e64f49e719a33b"
+  },
+  "hackathon/frontend/src/pages/Login.css": {
+    "mtime": 1796845684.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "5690260f437464bc53b8f9cf9db78c43",
+    "semantic_hash": "5690260f437464bc53b8f9cf9db78c43"
+  },
+  "hackathon/frontend/src/pages/Login.jsx": {
+    "mtime": 1796846308.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "548b7a03f5de19c15edef79666a7b250",
+    "semantic_hash": "548b7a03f5de19c15edef79666a7b250"
+  },
+  "hackathon/frontend/src/pages/Prices.css": {
+    "mtime": 1796984532.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "05dbe2b5f04b6d9b241e045a2a93f94c",
+    "semantic_hash": "05dbe2b5f04b6d9b241e045a2a93f94c"
+  },
+  "hackathon/frontend/src/pages/Prices.jsx": {
+    "mtime": 1796984524.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "4ca3fde08ae237bbcd1e285619f78124",
+    "semantic_hash": "4ca3fde08ae237bbcd1e285619f78124"
+  },
+  "hackathon/frontend/src/pages/Product.css": {
+    "mtime": 1796982234.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "1d86bf9834b377190c31ec874752e67f",
+    "semantic_hash": "1d86bf9834b377190c31ec874752e67f"
+  },
+  "hackathon/frontend/src/pages/Product.jsx": {
+    "mtime": 1796988150.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "2f233c28e9915a3c6a051fcdae04ff1f",
+    "semantic_hash": "2f233c28e9915a3c6a051fcdae04ff1f"
+  },
+  "hackathon/frontend/src/pages/Upload.css": {
+    "mtime": 1796994454.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "f1019b8d22807646712d16889d184b68",
+    "semantic_hash": "f1019b8d22807646712d16889d184b68"
+  },
+  "hackathon/frontend/src/pages/Upload.jsx": {
+    "mtime": 1796994430.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "6095307d8d0bac933c79668ee3268363",
+    "semantic_hash": "6095307d8d0bac933c79668ee3268363"
+  },
+  "hackathon/frontend/src/utils/studioAccess.js": {
+    "mtime": 1796988026.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "c63d994b55b0bc8e73c8acdd51faf03a",
+    "semantic_hash": "c63d994b55b0bc8e73c8acdd51faf03a"
+  },
+  "hackathon/frontend/vite.config.js": {
+    "mtime": 1796720454.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "5d54447744c19ccd28638a5c668d15ea",
+    "semantic_hash": "5d54447744c19ccd28638a5c668d15ea"
+  },
+  "hackathon/package.json": {
+    "mtime": 1796721042.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "737e54913b2501bdee5c949552863af5",
+    "semantic_hash": "737e54913b2501bdee5c949552863af5"
+  },
+  "skills-lock.json": {
+    "mtime": 1797063210.868293,
+    "seen": 1797070608.395179,
+    "ast_hash": "18e7b9eaa21dbd4eab064086300a667d",
+    "semantic_hash": "18e7b9eaa21dbd4eab064086300a667d"
+  },
+  ".claude/skills/fan-out-user-simulation/SKILL.md": {
+    "mtime": 1797004064.7042372,
+    "seen": 1797070608.395179,
+    "ast_hash": "0899882eed4af37078d167fabe3005d6",
+    "semantic_hash": "0899882eed4af37078d167fabe3005d6"
+  },
+  ".claude/skills/find-skills/SKILL.md": {
+    "mtime": 1796914143.2324958,
+    "seen": 1797070608.395179,
+    "ast_hash": "62b297abdee9aea84c577ab2e04e1974",
+    "semantic_hash": "62b297abdee9aea84c577ab2e04e1974"
+  },
+  ".claude/skills/karpathy-guidelines/SKILL.md": {
+    "mtime": 1797063208.2973976,
+    "seen": 1797070608.395179,
+    "ast_hash": "64e25dc51a9f7b2e19135e1ab1be26ca",
+    "semantic_hash": "64e25dc51a9f7b2e19135e1ab1be26ca"
+  },
+  "hackathon/frontend/README.md": {
+    "mtime": 1796720596.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "a28dc4cb878325f3e9e5649f3e1469ac",
+    "semantic_hash": "a28dc4cb878325f3e9e5649f3e1469ac"
+  },
+  "hackathon/frontend/index.html": {
+    "mtime": 1796720596.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "89150e536c4a99f73625f46f41f0f437",
+    "semantic_hash": "89150e536c4a99f73625f46f41f0f437"
+  },
+  "plan/baza-de-date.md": {
+    "mtime": 1797011315.668387,
+    "seen": 1797070608.395179,
+    "ast_hash": "83a67b91692b50c8607fec164ea4f304",
+    "semantic_hash": "83a67b91692b50c8607fec164ea4f304"
+  },
+  "plan/cost-per-clip.md": {
+    "mtime": 1797011398.191255,
+    "seen": 1797070608.395179,
+    "ast_hash": "aa09463785c1fb70050e8b6a30a7a14d",
+    "semantic_hash": "aa09463785c1fb70050e8b6a30a7a14d"
+  },
+  "plan/editare-video-si-costuri.md": {
+    "mtime": 1797003048.2243683,
+    "seen": 1797070608.395179,
+    "ast_hash": "783a55709209cba4a0a0a01444b94e2c",
+    "semantic_hash": "783a55709209cba4a0a0a01444b94e2c"
+  },
+  "plan/functii-12h-24h.md": {
+    "mtime": 1797011195.5728905,
+    "seen": 1797070608.395179,
+    "ast_hash": "09fedcec432960ea7c87016b16a379ff",
+    "semantic_hash": "09fedcec432960ea7c87016b16a379ff"
+  },
+  "plan/oferta-si-preturi.md": {
+    "mtime": 1797011398.1902537,
+    "seen": 1797070608.395179,
+    "ast_hash": "0464e8e9dd19e876082b77437ff086a9",
+    "semantic_hash": "0464e8e9dd19e876082b77437ff086a9"
+  },
+  "plan/research-salvari-instagram.md": {
+    "mtime": 1797003038.2081413,
+    "seen": 1797070608.395179,
+    "ast_hash": "e0106472fcc4d27e1a788d1a48671044",
+    "semantic_hash": "e0106472fcc4d27e1a788d1a48671044"
+  },
+  "simulations/raw/A-servicii-profesionale.md": {
+    "mtime": 1797004113.4343386,
+    "seen": 1797070608.395179,
+    "ast_hash": "2e7d5f8a1a8eefeab66ac394583fab2e",
+    "semantic_hash": "2e7d5f8a1a8eefeab66ac394583fab2e"
+  },
+  "simulations/raw/B-sanatate-wellness.md": {
+    "mtime": 1797004061.389354,
+    "seen": 1797070608.395179,
+    "ast_hash": "44aa16bf36856a20eb188afe6a768f1a",
+    "semantic_hash": "44aa16bf36856a20eb188afe6a768f1a"
+  },
+  "simulations/raw/C-meserii-casa.md": {
+    "mtime": 1797004110.7600758,
+    "seen": 1797070608.395179,
+    "ast_hash": "97645be01541d4e6a683da4f0b10426e",
+    "semantic_hash": "97645be01541d4e6a683da4f0b10426e"
+  },
+  "simulations/raw/D-food-retail-beauty.md": {
+    "mtime": 1797004066.2086635,
+    "seen": 1797070608.395179,
+    "ast_hash": "3be50f7b09527eb3bc66ca098a11d68f",
+    "semantic_hash": "3be50f7b09527eb3bc66ca098a11d68f"
+  },
+  "simulations/raw/E-educatie-evenimente-b2b.md": {
+    "mtime": 1797004057.051337,
+    "seen": 1797070608.395179,
+    "ast_hash": "62d7bdfb62d6f3face825a47872f53da",
+    "semantic_hash": "62d7bdfb62d6f3face825a47872f53da"
+  },
+  "simulations/sinteza-50-clienti.md": {
+    "mtime": 1797004213.6729262,
+    "seen": 1797070608.395179,
+    "ast_hash": "f1f4a7203453b204d7d4dfe536549bcc",
+    "semantic_hash": "f1f4a7203453b204d7d4dfe536549bcc"
+  },
+  "marketing/Winning offer Worksheet.pdf": {
+    "mtime": 1796915436.124358,
+    "seen": 1797070608.395179,
+    "ast_hash": "e3e577f4cf6bc7ab57e39a379c0fb204",
+    "semantic_hash": "e3e577f4cf6bc7ab57e39a379c0fb204"
+  },
+  "marketing/agencygenesis.pdf": {
+    "mtime": 1796915432.1028495,
+    "seen": 1797070608.395179,
+    "ast_hash": "d99600eed11e5e99406de916e17d7841",
+    "semantic_hash": "d99600eed11e5e99406de916e17d7841"
+  },
+  "marketing/craftingawinningoffer.pdf": {
+    "mtime": 1796915433.4876227,
+    "seen": 1797070608.395179,
+    "ast_hash": "50390171084e9f2a940ea09f9f9203aa",
+    "semantic_hash": "50390171084e9f2a940ea09f9f9203aa"
+  },
+  "marketing/fundamentalflow.pdf": {
+    "mtime": 1796915435.5885425,
+    "seen": 1797070608.395179,
+    "ast_hash": "0dbd7c12955f429c8597b325ab0a2803",
+    "semantic_hash": "0dbd7c12955f429c8597b325ab0a2803"
+  },
+  "marketing/nichehorizons.pdf": {
+    "mtime": 1796915431.367858,
+    "seen": 1797070608.395179,
+    "ast_hash": "a7fe5fb38fa85794d5a38e8ca94ed7cf",
+    "semantic_hash": "a7fe5fb38fa85794d5a38e8ca94ed7cf"
+  },
+  "hackathon/frontend/public/favicon.svg": {
+    "mtime": 1796720454.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "7e840862161341271697daa99a40d76b",
+    "semantic_hash": "7e840862161341271697daa99a40d76b"
+  },
+  "hackathon/frontend/public/icons.svg": {
+    "mtime": 1796720454.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
+    "semantic_hash": "3b4fcfcf393eca4d264dca4a4663bc37"
+  },
+  "hackathon/frontend/src/assets/flow-logo.png": {
+    "mtime": 1796981246.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "77564996e83309e80a17546f752f5b9b",
+    "semantic_hash": "77564996e83309e80a17546f752f5b9b"
+  },
+  "hackathon/frontend/src/assets/hero.png": {
+    "mtime": 1796720454.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "aead493361b27e7510691c5d7072dfc1",
+    "semantic_hash": "aead493361b27e7510691c5d7072dfc1"
+  },
+  "hackathon/frontend/src/assets/intro_imagine_birou.png": {
+    "mtime": 1796843508.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "7d7f426731e6a0bee22365b272a95f37",
+    "semantic_hash": "7d7f426731e6a0bee22365b272a95f37"
+  },
+  "hackathon/frontend/src/assets/react.svg": {
+    "mtime": 1796720454.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": "f0402b67b6ce880f65666bb49e841696"
+  },
+  "hackathon/frontend/src/assets/vite.svg": {
+    "mtime": 1796720454.0,
+    "seen": 1797070608.395179,
+    "ast_hash": "9960a24288958394ac50e57ff638b036",
+    "semantic_hash": "9960a24288958394ac50e57ff638b036"
+  }
+}

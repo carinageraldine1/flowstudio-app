@@ -1,0 +1,46 @@
+{
+  "niche": "Contabilitate SRL România",
+  "niche_slug": "contabilitate-srl-ro",
+  "week": "2026-W50",
+  "generated_at": "2026-12-13T01:46:55.388Z",
+  "queries": [
+    "contabilitate srl",
+    "dividende srl",
+    "greseli antreprenori anaf",
+    "pfa vs srl",
+    "contabil firma mica"
+  ],
+  "window": {
+    "days": 30,
+    "min": 2
+  },
+  "quota_used": 1010,
+  "outliers": [
+    {
+      "url": "https://www.youtube.com/shorts/7JBBwpjokM8",
+      "title": "Come paga le tasse una SRL?",
+      "description": "Una SRL calcola l'utile come differenza tra ricavi e costi. Sull'utile che resta in azienda paga circa il 27,9%. Se poi distribuisce i dividendi ai soci, su quelli c'è un ulteriore 26%.",
+      "channel": "Angelo Martello",
+      "published": "2026-12-10T14:06:31Z",
+      "seconds": 37,
+      "views": 1262,
+      "channel_median": 471,
+      "channel_sample": 28,
+      "multiple": 2.7,
+      "comments": []
+    },
+    {
+      "url": "https://www.youtube.com/shorts/-0k1zgMlqao",
+      "title": "PFA sau SRL la 100.000 lei pe an: cine rămâne cu mai mulți bani? Calcul Andrei vs Mihai (2026)",
+      "description": "Andrei are PFA, Mihai are SRL și amândoi câștigă 100.000 de lei pe an. Aici SRL-ul începe să câștige.\n\nAndrei, cu PFA, a depășit pragul de 97.200 de lei, ceea ce înseamnă că plătește o pensie (CAS) de 24.300 de lei. La asta adaugă sănătate (CASS) de 10.000 de lei și impozit de aproximativ 6.570 de lei. La final rămâne cu aproximativ 59.000 de lei.\n\nMihai are un SRL micro cu impozit de 1%. Pentru 1% îi trebuie un angajat, așa că s-a angajat pe sine. Banii de pe salariu i se întorc, iar restul îi ",
+      "channel": "Cristi Bărcan",
+      "published": "2026-11-27T17:28:36Z",
+      "seconds": 57,
+      "views": 1099,
+      "channel_median": 459,
+      "channel_sample": 39,
+      "multiple": 2.4,
+      "comments": []
+    }
+  ]
+}

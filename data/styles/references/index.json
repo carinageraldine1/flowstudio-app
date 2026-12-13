@@ -1,0 +1,62 @@
+[
+  {
+    "name": "yt-bUr6r1jrlNg",
+    "source": "https://www.youtube.com/shorts/bUr6r1jrlNg",
+    "length_s": 32.9,
+    "median_shot_s": 2.6,
+    "cuts_per_second": 0.36,
+    "words_per_second": 3.88,
+    "first_3s_said": "How to edit a video with Claude? It's stupidly easy. Only 7",
+    "takeaways": [
+      "Warm cream paper canvas, ONE accent (burnt orange); face in a rounded card in the lower half, graphic in the top half (card-top) for most beats",
+      "Every step is shown literally: the app window, the prompt being typed, an upload bar counting to 89%, a 40% progress ring",
+      "Mixed type: bold sans headline + italic serif accent word in the accent colour ('easy.', 'upload', 'reference.')",
+      "Graphic-only beats with a single centred caption word between face cards; strikethrough turn ('Hours of editing' -> 'Not anymore.')",
+      "CTA on the face, full frame: 'Comment VIDEO' keyword pill + a fake comment box typing it"
+    ]
+  },
+  {
+    "name": "yt-bH9jjQL9DB0",
+    "source": "https://www.youtube.com/shorts/bH9jjQL9DB0",
+    "length_s": 35.9,
+    "median_shot_s": 2.33,
+    "cuts_per_second": 0.33,
+    "words_per_second": 4.38,
+    "first_3s_said": "You can now give ChatGBT a job and just walk away. OpenAI just rolled",
+    "takeaways": [
+      "Real product footage and screenshots on top (glowing blue border), face in a rounded card below; full-frame phone mockups on a blue gradient for the demo",
+      "1-2 word captions, bold white, the key word in italic accent blue",
+      "Hook: title card with the claim + marker highlight ('Its Own Computer') over a real screenshot, face already talking under it",
+      "Ends on a full-frame face close-up with the CTA ('links in the Pin Comment')"
+    ]
+  },
+  {
+    "name": "yt-MTVpRn8nCP4",
+    "source": "https://www.youtube.com/shorts/MTVpRn8nCP4",
+    "length_s": 33.1,
+    "median_shot_s": 2.12,
+    "cuts_per_second": 0.42,
+    "words_per_second": 4.71,
+    "first_3s_said": "most valuable way that I've found to eliminate limiting beliefs is",
+    "takeaways": [
+      "Black canvas, one rounded 4:5 card in the centre that swaps between face and cutaways; a persistent topic label at the top ('LIMITING BELIEFS', white box, uppercase)",
+      "1-2 word captions inside the bottom of the card; mixed weight (bold sans + light serif) for the key phrase",
+      "A 3-row stacked list (Habits / Beliefs / Identity) as one beat",
+      "Uses film clips for cutaways: we take the framing only, never film/TV footage (rules.md)"
+    ]
+  },
+  {
+    "name": "yt-aIflIQMacV4",
+    "source": "https://www.youtube.com/shorts/aIflIQMacV4",
+    "length_s": 13.2,
+    "median_shot_s": 1.04,
+    "cuts_per_second": 0.53,
+    "words_per_second": 4.24,
+    "first_3s_said": "Just because something is quote -unquote saturate doesn't actually mean that it's not",
+    "takeaways": [
+      "Very fast: median shot 1.0 s, 13 s total; full-frame face close-up, tiny single-word caption",
+      "Full-screen plain white cards with one serif phrase ('\"Peak oil\"', 'go down.') cut in on the word",
+      "One quick full-frame cutaway on the punchline word"
+    ]
+  }
+]

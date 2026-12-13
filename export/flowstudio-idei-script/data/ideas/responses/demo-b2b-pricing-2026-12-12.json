@@ -1,0 +1,78 @@
+{
+  "profile": "demo-b2b-pricing",
+  "date": "2026-12-12",
+  "ideas": [
+    {
+      "id": "demo-b2b-pricing-2026-12-12-1",
+      "source": "quiz",
+      "title": "The agency that raised prices on its 3 biggest clients",
+      "angle": "story",
+      "hook_formula": "Someone Else's Result",
+      "hook_spoken": "An agency raised prices on its 3 biggest clients. 1 left.",
+      "hook_on_screen": "3 clients. New prices. 1 left.",
+      "key_points": [
+        "Their rate hadn't moved in 4 years, so they stopped quoting hours and offered fixed packages.",
+        "2 of the 3 said yes on the first call.",
+        "The one who left gave the team its hours back for better-paid work. Losing a client isn't always losing."
+      ],
+      "cta": "Book a call",
+      "origin": "Your most frequent client question (Q7): \"Won't we lose clients if we raise our prices?\", answered with your design agency story (Q11)",
+      "score": 9,
+      "score_reason": "It starts with the exact loss your clients fear, then shows it wasn't a disaster, so they stay to hear why.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null
+    },
+    {
+      "id": "demo-b2b-pricing-2026-12-12-2",
+      "source": "quiz",
+      "title": "Stop discounting the moment a client hesitates",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop giving a discount the second a client hesitates.",
+      "hook_on_screen": "Stop discounting on hesitation",
+      "key_points": [
+        "Hesitation is often not about price. It's timing, scope or trust.",
+        "Ask before you discount: \"What's making you hesitate?\"",
+        "If it really is budget, cut the scope, not the price."
+      ],
+      "cta": "Book a call",
+      "origin": "The mistake you see clients make over and over (Q10): discounting before asking why the client hesitates",
+      "score": 8,
+      "score_reason": "Every founder who sells recognises the habit instantly, and the fix is one sentence they can use on their next call.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null
+    },
+    {
+      "id": "demo-b2b-pricing-2026-12-12-3",
+      "source": "outlier",
+      "title": "\"A big client pushed back last time we raised prices\"",
+      "angle": "objection",
+      "hook_formula": "The Objection",
+      "hook_spoken": "\"We tried raising prices once. Our biggest client pushed back.\"",
+      "hook_on_screen": "Your biggest client pushed back?",
+      "key_points": [
+        "One pushback is one client, not your whole market.",
+        "Don't start with the client most likely to push back. Start with {the clients you'd raise first}.",
+        "Offer a fixed package instead of a higher hourly rate: the conversation is about the outcome, not the hours."
+      ],
+      "cta": "Book a call",
+      "origin": "This week's YouTube outlier in pricing for service firms (22x its channel's median), applied to your clients' hesitation (Q8): \"We tried raising prices once and a big client pushed back.\"",
+      "score": 8,
+      "score_reason": "It quotes a sentence your clients have actually said, and the same form pulled 22x the usual views this week.",
+      "placeholders": [
+        "{the clients you'd raise first}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/zSUE3caNc_k",
+        "title": "Si subo el precio a mis clientes, se me van. ¿Cómo lo hago?",
+        "channel": "Tomás Sala | Captación e IA para asesorías",
+        "views": 1253,
+        "multiple": 22,
+        "published": "2026-12-07"
+      },
+      "evidence_note": "Form only (quoted objection, then an ordered plan of who to raise first); the video is in Spanish and none of its wording is used."
+    }
+  ]
+}

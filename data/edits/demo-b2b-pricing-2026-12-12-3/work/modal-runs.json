@@ -1,0 +1,360 @@
+[
+  {
+    "stage": "prep",
+    "seconds": 13.8,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "ffmpeg -y -i /repo/data/edits/demo-b2b-pricing-2026-12-12-3/input/footage/Teleprompter-2026-12-12_20-05-14.mp4 -vf \"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920:740:0,fps=30,format=yuv420p\" -c:v libx264 -preset veryfast -crf 18 -g 30 -keyint_min 30 -sc_threshold 0 -c:a aac -ar 48000 -ac 2 -b:a 192k -movflags +faststart /repo/data/edits/demo-b2b-pricing-2026-12-12-3/work/take-0.mp4",
+        "code": 0,
+        "seconds": 4.7
+      },
+      {
+        "cmd": "python generator/tools/transcribe.py data/edits/demo-b2b-pricing-2026-12-12-3/work/talking-head.mp4 --language en --prompt-file data/scripts/demo-b2b-pricing-2026-12-12-3.json --out data/edits/demo-b2b-pricing-2026-12-12-3/work/transcript.json",
+        "code": 0,
+        "seconds": 7.9
+      },
+      {
+        "cmd": "python generator/tools/cutlist.py --script data/scripts/demo-b2b-pricing-2026-12-12-3.json --transcript data/edits/demo-b2b-pricing-2026-12-12-3/work/transcript.json --audio data/edits/demo-b2b-pricing-2026-12-12-3/work/talking-head.mp4 --fps 30 --out data/edits/demo-b2b-pricing-2026-12-12-3/work/cutlist.json --report",
+        "code": 0,
+        "seconds": 0.3
+      },
+      {
+        "cmd": "node motion-library/catalog.mjs --props",
+        "code": 0,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "prep",
+    "seconds": 12.2,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "ffmpeg -y -i /repo/data/edits/demo-b2b-pricing-2026-12-12-3/input/footage/Teleprompter-2026-12-12_20-05-14.mp4 -vf \"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920:740:0,fps=30,format=yuv420p\" -c:v libx264 -preset veryfast -crf 18 -g 30 -keyint_min 30 -sc_threshold 0 -c:a aac -ar 48000 -ac 2 -b:a 192k -movflags +faststart /repo/data/edits/demo-b2b-pricing-2026-12-12-3/work/take-0.mp4",
+        "code": 0,
+        "seconds": 4.2
+      },
+      {
+        "cmd": "python generator/tools/transcribe.py data/edits/demo-b2b-pricing-2026-12-12-3/work/talking-head.mp4 --language en --prompt-file data/scripts/demo-b2b-pricing-2026-12-12-3.json --out data/edits/demo-b2b-pricing-2026-12-12-3/work/transcript.json",
+        "code": 0,
+        "seconds": 6.8
+      },
+      {
+        "cmd": "python generator/tools/cutlist.py --script data/scripts/demo-b2b-pricing-2026-12-12-3.json --transcript data/edits/demo-b2b-pricing-2026-12-12-3/work/transcript.json --audio data/edits/demo-b2b-pricing-2026-12-12-3/work/talking-head.mp4 --fps 30 --min-score 0.3 --out data/edits/demo-b2b-pricing-2026-12-12-3/work/cutlist.json --report",
+        "code": 0,
+        "seconds": 0.3
+      },
+      {
+        "cmd": "node motion-library/catalog.mjs --props",
+        "code": 0,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 54.3,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 1,
+        "seconds": 9.6
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 28.8
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-b2b-pricing-2026-12-12-3 --language en",
+        "code": 1,
+        "seconds": 13.3
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 48.2,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 1,
+        "seconds": 14.1
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 1,
+        "seconds": 32.2
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-b2b-pricing-2026-12-12-3 --language en",
+        "code": 1,
+        "seconds": 0.1
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 58.9,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 0,
+        "seconds": 16.7
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 29.5
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-b2b-pricing-2026-12-12-3 --language en",
+        "code": 1,
+        "seconds": 10.5
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 1,
+        "seconds": 0.0
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 78.5,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 0,
+        "seconds": 21.6
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 39.8
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-b2b-pricing-2026-12-12-3 --language en",
+        "code": 1,
+        "seconds": 14.2
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "prep",
+    "seconds": 29.3,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "python generator/tools/face_track.py /repo/data/edits/demo-b2b-pricing-2026-12-12-3/input/footage/Teleprompter-2026-12-12_20-05-14.mp4 --crop-expr > /repo/data/edits/demo-b2b-pricing-2026-12-12-3/work/crop-0.txt",
+        "code": 0,
+        "seconds": 12.1
+      },
+      {
+        "cmd": "ffmpeg -y -i /repo/data/edits/demo-b2b-pricing-2026-12-12-3/input/footage/Teleprompter-2026-12-12_20-05-14.mp4 -vf \"scale=-2:1920,crop=1080:1920:'trunc((if(lt(t\\,1.00)\\,786.8+(-27.0)*(t-0.00)/1.00\\,if(lt(t\\,2.00)\\,759.8+(0.0)*(t-1.00)/1.00\\,if(lt(t\\,3.00)\\,759.8+(0.0)*(t-2.00)/1.00\\,if(lt(t\\,4.00)\\,759.8+(0.0)*(t-3.00)/1.00\\,if(lt(t\\,5.00)\\,759.8+(0.0)*(t-4.00)/1.00\\,if(lt(t\\,6.00)\\,759.8+(0.0)*(t-5.00)/1.00\\,if(lt(t\\,7.00)\\,759.8+(0.0)*(t-6.00)/1.00\\,if(lt(t\\,8.00)\\,759.8+(0.0)*(t-7.00)/1.00\\,if(lt(t\\,9.00)\\,759.8+(0.0)*(t-8.00)/1.00\\,if(lt(t\\,10.00)\\,759.8+(0.0)*(t-9.00)/1.00\\,if(lt(t\\,11.00)\\,759.8+(-22.2)*(t-10.00)/1.00\\,if(lt(t\\,12.00)\\,737.6+(-10.6)*(t-11.00)/1.00\\,if(lt(t\\,13.00)\\,727.0+(0.0)*(t-12.00)/1.00\\,if(lt(t\\,14.00)\\,727.0+(0.0)*(t-13.00)/1.00\\,if(lt(t\\,15.00)\\,727.0+(0.0)*(t-14.00)/1.00\\,if(lt(t\\,16.00)\\,727.0+(0.0)*(t-15.00)/1.00\\,if(lt(t\\,17.00)\\,727.0+(0.0)*(t-16.00)/1.00\\,if(lt(t\\,18.00)\\,727.0+(0.0)*(t-17.00)/1.00\\,if(lt(t\\,19.00)\\,727.0+(0.0)*(t-18.00)/1.00\\,if(lt(t\\,20.00)\\,727.0+(0.0)*(t-19.00)/1.00\\,if(lt(t\\,21.00)\\,727.0+(0.0)*(t-20.00)/1.00\\,if(lt(t\\,22.00)\\,727.0+(0.0)*(t-21.00)/1.00\\,if(lt(t\\,23.00)\\,727.0+(0.0)*(t-22.00)/1.00\\,if(lt(t\\,24.00)\\,727.0+(102.4)*(t-23.00)/1.00\\,829.4)))))))))))))))))))))))))/2)*2':0,fps=30,format=yuv420p\" -c:v libx264 -preset veryfast -crf 18 -g 30 -keyint_min 30 -sc_threshold 0 -c:a aac -ar 48000 -ac 2 -b:a 192k -movflags +faststart /repo/data/edits/demo-b2b-pricing-2026-12-12-3/work/take-0.mp4",
+        "code": 0,
+        "seconds": 3.7
+      },
+      {
+        "cmd": "python generator/tools/face_track.py data/edits/demo-b2b-pricing-2026-12-12-3/work/talking-head.mp4 --out data/edits/demo-b2b-pricing-2026-12-12-3/work/face.json",
+        "code": 0,
+        "seconds": 6.7
+      },
+      {
+        "cmd": "python generator/tools/transcribe.py data/edits/demo-b2b-pricing-2026-12-12-3/work/talking-head.mp4 --language en --prompt-file data/scripts/demo-b2b-pricing-2026-12-12-3.json --out data/edits/demo-b2b-pricing-2026-12-12-3/work/transcript.json",
+        "code": 0,
+        "seconds": 5.7
+      },
+      {
+        "cmd": "python generator/tools/cutlist.py --script data/scripts/demo-b2b-pricing-2026-12-12-3.json --transcript data/edits/demo-b2b-pricing-2026-12-12-3/work/transcript.json --audio data/edits/demo-b2b-pricing-2026-12-12-3/work/talking-head.mp4 --fps 30 --min-score 0.7 --out data/edits/demo-b2b-pricing-2026-12-12-3/work/cutlist.json --report",
+        "code": 0,
+        "seconds": 0.3
+      },
+      {
+        "cmd": "node motion-library/catalog.mjs --props",
+        "code": 0,
+        "seconds": 0.1
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 1,
+        "seconds": 0.0
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 77.4,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 0,
+        "seconds": 20.5
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 39.2
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-b2b-pricing-2026-12-12-3 --language en",
+        "code": 1,
+        "seconds": 14.7
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 78.4,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 0,
+        "seconds": 22.3
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 38.5
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-b2b-pricing-2026-12-12-3 --language en",
+        "code": 1,
+        "seconds": 14.8
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 66.3,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 0,
+        "seconds": 17.5
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 34.5
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-b2b-pricing-2026-12-12-3 --language en",
+        "code": 1,
+        "seconds": 12.0
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  },
+  {
+    "stage": "render",
+    "seconds": 74.3,
+    "cpu": 8,
+    "memory_gib": 8,
+    "steps": [
+      {
+        "cmd": "node generator/tools/build_edit.mjs data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 0,
+        "seconds": 0.2
+      },
+      {
+        "cmd": "hyperframes check --json",
+        "code": 0,
+        "seconds": 22.3
+      },
+      {
+        "cmd": "hyperframes render --quality looks -o ../output/render.mp4",
+        "code": 0,
+        "seconds": 34.3
+      },
+      {
+        "cmd": "python generator/tools/finish.py data/edits/demo-b2b-pricing-2026-12-12-3 --language en",
+        "code": 1,
+        "seconds": 13.8
+      },
+      {
+        "cmd": "python generator/tools/verify_cut.py data/edits/demo-b2b-pricing-2026-12-12-3",
+        "code": 1,
+        "seconds": 0.1
+      }
+    ]
+  }
+]

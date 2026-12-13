@@ -1,0 +1,353 @@
+{
+  "profile": "fitflow",
+  "history": [
+    {
+      "id": "fitflow-2026-12-12-mxkrtyfs-1",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: fitFlow — 8-week coaching for busy founders",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "fitflow-2026-12-12-mxkrtyfs-2",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "fitflow-2026-12-12-mxkrtyfu-1",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: fitFlow — 8-week coaching for busy founders",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "fitflow-2026-12-12-mxkrtyfu-2",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "fitflow-2026-12-12-mxkrvf8u-1",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: fitFlow — 8-week coaching for busy founders",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "fitflow-2026-12-12-mxkrvf8u-2",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "fitflow-2026-12-12-mxkrvf8x-1",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: fitFlow — 8-week coaching for busy founders",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "fitflow-2026-12-12-mxkrvf8x-2",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "fitflow-2026-12-12-mxkrwxwn-1",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: fitFlow — 8-week coaching for busy founders",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "fitflow-2026-12-12-mxkrwxwn-2",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "fitflow-2026-12-12-mxkrwxwq-1",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: fitFlow — 8-week coaching for busy founders",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "fitflow-2026-12-12-mxkrwxwq-2",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    }
+  ]
+}

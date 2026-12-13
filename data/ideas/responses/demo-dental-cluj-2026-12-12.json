@@ -1,0 +1,76 @@
+{
+  "profile": "demo-dental-cluj",
+  "date": "2026-12-12",
+  "ideas": [
+    {
+      "id": "demo-dental-cluj-2026-12-12-1",
+      "source": "quiz",
+      "title": "„O să mă doară?” — răspunsul cinstit",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "„O să mă doară?” Asta mă întreabă aproape fiecare pacient nou.",
+      "hook_on_screen": "„O să mă doară?”",
+      "key_points": [
+        "Răspunsul cinstit: depinde de tratament, așa că îți spunem dinainte ce o să simți la fiecare pas.",
+        "Ridici mâna și ne oprim. Tu controlezi ritmul, nu noi.",
+        "Dacă ți-e frică, spune-ne din prima: mergem mai încet și nu te certăm."
+      ],
+      "cta": "Scrie-mi „FRICĂ” în mesaj și îți explic cum lucrăm cu pacienții care se tem.",
+      "origin": "Întrebarea ta cea mai frecventă (Q7): „O să mă doară?”",
+      "score": 9,
+      "score_reason": "E exact propoziția din capul pacientului speriat, așa că se oprește să audă răspunsul.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null
+    },
+    {
+      "id": "demo-dental-cluj-2026-12-12-2",
+      "source": "quiz",
+      "title": "Pacientul care n-a mai fost la dentist 11 ani",
+      "angle": "story",
+      "hook_formula": "Someone Else's Result",
+      "hook_spoken": "Am avut un pacient care n-a mai intrat la dentist 11 ani.",
+      "hook_on_screen": "11 ani fără dentist",
+      "key_points": [
+        "Prima dată n-am făcut nimic. Doar am vorbit: de ce a lipsit, ce îl sperie.",
+        "A doua oară, doar o igienizare. Nimic mai mult decât era pregătit.",
+        "Acum vine singur la control, la 6 luni. Pentru că am mers în ritmul lui."
+      ],
+      "cta": "Dacă te regăsești, scrie-mi în mesaj „ÎNTÂI VORBIM”.",
+      "origin": "Povestea ta din quiz (Q11): pacientul care a lipsit 11 ani după o extracție urâtă",
+      "score": 8,
+      "score_reason": "O poveste reală cu un număr concret îl face pe cel care lipsește de ani de zile să se vadă în ea.",
+      "placeholders": [],
+      "evidence": null,
+      "evidence_note": null
+    },
+    {
+      "id": "demo-dental-cluj-2026-12-12-3",
+      "source": "outlier",
+      "title": "N-ai mai fost la dentist de ani de zile? Uite cum arată prima vizită",
+      "angle": "behind the scenes",
+      "hook_formula": "If This, Then Watch",
+      "hook_spoken": "Dacă n-ai mai fost la dentist de ani de zile, uite exact ce se întâmplă la prima vizită.",
+      "hook_on_screen": "Ani fără dentist? Uite asta",
+      "key_points": [
+        "Nu ești singurul și nu te întrebăm de ce ai lipsit. Nu te certăm.",
+        "30 de minute doar de discuție, fără instrumente în gură: ne spui ce te sperie.",
+        "Pleci cu planul și costul pe hârtie. Nu reparăm totul deodată; tu alegi cu ce începem."
+      ],
+      "cta": "Scrie-mi „PRIMA VIZITĂ” în mesaj și îți trimit cum o programezi.",
+      "origin": "Outlier YouTube din nișa ta săptămâna asta (7.7x față de media canalului), plus diferența ta din Q3: prima vizită e doar discuție",
+      "score": 8,
+      "score_reason": "Răspunde fricii de necunoscut: omul vede pas cu pas ce-l așteaptă, înainte să-și facă programare.",
+      "placeholders": [],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/f8FlmW6PaxQ",
+        "title": "RTS  Title: Haven't Been to the Dentist in 10 Years? Watch This",
+        "channel": "Premier Dental Esthetics | Dentist Arcadia",
+        "views": 1233,
+        "multiple": 7.7,
+        "published": "2026-12-07"
+      },
+      "evidence_note": "Doar forma e preluată (întrebare de situație + pașii primei vizite); textul e al tău."
+    }
+  ]
+}

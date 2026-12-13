@@ -1,0 +1,2849 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 39,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 39 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"h0\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#h0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"h0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"h1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#h1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"h1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"h2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#h2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"h2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"h3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#h3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"h3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g0\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"h4\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#h4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"h4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"h5\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#h5",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"h5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"h6\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#h6",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"h6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"g3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#g3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"g3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c0\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c4\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c5\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c5",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c6\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c6",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c7\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c7",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c7\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c8\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c8",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c8\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c9\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c9",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c9\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c10\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c10",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c10\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c11\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c11",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c11\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c12\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c12",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c12\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c13\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c13",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c13\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c14\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c14",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c14\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c15\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c15",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c15\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c16\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c16",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c16\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c17\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c17",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c17\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c18\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c18",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c18\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c19\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c19",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c19\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c20\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c20",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c20\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c21\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c21",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c21\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c22\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c22",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c22\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c23\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c23",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c23\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c24\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c24",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c24\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c25\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c25",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c25\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c26\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c26",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c26\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 9,
+    "findings": [
+      {
+        "selector": "#h0 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 182.27,
+          "y": 341,
+          "width": 715.46,
+          "height": 171.8
+        },
+        "time": 1.309,
+        "rect": {
+          "left": 182.27,
+          "top": 341,
+          "right": 897.73,
+          "bottom": 512.8,
+          "width": 715.46,
+          "height": 171.8
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "PITCHING ON CALL 1 STOP",
+        "message": "<span> \"PITCHING ON CALL 1 STOP\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.309,
+        "lastSeen": 1.309,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.309
+        ]
+      },
+      {
+        "selector": "#c1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 286.38,
+          "y": 1126,
+          "width": 507.25,
+          "height": 77
+        },
+        "time": 1.309,
+        "rect": {
+          "left": 286.38,
+          "top": 1126,
+          "right": 793.63,
+          "bottom": 1203,
+          "width": 507.25,
+          "height": 77
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "company on the",
+        "message": "<div> \"company on the\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.309,
+        "lastSeen": 1.309,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.309
+        ]
+      },
+      {
+        "selector": "#c16 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 296.75,
+          "y": 1126,
+          "width": 486.5,
+          "height": 77
+        },
+        "time": 11.784,
+        "rect": {
+          "left": 296.75,
+          "top": 1126,
+          "right": 783.25,
+          "bottom": 1203,
+          "width": 486.5,
+          "height": 77
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Buy what date?",
+        "message": "<div> \"Buy what date?\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.784,
+        "lastSeen": 11.784,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.784
+        ]
+      },
+      {
+        "selector": "#g3 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 173.81,
+          "y": 867.62,
+          "width": 732.38,
+          "height": 143.19
+        },
+        "time": 19.639,
+        "rect": {
+          "left": 173.81,
+          "top": 867.62,
+          "right": 906.19,
+          "bottom": 1010.81,
+          "width": 732.38,
+          "height": 143.19
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Want help with your first calls?",
+        "message": "<div> \"Want help with your first calls?\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.639,
+        "lastSeen": 19.639,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.639
+        ]
+      },
+      {
+        "selector": "#c24 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 271,
+          "y": 1126,
+          "width": 538,
+          "height": 77
+        },
+        "time": 22.258,
+        "rect": {
+          "left": 271,
+          "top": 1126,
+          "right": 809,
+          "bottom": 1203,
+          "width": 538,
+          "height": 77
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Because the first",
+        "message": "<div> \"Because the first\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.258,
+        "lastSeen": 22.258,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.258
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 3.818,
+        "selector": "#c4 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 252.72,
+          "top": 1126,
+          "right": 827.27,
+          "bottom": 1203,
+          "width": 574.55,
+          "height": 77
+        },
+        "containerSelector": "#c5 > div:nth-of-type(1)",
+        "text": "Founders who sell",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 252.72,
+          "y": 1126,
+          "width": 574.55,
+          "height": 77
+        },
+        "firstSeen": 3.818,
+        "lastSeen": 3.818,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.818
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 4.345,
+        "selector": "#c5 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 340.13,
+          "top": 1126,
+          "right": 739.88,
+          "bottom": 1203,
+          "width": 399.75,
+          "height": 77
+        },
+        "containerSelector": "#c6 > div:nth-of-type(1)",
+        "text": "a loan spend",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 340.13,
+          "y": 1126,
+          "width": 399.75,
+          "height": 77
+        },
+        "firstSeen": 4.345,
+        "lastSeen": 4.345,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.345
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 4.871,
+        "selector": "#c6 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 390.19,
+          "top": 1126,
+          "right": 689.81,
+          "bottom": 1203,
+          "width": 299.62,
+          "height": 77
+        },
+        "containerSelector": "#c7 > div:nth-of-type(1)",
+        "text": "it on their",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 390.19,
+          "y": 1126,
+          "width": 299.62,
+          "height": 77
+        },
+        "firstSeen": 4.871,
+        "lastSeen": 4.871,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.871
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 8.031,
+        "selector": "#c9 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 272.69,
+          "top": 1126,
+          "right": 807.31,
+          "bottom": 1203,
+          "width": 534.62,
+          "height": 77
+        },
+        "containerSelector": "#c10 > div:nth-of-type(1)",
+        "text": "says thanks, and",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 272.69,
+          "y": 1126,
+          "width": 534.62,
+          "height": 77
+        },
+        "firstSeen": 8.031,
+        "lastSeen": 8.031,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.031
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 10.796,
+        "selector": "#c14 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 299.61,
+          "top": 1126,
+          "right": 780.39,
+          "bottom": 1203,
+          "width": 480.78,
+          "height": 77
+        },
+        "containerSelector": "#c15 > div:nth-of-type(1)",
+        "text": "Who else signs",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 299.61,
+          "y": 1126,
+          "width": 480.78,
+          "height": 77
+        },
+        "firstSeen": 10.796,
+        "lastSeen": 10.796,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.796
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 14.088,
+        "selector": "#c19 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 282.09,
+          "top": 1126,
+          "right": 797.91,
+          "bottom": 1203,
+          "width": 515.82,
+          "height": 77
+        },
+        "containerSelector": "#c20 > div:nth-of-type(1)",
+        "text": "Before you hang",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 282.09,
+          "y": 1126,
+          "width": 515.82,
+          "height": 77
+        },
+        "firstSeen": 14.088,
+        "lastSeen": 14.088,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.088
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 15.009,
+        "selector": "#c20 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 326.48,
+          "top": 1126,
+          "right": 753.52,
+          "bottom": 1203,
+          "width": 427.04,
+          "height": 77
+        },
+        "containerSelector": "#c21 > div:nth-of-type(1)",
+        "text": "up, book step",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 326.48,
+          "y": 1126,
+          "width": 427.04,
+          "height": 77
+        },
+        "firstSeen": 15.009,
+        "lastSeen": 15.009,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.009
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 22.514,
+        "selector": "#c24 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 271,
+          "top": 1126,
+          "right": 809,
+          "bottom": 1203,
+          "width": 538,
+          "height": 77
+        },
+        "containerSelector": "#c25 > div:nth-of-type(1)",
+        "text": "Because the first",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 271,
+          "y": 1126,
+          "width": 538,
+          "height": 77
+        },
+        "firstSeen": 22.514,
+        "lastSeen": 22.514,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.514
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 23.172,
+        "selector": "#c25 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 314.23,
+          "top": 1126,
+          "right": 765.77,
+          "bottom": 1203,
+          "width": 451.54,
+          "height": 77
+        },
+        "containerSelector": "#c26 > div:nth-of-type(1)",
+        "text": "call was never",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 314.23,
+          "y": 1126,
+          "width": 451.54,
+          "height": 77
+        },
+        "firstSeen": 23.172,
+        "lastSeen": 23.172,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.172
+        ]
+      }
+    ],
+    "duration": 23.567,
+    "samples": [
+      1.309,
+      3.928,
+      6.546,
+      9.165,
+      11.784,
+      14.402,
+      17.021,
+      19.639,
+      22.258,
+      23.534
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 14,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 15,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.309,
+      6.546,
+      11.784,
+      17.021,
+      22.258
+    ],
+    "checked": 10,
+    "passed": 10
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 22,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Stop pitching your\" (3 words) is on screen 0.83 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Stop pitching your",
+        "selector": "#c0 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 249.34,
+          "y": 1126,
+          "width": 581.32,
+          "height": 77
+        },
+        "time": 0.07,
+        "words": 3,
+        "seconds": 0.834,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 0,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.125,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 0.249,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 0.374,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 0.499,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 0.623,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 0.748,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 0.873,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 0.998,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.122,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.247,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"company on the\" (3 words) is on screen 0.74 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "company on the",
+        "selector": "#c1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 286.38,
+          "y": 1126,
+          "width": 507.25,
+          "height": 77
+        },
+        "time": 0.834,
+        "words": 3,
+        "seconds": 0.74,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 0.499,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.623,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.748,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.873,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 0.998,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 1.122,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 1.247,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 1.372,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 1.496,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 1.621,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.746,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.87,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Do this instead.\" (3 words) is on screen 0.73 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Do this instead.",
+        "selector": "#c3 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 293.3,
+          "y": 1126,
+          "width": 493.40000000000003,
+          "height": 77
+        },
+        "time": 2.174,
+        "words": 3,
+        "seconds": 0.733,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 1.87,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 2.369,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 2.494,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 2.619,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 2.743,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 2.868,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 2.993,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.117,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.242,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Do this instead\" (3 words) is on screen 0.80 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Do this instead",
+        "selector": "#h1 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 268.15,
+          "y": 342.93,
+          "width": 543.6800000000001,
+          "height": 91.32
+        },
+        "time": 2.205,
+        "words": 3,
+        "seconds": 0.795,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 1.87,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": 0.95,
+            "heightPx": 91
+          },
+          {
+            "time": 2.369,
+            "opacity": 1,
+            "heightPx": 93
+          },
+          {
+            "time": 2.494,
+            "opacity": 1,
+            "heightPx": 92
+          },
+          {
+            "time": 2.619,
+            "opacity": 1,
+            "heightPx": 92
+          },
+          {
+            "time": 2.743,
+            "opacity": 1,
+            "heightPx": 92
+          },
+          {
+            "time": 2.868,
+            "opacity": 1,
+            "heightPx": 92
+          },
+          {
+            "time": 2.993,
+            "opacity": 1,
+            "heightPx": 92
+          },
+          {
+            "time": 3.117,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.242,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.367,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Founders who sell\" (3 words) is on screen 0.77 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Founders who sell",
+        "selector": "#c4 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 252.72,
+          "y": 1126,
+          "width": 574.55,
+          "height": 77
+        },
+        "time": 3.101,
+        "words": 3,
+        "seconds": 0.771,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 2.743,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.868,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.993,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.117,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 3.242,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 3.367,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 3.491,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 3.616,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 3.741,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 3.865,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 3.99,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.115,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.24,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"a loan spend\" (3 words) is on screen 0.60 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "a loan spend",
+        "selector": "#c5 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 340.13,
+          "y": 1126,
+          "width": 399.75,
+          "height": 77
+        },
+        "time": 3.803,
+        "words": 3,
+        "seconds": 0.6,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 3.491,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.616,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.741,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.865,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 3.99,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 4.115,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 4.24,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 4.364,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 4.489,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.614,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.738,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"it on their\" (3 words) is on screen 0.56 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "it on their",
+        "selector": "#c6 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 390.19,
+          "y": 1126,
+          "width": 299.61999999999995,
+          "height": 77
+        },
+        "time": 4.341,
+        "words": 3,
+        "seconds": 0.561,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 3.99,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.115,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.24,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.364,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 4.489,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 4.614,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 4.738,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 4.863,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 4.988,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.112,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.237,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"The client nods,\" (3 words) is on screen 0.94 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "The client nods,",
+        "selector": "#c8 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 285.69,
+          "y": 1126,
+          "width": 508.61999999999995,
+          "height": 77
+        },
+        "time": 5.502,
+        "words": 3,
+        "seconds": 0.936,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 5.237,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.362,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.486,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.611,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 5.736,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 5.861,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 5.985,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 6.11,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 6.235,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 6.359,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 6.484,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.609,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.733,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Ask how they\" (3 words) is on screen 0.60 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Ask how they",
+        "selector": "#c12 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 326.08,
+          "y": 1126,
+          "width": 427.83,
+          "height": 77
+        },
+        "time": 9.235,
+        "words": 3,
+        "seconds": 0.601,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 8.978,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.103,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.227,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.352,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 9.477,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 9.601,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 9.726,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 9.851,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.975,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.1,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"Everyone in the loop\" at 21 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Everyone in the loop",
+        "selector": "div.mg-row > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 158,
+          "y": 788.95,
+          "width": 203,
+          "height": 25
+        },
+        "time": 9.477,
+        "times": [
+          9.477,
+          16.709
+        ],
+        "fontPx": 21,
+        "floorPx": 28,
+        "seconds": 0.623,
+        "elements": [
+          {
+            "selector": "div.mg-row > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Everyone in the loop",
+            "fontPx": 21,
+            "time": 9.477,
+            "seconds": 0.623
+          },
+          {
+            "selector": "div.mg-mono.mg-muted",
+            "text": "— THE PART EVERYONE SKIPS",
+            "fontPx": 26,
+            "time": 16.709,
+            "seconds": 2.494
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"buy.\" (1 word) is on screen 0.26 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "buy.",
+        "selector": "#c13 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 469.36,
+          "y": 1126,
+          "width": 141.26999999999998,
+          "height": 77
+        },
+        "time": 9.773,
+        "words": 1,
+        "seconds": 0.265,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 9.477,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.601,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.726,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.851,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 9.975,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 10.1,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.225,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.35,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Who else signs\" (3 words) is on screen 0.70 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Who else signs",
+        "selector": "#c14 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 299.61,
+          "y": 1126,
+          "width": 480.78,
+          "height": 77
+        },
+        "time": 10.1,
+        "words": 3,
+        "seconds": 0.702,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 9.726,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.851,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.975,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.1,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 10.225,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 10.35,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 10.474,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 10.599,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 10.724,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 10.848,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.973,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.098,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"off?\" (1 word) is on screen 0.37 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "off?",
+        "selector": "#c15 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 476.8,
+          "y": 1126,
+          "width": 126.39000000000004,
+          "height": 77
+        },
+        "time": 10.74,
+        "words": 1,
+        "seconds": 0.366,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 10.474,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.599,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.724,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.848,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 10.973,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 11.098,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 11.222,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.347,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.472,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Buy what date?\" (3 words) is on screen 0.73 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Buy what date?",
+        "selector": "#c16 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 296.75,
+          "y": 1126,
+          "width": 486.5,
+          "height": 77
+        },
+        "time": 11.168,
+        "words": 3,
+        "seconds": 0.733,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 10.848,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.973,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.098,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.222,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 11.347,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 11.472,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 11.596,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 11.721,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 11.846,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 11.971,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.095,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.22,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Then talk less\" (3 words) is on screen 0.73 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Then talk less",
+        "selector": "#c17 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 320.27,
+          "y": 1126,
+          "width": 439.46000000000004,
+          "height": 77
+        },
+        "time": 12.002,
+        "words": 3,
+        "seconds": 0.732,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 11.721,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.846,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.971,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.095,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 12.22,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 12.345,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 12.469,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 12.594,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 12.719,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 12.843,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.968,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.093,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"than they do.\" (3 words) is on screen 0.57 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "than they do.",
+        "selector": "#c18 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 331.56,
+          "y": 1126,
+          "width": 416.88000000000005,
+          "height": 77
+        },
+        "time": 12.672,
+        "words": 3,
+        "seconds": 0.568,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 12.345,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.469,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.594,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.719,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 12.843,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 12.968,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 13.093,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 13.217,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 13.342,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.467,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.592,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Before you hang\" (3 words) is on screen 0.80 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Before you hang",
+        "selector": "#c19 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 282.09,
+          "y": 1126,
+          "width": 515.8200000000002,
+          "height": 77
+        },
+        "time": 13.303,
+        "words": 3,
+        "seconds": 0.803,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 12.968,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.093,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.217,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.342,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 13.467,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 13.592,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 13.716,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 13.841,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 13.966,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 14.09,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 14.215,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.34,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.464,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"A real date\" (3 words) is on screen 0.60 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "A real date",
+        "selector": "#c22 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 371.03,
+          "y": 1126,
+          "width": 337.9200000000001,
+          "height": 77
+        },
+        "time": 15.439,
+        "words": 3,
+        "seconds": 0.6,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 15.088,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.213,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.337,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.462,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 15.587,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 15.711,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 15.836,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 15.961,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 16.085,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.21,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.335,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"in the calendar.\" (3 words) is on screen 0.62 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "in the calendar.",
+        "selector": "#c23 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 295.97,
+          "y": 1126,
+          "width": 488.05999999999995,
+          "height": 77
+        },
+        "time": 16.085,
+        "words": 3,
+        "seconds": 0.624,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 15.711,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.836,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.961,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.085,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 16.21,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 16.335,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 16.459,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 16.584,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 16.709,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.834,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.958,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Because the first\" (3 words) is on screen 0.75 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Because the first",
+        "selector": "#c24 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 271,
+          "y": 1126,
+          "width": 538,
+          "height": 77
+        },
+        "time": 21.821,
+        "words": 3,
+        "seconds": 0.748,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 21.447,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.572,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.697,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.821,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 21.946,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 22.071,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 22.195,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 22.32,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 22.445,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 22.569,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.694,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.819,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"call was never\" (3 words) is on screen 0.75 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "call was never",
+        "selector": "#c25 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 314.23,
+          "y": 1126,
+          "width": 451.53999999999996,
+          "height": 77
+        },
+        "time": 22.569,
+        "words": 3,
+        "seconds": 0.749,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 22.195,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.32,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.445,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.569,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 22.694,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 22.819,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 22.944,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 23.068,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 23.193,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 23.318,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.442,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"a pitch.\" (2 words) is on screen 0.44 s (±0.06 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "a pitch.",
+        "selector": "#c26 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 422.14,
+          "y": 1126,
+          "width": 235.72000000000003,
+          "height": 77
+        },
+        "time": 23.193,
+        "words": 2,
+        "seconds": 0.436,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 22.819,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.944,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.068,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.193,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 23.318,
+            "opacity": 1,
+            "heightPx": 77
+          },
+          {
+            "time": 23.442,
+            "opacity": 1,
+            "heightPx": 77
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 189
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "2a7ab8ba-b141-42e6-9ac7-676e03f5f5a4",
+    "revision": null,
+    "report": "C:\\Users\\Cristian\\Documents\\flowstudio\\data\\edits\\demo-b2b-sales-2026-12-12-6\\build\\.hyperframes\\artifacts\\checks\\2a7ab8ba-b141-42e6-9ac7-676e03f5f5a4.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.39",
+    "latestVersion": "0.10.39",
+    "updateAvailable": false,
+    "checkedAt": "2026-12-12T15:40:05.804Z"
+  }
+}

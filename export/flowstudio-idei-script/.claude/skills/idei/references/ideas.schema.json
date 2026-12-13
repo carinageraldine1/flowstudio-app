@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FlowStudio ideas response (POST /api/ideas)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["profile", "date", "ideas"],
+  "properties": {
+    "profile": { "type": "string" },
+    "date": { "type": "string" },
+    "ideas": {
+      "type": "array", "minItems": 1, "maxItems": 4,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id","source","title","angle","hook_formula","hook_spoken","hook_on_screen","key_points","cta","origin","score","score_reason","placeholders","evidence","evidence_note"],
+        "properties": {
+          "id": { "type": "string" },
+          "source": { "enum": ["quiz","outlier","custom"] },
+          "title": { "type": "string" },
+          "angle": { "enum": ["direct answer","myth","mistake","story","objection","what I would do","comparison","behind the scenes"] },
+          "hook_formula": { "type": "string" },
+          "hook_spoken": { "type": "string" },
+          "hook_on_screen": { "type": "string" },
+          "key_points": { "type": "array", "items": { "type": "string" }, "minItems": 1, "maxItems": 3 },
+          "cta": { "type": "string" },
+          "origin": { "type": "string" },
+          "score": { "type": "integer", "minimum": 1, "maximum": 10 },
+          "score_reason": { "type": "string" },
+          "placeholders": { "type": "array", "items": { "type": "string" } },
+          "evidence": {
+            "type": ["object","null"], "additionalProperties": false,
+            "required": ["url","title","channel","views","multiple","published"],
+            "properties": {
+              "url": { "type": "string" }, "title": { "type": "string" }, "channel": { "type": "string" },
+              "views": { "type": "integer" }, "multiple": { "type": "number" }, "published": { "type": "string" }
+            }
+          },
+          "evidence_note": { "type": ["string","null"] }
+        }
+      }
+    }
+  }
+}

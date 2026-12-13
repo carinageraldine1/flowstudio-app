@@ -1,0 +1,144 @@
+{
+  "idea_id": "asus-2026-12-13-mxlhht2x-1",
+  "profile": "asus",
+  "language": "en",
+  "target_seconds": 15,
+  "brief": {
+    "objective": "Get clients",
+    "length_range": "10-20",
+    "angle": null,
+    "domain": "Technology & Software"
+  },
+  "hooks": [
+    {
+      "formula": "The Verbatim Question",
+      "spoken": "\"How long until we get the product?\" I get this every week.",
+      "on_screen": "HOW LONG UNTIL WE GET...",
+      "score": 77.8
+    },
+    {
+      "formula": "If This, Then Watch",
+      "spoken": "If you don't have a laptop yet, watch this.",
+      "on_screen": "SOUND FAMILIAR?",
+      "score": 52.2
+    },
+    {
+      "formula": "Nobody Tells You",
+      "spoken": "People: nobody tells you this part.",
+      "on_screen": "NOBODY SAYS THIS",
+      "score": 52.2
+    }
+  ],
+  "chosen_hook": 0,
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0,
+      "end": 4.4,
+      "spoken": "\"How long until we get the product?\" I get this every week.",
+      "on_screen": "HOW LONG UNTIL WE GET...",
+      "shot": "Front, close-up, already mid-gesture at frame 0",
+      "emphasis": "LONG"
+    },
+    {
+      "section": "body",
+      "start": 4.4,
+      "end": 6.5,
+      "spoken": "{Your honest answer in one sentence}",
+      "on_screen": "YOUR HONEST ANSWER IN ONE SENTENCE",
+      "shot": "Cut-in close-up of hands while explaining",
+      "emphasis": "YOUR"
+    },
+    {
+      "section": "cta",
+      "start": 6.6,
+      "end": 11.6,
+      "spoken": "If this sounds like your company, a short call shows you where to start.",
+      "on_screen": null,
+      "shot": "Back to front, relaxed, point down to the caption",
+      "emphasis": null
+    },
+    {
+      "section": "cta",
+      "start": 11.6,
+      "end": 12.7,
+      "spoken": "Book a call.",
+      "on_screen": "BOOK A CALL",
+      "shot": "Back to front, relaxed, point down to the caption",
+      "emphasis": "BOOK"
+    }
+  ],
+  "estimated_seconds": 12.7,
+  "cta": "Book a call",
+  "placeholders": [
+    "{Your honest answer in one sentence}"
+  ],
+  "teleprompter": "\"How long until we get the product?\" I get this every week.\n{Your honest answer in one sentence}\nIf this sounds like your company, a short call shows you where to start.\nBook a call.",
+  "checks": {
+    "hook_score": 77.8,
+    "beat_flags": [
+      "Beat 1: hook runs 4.4s, past the 3s mark",
+      "Beat 1: 4.4s on one beat",
+      "Beat 3: 5.1s on one beat",
+      "Lines in {braces} are yours to say in your own words (no LLM connected yet)."
+    ],
+    "human_score": null
+  },
+  "boxes": {
+    "who": "People who need a reliable computer for home, work, school, creative projects or gaming, especially those buying their first laptop",
+    "pain": "They don't have a laptop yet, so they can't work, study, create or play the way they want to",
+    "more_pain": null,
+    "others_get_wrong": "The founder says ASUS offers some of the best systems on the market and stronger branding than others in the field",
+    "why_you": null,
+    "proof": null,
+    "what_you_do": "Laptops for home, work, creators, students and gaming, Gaming laptops and desktops (ROG, TUF Gaming), AI PCs, Monitors, desktops, all-in-ones and mini PCs, Motherboards, graphics cards and PC components, Routers, mesh Wi-Fi and networking, Phones, tablets and gaming handhelds, Keyboards, mice, headsets and accessories",
+    "feeling": null,
+    "action": "Book a call"
+  },
+  "cta_reason": "If this sounds like your company, a short call shows you where to start.",
+  "ab_test": {
+    "hook_a": 0,
+    "hook_b": 1,
+    "learn_if_a": "Leading with \"The Verbatim Question\" stops your viewers better.",
+    "learn_if_b": "Leading with \"If This, Then Watch\" stops your viewers better.",
+    "hold_constant": [
+      "cover",
+      "length",
+      "caption",
+      "posting time",
+      "everything after the hook"
+    ],
+    "decide_by": "3-second retention after roughly 1,000 views each, not likes"
+  },
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "Front, eye level, window light",
+      "frame": "Close-up, phone at eye level",
+      "covers_beats": [
+        1,
+        3,
+        4
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "Side angle, same spot",
+      "frame": "Waist up, 45 degrees",
+      "covers_beats": [
+        2
+      ],
+      "essential": true
+    },
+    {
+      "n": 3,
+      "setup": "Detail",
+      "frame": "Hands, screen or object close-up",
+      "covers_beats": [
+        2
+      ],
+      "essential": false
+    }
+  ]
+}

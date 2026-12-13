@@ -1,0 +1,206 @@
+{
+  "idea_id": "demo-physio-runners-2026-12-13-3",
+  "profile": "demo-physio-runners",
+  "language": "en",
+  "target_seconds": 25,
+  "brief": {
+    "objective": "Get clients",
+    "length_range": "20-30",
+    "angle": null,
+    "domain": "running injuries"
+  },
+  "boxes": {
+    "who": "Amateur runners adding distance for a first half or full marathon",
+    "pain": "Shins hurt every time they add distance",
+    "more_pain": null,
+    "others_get_wrong": "Treat where it hurts instead of how you run",
+    "why_you": "Physio since 2016, 6 marathons finished",
+    "proof": null,
+    "what_you_do": "Treadmill gait analysis and a return-to-run strength plan",
+    "feeling": null,
+    "action": "Book an assessment"
+  },
+  "hooks": [
+    {
+      "formula": "Contrarian Flip",
+      "spoken": "Your shins aren't the problem. Your training week is.",
+      "on_screen": "Not your SHINS",
+      "score": 62.2
+    },
+    {
+      "formula": "Pain Question",
+      "spoken": "Shins ache every time your long run gets longer?",
+      "on_screen": "Longer run, sore shins?",
+      "score": 37.8
+    },
+    {
+      "formula": "Why Question",
+      "spoken": "Your shins hurt every time you add km. Here's why.",
+      "on_screen": "Shins hurt when you add km?",
+      "score": 35.4
+    }
+  ],
+  "chosen_hook": 0,
+  "ab_test": {
+    "hook_a": 0,
+    "hook_b": 2,
+    "learn_if_a": "Flipping the blame (not your shins) holds runners better than explaining.",
+    "learn_if_b": "The outlier's 'why' form works for this audience too.",
+    "hold_constant": [
+      "cover",
+      "everything after the hook",
+      "caption",
+      "length",
+      "posting time"
+    ],
+    "decide_by": "3-second retention after ~1,000 views each"
+  },
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0.0,
+      "end": 1.82,
+      "spoken": "Your shins aren't the problem.",
+      "on_screen": "Not your SHINS",
+      "shot": "Walks in mid-run, taps both shins at frame 0",
+      "emphasis": "SHINS"
+    },
+    {
+      "section": "hook",
+      "start": 1.82,
+      "end": 3.27,
+      "spoken": "Your training split is.",
+      "on_screen": "Your training SPLIT",
+      "shot": "Holds up a phone with a training calendar (personal data hidden)",
+      "emphasis": "SPLIT"
+    },
+    {
+      "section": "stake",
+      "start": 3.27,
+      "end": 6.18,
+      "spoken": "Distance and speed, both up in 1 week.",
+      "on_screen": "Distance ↑ + speed ↑",
+      "shot": "Points at two days on the calendar",
+      "emphasis": "speed"
+    },
+    {
+      "section": "body",
+      "start": 6.18,
+      "end": 8.73,
+      "spoken": "Your calves can't take that load yet.",
+      "on_screen": "Calves: not ready",
+      "shot": "Side angle, squeezes calf",
+      "emphasis": "Calves"
+    },
+    {
+      "section": "body",
+      "start": 8.73,
+      "end": 10.91,
+      "spoken": "So your shins take it instead.",
+      "on_screen": "Shins pay",
+      "shot": "Taps shin again, wince",
+      "emphasis": "Shins"
+    },
+    {
+      "section": "body",
+      "start": 10.91,
+      "end": 13.82,
+      "spoken": "Change 1 thing per week. Distance or speed.",
+      "on_screen": "1 change / week",
+      "shot": "Holds up 1 finger",
+      "emphasis": "1"
+    },
+    {
+      "section": "body",
+      "start": 13.82,
+      "end": 16.73,
+      "spoken": "And train your calves 2 times a week.",
+      "on_screen": "Calves × 2 / week",
+      "shot": "2 calf raises off a step",
+      "emphasis": "2"
+    },
+    {
+      "section": "payoff",
+      "start": 16.73,
+      "end": 19.28,
+      "spoken": "Load, not rest. Then add the km.",
+      "on_screen": "Load > rest",
+      "shot": "Leans into camera",
+      "emphasis": "Load"
+    },
+    {
+      "section": "cta",
+      "start": 19.27,
+      "end": 22.18,
+      "spoken": "I've run 6 marathons. Let's watch you run.",
+      "on_screen": "6 marathons. Watch you run.",
+      "shot": "Treadmill behind, presses start",
+      "emphasis": "6"
+    },
+    {
+      "section": "cta",
+      "start": 22.18,
+      "end": 23.27,
+      "spoken": "Book a call with us.",
+      "on_screen": "Book a call",
+      "shot": "Nods at camera",
+      "emphasis": "call"
+    },
+    {
+      "section": "loop",
+      "start": 23.27,
+      "end": 25.45,
+      "spoken": "Your shins were never the problem.",
+      "on_screen": "Never the SHINS",
+      "shot": "Taps shins, shakes head",
+      "emphasis": "SHINS"
+    }
+  ],
+  "estimated_seconds": 25.4,
+  "cta": "Book an assessment",
+  "cta_reason": "I've run 6 marathons. Let's watch you run.",
+  "placeholders": [],
+  "teleprompter": "Your shins aren't the problem.\nYour training week is.\nDistance and speed, both up in 1 week.\nYour calves can't take that load yet.\nSo your shins take it instead.\nChange 1 thing per week. Distance or speed.\nAnd train your calves 2 times a week.\nLoad, not rest. Then add the km.\nI've run 6 marathons. Let's watch you run.\nBook an assessment.\nYour shins were never the problem.",
+  "checks": {
+    "hook_score": 62.2,
+    "beat_flags": [],
+    "human_score": 60.8
+  },
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "Clinic, treadmill corner",
+      "frame": "Full body, running kit",
+      "covers_beats": [
+        0,
+        8,
+        10
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "Clinic bench",
+      "frame": "Medium, phone calendar in hand",
+      "covers_beats": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        9
+      ],
+      "essential": true
+    },
+    {
+      "n": 3,
+      "setup": "Clinic step",
+      "frame": "Side angle, calf close-up",
+      "covers_beats": [
+        3,
+        6
+      ],
+      "essential": false
+    }
+  ]
+}

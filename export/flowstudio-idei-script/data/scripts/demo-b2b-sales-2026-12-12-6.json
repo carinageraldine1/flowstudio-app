@@ -1,0 +1,210 @@
+{
+  "idea_id": "demo-b2b-sales-2026-12-12-6",
+  "profile": "demo-b2b-sales",
+  "language": "en",
+  "target_seconds": 30,
+  "boxes": {
+    "who": "Founders of IT service companies with 10-50 people who still sell everything themselves",
+    "pain": "Deals die because nobody follows up after the first call",
+    "others_get_wrong": "Only 5 clients at a time, staying until the first salesperson closes a deal",
+    "why_you": null,
+    "what_you_do": "Sales process setup, first sales hire, founder sales coaching",
+    "feeling": null,
+    "action": "Book a call",
+    "more_pain": "The client nods, says thanks and goes quiet; no second meeting",
+    "proof": null
+  },
+  "hooks": [
+    {
+      "formula": "Contrarian Flip",
+      "spoken": "Your first call isn't a pitch. Here's what it actually is.",
+      "on_screen": "Call 1 isn't a pitch",
+      "score": 81.4
+    },
+    {
+      "formula": "Negative Command",
+      "spoken": "Stop pitching your company on the first call.",
+      "on_screen": "Stop pitching on call one",
+      "score": 55.8
+    },
+    {
+      "formula": "The Superlative",
+      "spoken": "The worst thing you can do on a first call is talk about yourself.",
+      "on_screen": "Worst first-call mistake",
+      "score": 51.7
+    }
+  ],
+  "chosen_hook": 1,
+  "ab_test": {
+    "hook_a": 1,
+    "hook_b": 0,
+    "learn_if_a": "A direct \"stop\" command keeps founders watching (same form as this week's 10x outlier).",
+    "learn_if_b": "Reframing what the call is beats telling them what to stop.",
+    "hold_constant": [
+      "cover",
+      "everything after the hook",
+      "caption",
+      "length",
+      "posting time"
+    ],
+    "decide_by": "3-second retention after ~1,000 views each"
+  },
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0,
+      "end": 2.9,
+      "spoken": "Stop pitching your company on the first call.",
+      "on_screen": "STOP PITCHING ON CALL 1",
+      "emphasis": "STOP",
+      "shot": "Close-up, phone at ear, putting it down at frame 0"
+    },
+    {
+      "section": "hook",
+      "start": 2.9,
+      "end": 4,
+      "spoken": "Do this instead.",
+      "on_screen": "Do this instead",
+      "emphasis": "instead",
+      "shot": "Lean in"
+    },
+    {
+      "section": "stake",
+      "start": 4,
+      "end": 7.6,
+      "spoken": "Founders who sell alone spend it on their own story.",
+      "on_screen": "All about you",
+      "emphasis": "you",
+      "shot": "Talk with hands, mock-boring tone"
+    },
+    {
+      "section": "stake",
+      "start": 7.6,
+      "end": 10.6,
+      "spoken": "The client nods, says thanks, and goes quiet.",
+      "on_screen": "...then silence",
+      "emphasis": "silence",
+      "shot": "Freeze, look away"
+    },
+    {
+      "section": "body",
+      "start": 10.6,
+      "end": 12.7,
+      "spoken": "Flip it. Ask how they buy.",
+      "on_screen": "Ask how they buy",
+      "emphasis": "buy",
+      "shot": "Side angle"
+    },
+    {
+      "section": "body",
+      "start": 12.7,
+      "end": 15.3,
+      "spoken": "Who else signs off? By what date?",
+      "on_screen": "Who signs? By when?",
+      "emphasis": "signs",
+      "shot": "Count on fingers"
+    },
+    {
+      "section": "body",
+      "start": 15.3,
+      "end": 17.4,
+      "spoken": "Then talk less than they do.",
+      "on_screen": "Talk less",
+      "emphasis": "less",
+      "shot": "Mouth shut, nod"
+    },
+    {
+      "section": "body",
+      "start": 17.4,
+      "end": 20,
+      "spoken": "Before you hang up, book step two.",
+      "on_screen": "Book step 2",
+      "emphasis": "2",
+      "shot": "Open calendar on phone, show screen"
+    },
+    {
+      "section": "body",
+      "start": 20,
+      "end": 22.2,
+      "spoken": "A real date in the calendar.",
+      "on_screen": "A real date",
+      "emphasis": "date",
+      "shot": "Tap a date on screen"
+    },
+    {
+      "section": "payoff",
+      "start": 22.2,
+      "end": 24.7,
+      "spoken": "That's the follow-up most founders never send.",
+      "on_screen": "The follow-up nobody sends",
+      "emphasis": "nobody",
+      "shot": "Back to face"
+    },
+    {
+      "section": "cta",
+      "start": 24.7,
+      "end": 28,
+      "spoken": "Want help with your first calls? Book a call.",
+      "on_screen": "Book a call",
+      "emphasis": "call",
+      "shot": "Point at camera"
+    },
+    {
+      "section": "loop",
+      "start": 28,
+      "end": 30.9,
+      "spoken": "Because the first call was never a pitch.",
+      "on_screen": null,
+      "emphasis": null,
+      "shot": "Hook frame for clean loop"
+    }
+  ],
+  "estimated_seconds": 30.91,
+  "cta_reason": "Want help with your first calls?",
+  "cta": "Book a call",
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "A: front close-up",
+      "frame": "Chest-up, phone at eye level",
+      "covers_beats": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        10,
+        11,
+        12
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "B: side angle",
+      "frame": "Phone 45 degrees left",
+      "covers_beats": [
+        5,
+        6
+      ],
+      "essential": false
+    },
+    {
+      "n": 3,
+      "setup": "C: screen recording",
+      "frame": "Own calendar on phone",
+      "covers_beats": [
+        8,
+        9
+      ],
+      "essential": true
+    }
+  ],
+  "placeholders": [],
+  "teleprompter": "Stop pitching your company on the first call.\nDo this instead.\nFounders who sell alone spend it on their own story.\nThe client nods, says thanks, and goes quiet.\nFlip it. Ask how they buy.\nWho else signs off? By what date?\nThen talk less than they do.\nBefore you hang up, book step two.\nA real date in the calendar.\nThat's the follow-up most founders never send.\nWant help with your first calls? Book a call.\nBecause the first call was never a pitch.",
+  "checks": {
+    "hook_score": 55.8,
+    "beat_flags": [],
+    "human_score": 34.3
+  }
+}

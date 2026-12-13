@@ -1,0 +1,168 @@
+{
+  "idea_id": "pool-interrupt-question-voice",
+  "profile": "asus",
+  "language": "en",
+  "target_seconds": 15,
+  "brief": {
+    "objective": "Get clients",
+    "length_range": "10-20",
+    "angle": null,
+    "domain": "Technology & Software"
+  },
+  "hooks": [
+    {
+      "formula": "The Verbatim Question",
+      "spoken": "Your question: which laptop should I buy?",
+      "on_screen": "ASKING WHICH LAPTOP?",
+      "score": 45
+    },
+    {
+      "formula": "Negative Command",
+      "spoken": "Stop buying your laptop on one friend's word.",
+      "on_screen": "STOP COPYING THEIR PICK",
+      "score": 52.2
+    },
+    {
+      "formula": "Permission",
+      "spoken": "You don't need your friend's laptop.",
+      "on_screen": "YOU DON'T NEED THEIRS",
+      "score": 48.6
+    }
+  ],
+  "chosen_hook": 1,
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0,
+      "end": 2.9,
+      "spoken": "Stop buying your laptop on one friend's word.",
+      "on_screen": "STOP COPYING THEIR PICK",
+      "shot": "Frame 0: founder walks into a medium front shot at the desk, already lifting a closed ASUS laptop toward the lens.",
+      "emphasis": "LAPTOP"
+    },
+    {
+      "section": "hook",
+      "start": 2.9,
+      "end": 5.1,
+      "spoken": "Don't let one friend answer it.",
+      "on_screen": "NOT ONE FRIEND'S PICK",
+      "shot": "Same setup. Founder sets the laptop down and raises a flat 'stop' hand toward the camera.",
+      "emphasis": "ONE"
+    },
+    {
+      "section": "body",
+      "start": 5.1,
+      "end": 6.9,
+      "spoken": "Their needs aren't your needs.",
+      "on_screen": "THEIR NEEDS ≠ YOURS",
+      "shot": "Side angle at 45°. Founder points off-frame (the 'friend'), then taps their own chest.",
+      "emphasis": "YOURS"
+    },
+    {
+      "section": "payoff",
+      "start": 6.9,
+      "end": 10.9,
+      "spoken": "Start with what you'll actually do: work, study, create or game.",
+      "on_screen": "START WITH YOUR USE",
+      "shot": "Close-up on hands: the founder opens the lid and the screen lights up, then they rest their fingers on the keyboard.",
+      "emphasis": "USE"
+    },
+    {
+      "section": "cta",
+      "start": 10.9,
+      "end": 15.3,
+      "spoken": "On a call, we match one of our systems to your day.",
+      "on_screen": "MATCHED TO YOUR DAY",
+      "shot": "Back to the medium front shot. Founder leans toward the lens with one hand on the open laptop.",
+      "emphasis": "DAY"
+    },
+    {
+      "section": "cta",
+      "start": 15.3,
+      "end": 16.4,
+      "spoken": "Book a call.",
+      "on_screen": "BOOK YOUR CALL",
+      "shot": "Punch-in (crop in edit) on the founder's face. Founder nods and points down to the caption area.",
+      "emphasis": "CALL"
+    }
+  ],
+  "estimated_seconds": 16.4,
+  "cta": "Book a call.",
+  "placeholders": [],
+  "teleprompter": "Stop buying your laptop on one friend's word.\nDon't let one friend answer it.\nTheir needs aren't your needs.\nStart with what you'll actually do: work, study, create or game.\nOn a call, we match one of our systems to your day.\nBook a call.",
+  "checks": {
+    "hook_score": 52.2,
+    "beat_flags": [
+      "Beat 5: 4.4s on one beat",
+      "Changed the format from 'Voice-over + B-roll' to the founder talking to a phone camera, filmed alone, as the skill's format requires.",
+      "The idea's generic 'habit everyone follows' became the profile's real myth: choosing tech based on one person's recommendation.",
+      "Replaced the hook card 'STOP. WATCH THIS.' because it doesn't say on mute what the video is about.",
+      "Length 10-20 s (target 15): hook in 2 beats, then 1 key point, then the CTA. No stake or loop beat.",
+      "The CTA is 'Book a call' from the profile. The reason line says what the call gets them (a system matched to their day) and promises no outcome.",
+      "Empty boxes: others_get_wrong (business.difference is only a 'best systems / better branding' claim with no proof), why_you (no founder story or method) and proof (provable_claims and stories are empty). No numbers or cases were invented.",
+      "Low SPECIFICITY is expected because provable_claims is empty. Real details the founder could add: how many people they've helped choose a laptop, or a real question a client asked, word for word.",
+      "No competitor names appear anywhere. No earlier scripts for this profile were provided, so lever rotation couldn't be checked.",
+      "Still to run on the saved file: hookscore.py, beats.py --target 15 (then rebuild the beat timings from --json), humanize.py --report and detect.py.",
+      "Suggested A/B pair: hook 0 vs hook 1, until hookscore confirms the top two."
+    ],
+    "human_score": null
+  },
+  "boxes": {
+    "who": "You're about to buy your first laptop, for work, study, creating or gaming.",
+    "pain": "You don't own a laptop yet, and the only advice you have is one friend's pick.",
+    "more_pain": "You end up with a machine built for someone else's day, not yours.",
+    "others_get_wrong": null,
+    "why_you": null,
+    "proof": null,
+    "what_you_do": "Laptops for home, work, study, creating and gaming.",
+    "feeling": "A laptop that fits the way you actually work, study, create or play.",
+    "action": "Book a call"
+  },
+  "cta_reason": "On a call, we match one of our systems to your day.",
+  "ab_test": {
+    "hook_a": 1,
+    "hook_b": 2,
+    "learn_if_a": "If hook 0 (the viewer's own question) wins, people stop scrolling for a question they've asked themselves. Use more verbatim client questions from the question bank.",
+    "learn_if_b": "If hook 1 (the 'stop' command) wins, a direct call-out of a habit holds people better. Use more 'stop doing X' openers on the quality mistake.",
+    "hold_constant": [
+      "cover",
+      "length",
+      "caption",
+      "posting time",
+      "everything after the hook"
+    ],
+    "decide_by": "3-second retention after roughly 1,000 views each, not likes"
+  },
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "A: medium front shot at the desk, phone at eye level, laptop on the desk",
+      "frame": "Founder walks in holding the closed laptop up, sets it down, gives the 'stop' hand, then leans in with a hand on the open laptop. Film this as one take and cut it in edit. The beat 6 punch-in is a crop of the same take.",
+      "covers_beats": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "B: side angle at 45°, same desk, phone moved to the side",
+      "frame": "Founder points off-frame, then taps their own chest.",
+      "covers_beats": [
+        3
+      ],
+      "essential": true
+    },
+    {
+      "n": 3,
+      "setup": "C: close-up of the hands, phone propped above or beside the laptop",
+      "frame": "Lid opens, the screen lights up, fingers rest on the keyboard. Show no personal names or notifications on screen.",
+      "covers_beats": [
+        4
+      ],
+      "essential": false
+    }
+  ]
+}

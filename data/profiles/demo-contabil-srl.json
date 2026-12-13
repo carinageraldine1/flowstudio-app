@@ -1,0 +1,83 @@
+{
+  "slug": "demo-contabil-srl",
+  "language": "ro",
+  "website": null,
+  "business": {
+    "one_liner": "Țin contabilitatea pentru SRL-uri mici din București, cu 1-10 angajați, și le spun pe românește ce au de plătit și când.",
+    "difference": "Fiecare client primește în prima zi a lunii un mesaj scurt: cât plătește, până când și de ce. Fără jargon.",
+    "services": [
+      "contabilitate lunară SRL",
+      "salarizare",
+      "înființare SRL",
+      "consultanță la trecerea de la PFA la SRL"
+    ]
+  },
+  "client": {
+    "ideal": "Antreprenori la primul SRL, care fac tot singuri și nu înțeleg ce le trimite contabilul.",
+    "pain": "Află de amenzi și taxe uitate abia când vine somația de la ANAF."
+  },
+  "question_bank": [
+    {
+      "text": "Cât trebuie să-mi rămână în firmă ca să pot scoate dividende?",
+      "kind": "question",
+      "source": "quiz Q7",
+      "used": 0
+    },
+    {
+      "text": "Pot să plătesc din contul firmei cumpărături personale și le pun pe cheltuieli?",
+      "kind": "question",
+      "source": "quiz Q7",
+      "used": 1
+    },
+    {
+      "text": "Am deja un contabil, de ce să schimb?",
+      "kind": "objection",
+      "source": "quiz Q8",
+      "used": 0
+    }
+  ],
+  "myths": [
+    "Dacă nu am avut activitate luna asta, nu trebuie să depun nimic."
+  ],
+  "mistakes": [
+    "Scot bani din firmă prin casierie fără document și apoi nu știu cum să-i justifice."
+  ],
+  "stories": [
+    "Un client a venit la mine cu 3 declarații nedepuse pe un an în care firma nu făcuse nimic; credea că nu e nevoie."
+  ],
+  "provable_claims": [
+    "Lucrez în contabilitate din 2014."
+  ],
+  "voice": {
+    "tone": "Calm & expert",
+    "phrases": [
+      "pe românește",
+      "cât, până când și de ce",
+      "fără surprize de la ANAF"
+    ]
+  },
+  "cta": "Scrie-mi în mesaj",
+  "never_say": [
+    "nume de clienți",
+    "prețuri",
+    "sfaturi fiscale personale prezentate ca valabile pentru toți",
+    "rezultate pe care nu le pot dovedi",
+    "concurenți numiți"
+  ],
+  "niche": {
+    "label": "Contabilitate SRL România",
+    "slug": "contabilitate-srl-ro",
+    "queries": [
+      "contabilitate srl",
+      "dividende srl",
+      "greseli antreprenori anaf",
+      "pfa vs srl",
+      "contabil firma mica"
+    ]
+  },
+  "preferences": {
+    "liked_angles": [],
+    "skipped_angles": [],
+    "style_notes": []
+  }
+}

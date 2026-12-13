@@ -1,0 +1,4865 @@
+{
+  "profile": "we-help-people",
+  "history": [
+    {
+      "id": "we-help-people-2026-12-12-mxkkuxfx-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkkuxfx-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkkuxfx-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkkuxg3-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "chosen"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkkuxg3-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkkuxg3-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkl5sax-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkl5sax-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkl5sax-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkl5sb3-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "chosen"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkl5sb3-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkl5sb3-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmel9h-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmel9h-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmel9h-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmel9m-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmel9m-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmel9m-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmk6l2-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmk6l2-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmk6l2-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmk6l5-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmk6l5-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmk6l5-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmlcfb-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmlcfb-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmlcfb-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmlcff-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmlcff-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmlcff-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmmgrs-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmmgrs-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmmgrs-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmmgrv-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmmgrv-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmmgrv-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmo9fv-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmo9fv-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmo9fv-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmo9g0-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmo9g0-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "chosen"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmo9g0-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmsv8i-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmsv8i-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmsv8i-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmsv8t-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmsv8t-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "chosen"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkmsv8t-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknekbi-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknekbi-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknekbi-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknekbo-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknekbo-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknekbo-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknyjsm-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknyjsm-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknyjsm-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknyjsv-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknyjsv-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "chosen"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknyjsv-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknzn8j-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknzn8k-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknzn8k-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknzn8s-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknzn8s-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxknzn8s-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "chosen"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkon6jq-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkon6jq-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkon6jq-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkon6ju-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkon6ju-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkon6ju-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp70pp-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp70pp-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp70pp-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp70pt-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp70pt-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp70pt-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp8swv-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp8swv-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp8swv-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp8sx0-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp8sx0-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkp8sx0-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpc56g-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpc56g-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpc56g-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpc56k-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpc56k-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpc56k-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpcnd8-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpcnd8-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpcnd8-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpcndb-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpcndb-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpcndb-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpf4yk-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpf4yk-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpf4yk-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpf4yy-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpf4yy-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpf4yy-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpkul7-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpkul7-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpkul7-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpkuld-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpkuld-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpkuld-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpod1d-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpod1d-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpod1d-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpod1k-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpod1k-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpod1k-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpq9y8-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpq9y8-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpq9y8-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpq9yd-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpq9yd-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpq9yd-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpt7he-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpt7he-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpt7he-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpt7hm-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpt7hm-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpt7hm-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpugfd-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpugfd-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpugfd-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpugfj-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpugfj-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkpugfj-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqf38u-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqf38u-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqf38u-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqf38z-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqf38z-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqf38z-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqgsmw-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqgsmw-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqgsmw-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqgsn7-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqgsn7-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqgsn7-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqt8hp-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqt8hp-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqt8hp-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqt8hw-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqt8hw-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqt8hw-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqtg8n-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqtg8n-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqtg8n-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqtg8z-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqtg8z-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqtg8z-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu3fk-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu3fk-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu3fk-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu3fs-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu3fs-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu3fs-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu9qm-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu9qm-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu9qm-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu9qv-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu9qv-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqu9qv-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqvjh7-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqvjh7-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqvjh7-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqvjhg-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqvjhg-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqvjhg-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqz93r-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqz93r-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqz93r-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqz93z-1",
+      "title": "Answering \"Tomorrow\"",
+      "angle": "direct answer",
+      "hook_formula": "The Verbatim Question",
+      "hook_spoken": "\"Tomorrow?\" I get this every week.",
+      "hook_on_screen": "TOMORROW",
+      "key_points": [
+        "Your honest answer in one sentence",
+        "What it really depends on (and what it doesn't)",
+        "One thing they can check this week"
+      ],
+      "origin": "Your most frequent client question: \"Tomorrow\"",
+      "score": 8,
+      "score_reason": "It repeats a question your clients already have in their head, so they stop to hear the answer.",
+      "placeholders": [],
+      "cta": "Book a call",
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqz93z-2",
+      "title": "How we actually work, in 30 seconds",
+      "angle": "behind the scenes",
+      "hook_formula": "Insider Leak",
+      "hook_spoken": "Here's what working with us actually looks like.",
+      "hook_on_screen": "HOW WE ACTUALLY WORK",
+      "key_points": [
+        "What we do: we consider creativity",
+        "What happens in the first week",
+        "What a client gets at the end: {your result}"
+      ],
+      "cta": "Book a call",
+      "origin": "What your company does, from the quiz",
+      "score": 6,
+      "score_reason": "Showing how you work makes the next step feel less risky for a new client.",
+      "placeholders": [
+        "{your result}"
+      ],
+      "source": "quiz",
+      "evidence": null,
+      "evidence_note": null,
+      "date": "2026-12-12",
+      "status": "proposed"
+    },
+    {
+      "id": "we-help-people-2026-12-12-mxkqz93z-3",
+      "title": "Stop doing this: {the mistake you see most}",
+      "angle": "mistake",
+      "hook_formula": "Negative Command",
+      "hook_spoken": "Stop doing this: {the mistake you see most}. Do {what to do instead} instead.",
+      "hook_on_screen": "STOP DOING THIS",
+      "key_points": [
+        "Name the mistake in one line",
+        "Say what to do instead, in one line",
+        "Why it works for your clients"
+      ],
+      "cta": "Book a call",
+      "origin": "Same shape as a YouTube Short that did 10.2x its channel's usual views, filled with your own point",
+      "score": 8,
+      "score_reason": "This exact shape is working this week (10.2x usual views), and the point is yours.",
+      "placeholders": [
+        "{the mistake you see most}",
+        "{what to do instead}"
+      ],
+      "evidence": {
+        "url": "https://www.youtube.com/shorts/HMZjv122DCo",
+        "title": "Discovery Call Mistake: Stop Talking About Yourself #shorts",
+        "channel": "The Road Map by Kurt Schmidt",
+        "views": 1193,
+        "multiple": 10.2,
+        "published": "2026-12-07T13:00:37Z"
+      },
+      "evidence_note": "Founders who sell themselves make this exact mistake on first calls.",
+      "source": "outlier",
+      "date": "2026-12-12",
+      "status": "proposed"
+    }
+  ]
+}

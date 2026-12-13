@@ -1,0 +1,89 @@
+{
+  "niche": "Physio for runners",
+  "niche_slug": "physio-runners",
+  "week": "2026-W50",
+  "generated_at": "2026-12-13T01:47:50.319Z",
+  "queries": [
+    "runners knee pain",
+    "shin splints running",
+    "return to running after injury",
+    "physio for runners",
+    "achilles pain running"
+  ],
+  "window": {
+    "days": 7,
+    "min": 3
+  },
+  "quota_used": 727,
+  "outliers": [
+    {
+      "url": "https://www.youtube.com/shorts/ZC_oMDzuykI",
+      "title": "Is Running Bad for Your Knees? | 901PT Memphis Physical Therapy",
+      "description": "Is running bad for your knees? If you're a runner over 40, someone has told you you're wearing them out. The research points the other way, and the reason is simpler than you'd think.\nYour knee cartilage isn't like tire tread. It's not a fixed amount that wears thinner with every mile and is gone for good once it's gone.\nCartilage is living tissue with no blood supply. It feeds like a sponge, soaking up fresh fluid each time the joint is pressed and released. Movement is how it gets fed. Running",
+      "channel": "901 Physical Therapy",
+      "published": "2026-12-08T17:57:58Z",
+      "seconds": 5,
+      "views": 2543,
+      "channel_median": 83,
+      "channel_sample": 36,
+      "multiple": 30.6,
+      "comments": [
+        "Notice they’re not running any longer?"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/shorts/1ZCpJGGkEqc",
+      "title": "Why Your Shins Hurt Every Time You Run",
+      "description": "Shin pain every time you run? You're probably blaming the wrong thing.\n\nYour shin muscle (the tibialis anterior) brakes every single step. When weak calves and stiff ankles pass the load to it, it overworks and starts to ache. Strengthen the calves and ankles, and the shin finally gets to rest.\n\nTry this daily:\n✅ Slow heel drops (lower for 3 seconds)\n✅ Toe raises against a wall\n\nIf the pain is sharp, getting worse, or lasts when you rest, see a doctor or physio.\n\nFollow ZETKAY Fitness for the ne",
+      "channel": "ZETKAY Fitness & Health",
+      "published": "2026-12-06T09:00:06Z",
+      "seconds": 32,
+      "views": 1027,
+      "channel_median": 50,
+      "channel_sample": 46,
+      "multiple": 20.5,
+      "comments": [
+        "Why Your Shins Hurt Every Time You Run"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/shorts/0aSNqDcykiU",
+      "title": "🏃 Does running ruin your knees? | Myth busted #physiotherapy #running #strava # #physiotherapist",
+      "description": "🏃 Does running ruin your knees? Let's bust it!\n\nWhy people worry: each running stride sends about 8 times your body weight through the knee, vs 2.7 times when walking. That's 3 times more!\n\n❓ Quick quiz: a 2017 review of 114,829 people looked at hip and knee arthritis. Who had the least – people who don't run, recreational runners, competitive runners, or all the same? Answer below.\n\nThe result: just 3.5% of recreational runners had hip or knee arthritis, vs 10.2% of people who didn't run and 1",
+      "channel": "Discover Physio",
+      "published": "2026-12-12T10:00:25Z",
+      "seconds": 109,
+      "views": 1035,
+      "channel_median": 65,
+      "channel_sample": 17,
+      "multiple": 15.9,
+      "comments": []
+    },
+    {
+      "url": "https://www.youtube.com/shorts/fr6v7qWBuVs",
+      "title": "He ran on his toes overnight. His Achilles paid for it | Kasya #Shorts",
+      "description": "Ben switched to running on his toes overnight because one viral video said heel striking was bad. Two days later his calves were wrecked, then his Achilles started burning.\n\nLanding on your toes makes your calf and Achilles catch the load on every step, and tendons need weeks to months to adapt. Even on his toes, his foot was still landing far in front. Shorter, quicker steps under your body help the whole leg share the load. If you change your landing, change it slowly.\n\nKasya helps you see it:",
+      "channel": "Kasya | Gait Analyzer",
+      "published": "2026-12-06T12:00:19Z",
+      "seconds": 80,
+      "views": 1457,
+      "channel_median": 192,
+      "channel_sample": 29,
+      "multiple": 7.6,
+      "comments": []
+    },
+    {
+      "url": "https://www.youtube.com/shorts/E3b7BgYQTCo",
+      "title": "Running करताना तळपायापासून ते घुड्यापर्यंत दुखत का?",
+      "description": "Running करताना तळपायापासून ते गुडघ्यापर्यंत पाय दुखत असतील, तर त्याकडे दुर्लक्ष करू नका. विशेषतः तुम्ही नुकतीच Running सुरू केली असेल आणि 1 KM वरून 5 KM पर्यंत जाण्याचा प्रयत्न करत असाल, तर शरीराला नवीन व्यायामाची सवय होताना असा त्रास होऊ शकतो.\n\nपण वेदना होण्याची कारणे समजून घेणे महत्त्वाचे आहे.\n\n1. पाय दुखण्याची संभाव्य कारणे\n\nतळपाय दुखणे (Plantar Fascia)\n\nचुकीचे शूज, जास्त धावणे किंवा पायावर जास्त ताण येणे.\n\nपोटरीच्या पुढील बाजूला दुखणे (Shin Splints)\n\nअचानक अंतर किंवा वेग वाढवणे, कठीण जमिनीवर",
+      "channel": "The Maanus",
+      "published": "2026-12-07T08:07:36Z",
+      "seconds": 13,
+      "views": 2258,
+      "channel_median": 310,
+      "channel_sample": 33,
+      "multiple": 7.3,
+      "comments": []
+    }
+  ]
+}

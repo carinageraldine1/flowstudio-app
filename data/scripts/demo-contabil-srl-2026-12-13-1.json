@@ -1,0 +1,186 @@
+{
+  "idea_id": "demo-contabil-srl-2026-12-13-1",
+  "profile": "demo-contabil-srl",
+  "language": "ro",
+  "target_seconds": 25,
+  "brief": {
+    "objective": "Get clients",
+    "length_range": "20-30",
+    "angle": null,
+    "domain": "contabilitate SRL"
+  },
+  "boxes": {
+    "who": "Antreprenori la primul SRL",
+    "pain": "Cred că fără activitate nu depun nimic",
+    "more_pain": "Amenzi pe fiecare declarație lipsă",
+    "others_get_wrong": null,
+    "why_you": "În contabilitate din 2014",
+    "proof": "Clientul cu 3 declarații nedepuse pe 12 luni fără activitate",
+    "what_you_do": "Contabilitate lunară SRL, cu mesaj lunar: cât, până când și de ce",
+    "feeling": null,
+    "action": "Scrie-mi în mesaj"
+  },
+  "hooks": [
+    {
+      "formula": "Story Open",
+      "spoken": "Un client avea 3 declarații nedepuse. Firma nu făcuse nimic.",
+      "on_screen": "3 declarații. Zero activitate.",
+      "score": 50.6
+    },
+    {
+      "formula": "Pain Question",
+      "spoken": "N-ai încasat nimic? Tot plătești amenzi dacă nu depui.",
+      "on_screen": "Zero încasări, tot amendă?",
+      "score": 39.2
+    },
+    {
+      "formula": "Myth Bust",
+      "spoken": "Firma n-a avut activitate? ANAF tot vrea declarații.",
+      "on_screen": "Zero activitate ≠ zero declarații",
+      "score": 30.0
+    }
+  ],
+  "chosen_hook": 0,
+  "ab_test": {
+    "hook_a": 0,
+    "hook_b": 1,
+    "learn_if_a": "O poveste reală cu cifră ține oamenii mai bine decât o întrebare.",
+    "learn_if_b": "Frica de amendă, spusă direct, oprește scroll-ul mai bine decât povestea.",
+    "hold_constant": [
+      "cover",
+      "everything after the hook",
+      "caption",
+      "length",
+      "posting time"
+    ],
+    "decide_by": "3-second retention after ~1,000 views each"
+  },
+  "cta": "Scrie-mi în mesaj",
+  "cta_reason": "Din 2014, îți spun lunar ce depui.",
+  "placeholders": [],
+  "checks": {
+    "hook_score": 50.6,
+    "beat_flags": [],
+    "human_score": 43.8
+  },
+  "beats": [
+    {
+      "section": "hook",
+      "start": 0.0,
+      "end": 2.18,
+      "spoken": "Un client avea 3 declarații nedepuse.",
+      "on_screen": "3 declarații nedepuse",
+      "shot": "Close-up, ține 3 foi în mână de la frame 0",
+      "emphasis": "3"
+    },
+    {
+      "section": "stake",
+      "start": 2.18,
+      "end": 4.73,
+      "spoken": "Firma lui nu făcuse nimic 12 luni.",
+      "on_screen": "12 luni, zero facturi",
+      "shot": "Pune foile pe birou, una câte una",
+      "emphasis": "zero"
+    },
+    {
+      "section": "stake",
+      "start": 4.73,
+      "end": 7.28,
+      "spoken": "Credea că fără încasări nu depui nimic.",
+      "on_screen": "„N-am încasat, nu depun”",
+      "shot": "Ridică din umeri, imită clientul",
+      "emphasis": "depun"
+    },
+    {
+      "section": "body",
+      "start": 7.27,
+      "end": 9.82,
+      "spoken": "Greșit. Declarația cu zero tot se depune.",
+      "on_screen": "Se depune și cu ZERO",
+      "shot": "Taie aerul cu mâna",
+      "emphasis": "ZERO"
+    },
+    {
+      "section": "body",
+      "start": 9.82,
+      "end": 12.73,
+      "spoken": "Iar amenda vine pe fiecare din cele 3.",
+      "on_screen": "Amendă × 3",
+      "shot": "Arată 3 degete",
+      "emphasis": "3"
+    },
+    {
+      "section": "payoff",
+      "start": 12.73,
+      "end": 16.0,
+      "spoken": "Nu pe cât ai câștigat. Pe ce n-ai depus.",
+      "on_screen": "Amenda e pe ce n-ai DEPUS",
+      "shot": "Se apleacă spre cameră",
+      "emphasis": "DEPUS"
+    },
+    {
+      "section": "cta",
+      "start": 16.0,
+      "end": 18.55,
+      "spoken": "Din 2014, îți spun lunar ce depui.",
+      "on_screen": "Din 2014: cât și când",
+      "shot": "Telefonul în mână, arată mesajul lunar (nume blurate)",
+      "emphasis": "lunar"
+    },
+    {
+      "section": "cta",
+      "start": 18.55,
+      "end": 19.64,
+      "spoken": "Scrie-mi în mesaj.",
+      "on_screen": "Scrie-mi în mesaj",
+      "shot": "Dă din cap spre cameră",
+      "emphasis": "mesaj"
+    },
+    {
+      "section": "loop",
+      "start": 19.64,
+      "end": 21.09,
+      "spoken": "Zero activitate. Tot declarații.",
+      "on_screen": "Zero activitate ≠ zero declarații",
+      "shot": "Ridică iar cele 3 foi",
+      "emphasis": "declarații"
+    }
+  ],
+  "estimated_seconds": 21.1,
+  "teleprompter": "Un client avea 3 declarații nedepuse.\nFirma lui nu făcuse nimic 12 luni.\nCredea că fără încasări nu depui nimic.\nGreșit. Declarația cu zero tot se depune.\nIar amenda vine pe fiecare din cele 3.\nNu pe cât ai câștigat. Pe ce n-ai depus.\nDin 2014, îți spun lunar ce depui.\nScrie-mi în mesaj.\nZero activitate. Tot declarații.",
+  "shot_list": [
+    {
+      "n": 1,
+      "setup": "Birou, cadru frontal",
+      "frame": "Close-up, foile pe birou",
+      "covers_beats": [
+        0,
+        1,
+        8
+      ],
+      "essential": true
+    },
+    {
+      "n": 2,
+      "setup": "Birou, cadru frontal",
+      "frame": "Medium, gesturi",
+      "covers_beats": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "essential": true
+    },
+    {
+      "n": 3,
+      "setup": "Birou, cadru frontal",
+      "frame": "Ecranul telefonului cu mesajul lunar, nume blurate",
+      "covers_beats": [
+        6
+      ],
+      "essential": false
+    }
+  ]
+}

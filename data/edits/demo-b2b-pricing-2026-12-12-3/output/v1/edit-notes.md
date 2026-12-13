@@ -1,0 +1,16 @@
+# Edit notes: demo-b2b-pricing-2026-12-12-3
+
+| Beat | Line | Layout | Why |
+|---|---|---|---|
+| 0 | 1 pushback isn't your whole market. | face | Frame 0 is the founder with the hook card. |
+| 1 | Nobody tells you that. | — | Not in the recording (skipped while reading). |
+| 2 | You raised prices. Your biggest client said no. You froze. | punch | The stake; cut in closer so the picture changes. |
+| 3 | You started with the 1 client likeliest to say no. | face | Back out, it answers the stake. |
+| 4 | Start with the ones least likely to say that. | punch | Said in other words than the script; same meaning, kept by hand. |
+| 5 | And skip the hourly rate. Offer a fixed package. | card-top, c02-versus | A comparison: hourly vs fixed package, while the founder keeps talking. |
+| 6 | We've run this with 34 service firms since 2022. | graphic, e03-big-number | The proof; 34 is the firm's own stated number. |
+| 7 | Book a call. We'll pick who you raise first. | graphic, e06-cta-button | Profile CTA "Book a call" as the button. |
+| 8 | 1 pushback. Everyone else hasn't been asked. | face | Loop back to the opening frame. |
+
+No music or sound effects: input/music and input/sfx are empty.
+Recording is landscape 1920x1080; cropped to 9:16 at x=740 (face sits left of centre), not the centre.

@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "hackathon/frontend", "--", "--port", "5173", "--strictPort"],
+      "port": 5173
+    },
+    {
+      "name": "motion-library",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["motion-library/server.js", "8765"],
+      "port": 8765
+    },
+    {
+      "name": "graphify-graph",
+      "runtimeExecutable": "C:\\Users\\Cristian\\AppData\\Roaming\\uv\\tools\\graphifyy\\Scripts\\python.exe",
+      "runtimeArgs": ["-m", "http.server", "8770", "--directory", "graphify-out"],
+      "port": 8770
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Public repo: secrets stay out. Put your keys in hackathon/frontend/.env.local
+# (never committed). Reinstallable dependencies are left out too
+# (run `npm install` in hackathon/ and hackathon/frontend/).
+
+# Secrets
+.env
+.env.*
+*.local
+!.env.example
+node_modules/
+dist/
+
+# Separate clone of this same repo, made locally
+/flowstudio/
+data/edits/*/build/
+data/edits/*/work/*.mp4
+
+# Edit jobs: keep the plans and cut lists, not the media (large, and re-made by the tools)
+data/edits/*/input/
+data/edits/*/output/*.mp4
+data/edits/*/output/checks/*.jpg
